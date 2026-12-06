@@ -1,0 +1,318 @@
+/* ==========================================================================
+   style.css : feuille de style GLOBALE de Discover Mauritania
+   Chargée en PREMIER sur toutes les pages (avant le CSS propre à chaque page).
+   Contient : variables (couleurs, polices), base, en-tête et pied de page communs.
+   Le fichier reviews.css est chargé ensuite et peut modifier ces règles.
+   ========================================================================== */
+
+/* ===== POLICES : import Google Fonts (titres, texte courant, arabe) ===== */
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap");
+
+/* ===== VARIABLES : couleurs, polices et réglages par défaut du site ===== */
+/* Utilisation : color: var(--gold);  Modifier une valeur ici la change partout. */
+:root {
+  --ink: #172d3a; /* texte principal et fonds sombres (bleu nuit) */
+  --ink-2: #29434c; /* texte secondaire (un peu plus clair) */
+  --sand: #f7f4ee; /* fond général de la page (beige clair) */
+  --paper: #fffdf8; /* fond des cartes et de l'en-tête (blanc cassé) */
+  --gold: #bd8c3c; /* couleur d'accent : boutons, lien actif */
+  --gold-light: #d9b36f; /* or clair : titres du pied de page */
+  --teal: #1f6f70; /* vert-bleu : logo, mention « vérifié », barres de notes */
+  --line: #e8e0d4; /* bordures et séparateurs fins */
+  --white: #ffffff; /* blanc pur */
+  --footer-text: #cfd8dc; /* texte des liens du pied de page */
+  --footer-line: rgba(
+    255,
+    255,
+    255,
+    0.13
+  ); /* traits de séparation du pied de page */
+  --serif:
+    "Playfair Display", Georgia, serif; /* police des titres (avec police de secours) */
+  --sans:
+    "DM Sans", Arial, sans-serif; /* police du texte courant (avec police de secours) */
+
+  /* Réglages par défaut hérités par toute la page */
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--sand);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+/* ===== /VARIABLES ===== */
+
+/* ===== BASE : réinitialisation + styles de base des éléments ===== */
+
+/* Tous les éléments : padding et bordure sont inclus dans la largeur */
+* {
+  box-sizing: border-box;
+}
+
+/* Défilement fluide lors d'un clic sur un lien d'ancre (#section) */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Corps de la page : largeur minimale mobile, fond sable, texte de 15px */
+body {
+  min-width: 320px;
+  margin: 0;
+  background: var(--sand);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Version arabe (dir="rtl") : police Noto Sans Arabic */
+body[dir="rtl"] {
+  font-family: "Noto Sans Arabic", var(--sans), sans-serif;
+}
+
+/* Les boutons et champs de formulaire utilisent la même police que le site */
+button,
+select,
+input,
+textarea {
+  font: inherit;
+}
+
+/* Supprime le halo gris au toucher sur mobile */
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Liens : même couleur que le texte, sans soulignement */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Images responsives : jamais plus larges que leur conteneur */
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Conteneur centré (largeur max 1240px) : utilisé dans les sections des autres pages */
+.wrap {
+  width: min(1240px, calc(100% - 64px));
+  margin-inline: auto;
+}
+
+/* Titres : police serif (Playfair Display) */
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+  font-weight: 500;
+}
+
+/* Titres en arabe : police Noto Sans Arabic et interligne plus large */
+body[dir="rtl"] h1,
+body[dir="rtl"] h2,
+body[dir="rtl"] h3 {
+  font-family: "Noto Sans Arabic", var(--sans), sans-serif;
+  line-height: 1.5;
+}
+
+/* ===== /BASE ===== */
+
+/* ===== HEADER COMMUN : logo + navigation + langues + bouton d'action ===== */
+/* Attention : avis.html utilise une structure plus simple (.header > .logo, .nav, .lang, .btn)
+   dont le style est défini dans reviews.css, qui remplace certaines règles ci-dessous. */
+
+/* Conteneur de l'en-tête : fond blanc cassé et ligne de séparation en bas */
+.header {
+  position: relative;
+  z-index: 5;
+  background: rgba(255, 253, 248, 0.97);
+  border-bottom: 1px solid rgba(218, 208, 191, 0.65);
+}
+
+/* Zone interne centrée : logo à gauche, navigation au milieu, langues et bouton à droite */
+.header-inner {
+  display: flex;
+  width: min(1380px, calc(100% - 56px));
+  min-height: 78px;
+  margin: auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* Logo en texte (ex. Discover / Mauritania), équivalent de .logo dans avis.html */
+.brand {
+  color: var(--ink);
+  font: 600 22px/0.94 var(--serif);
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+}
+
+/* Deuxième ligne du logo, en or */
+.brand span {
+  display: block;
+  color: var(--gold);
+}
+
+/* Navigation principale : liens alignés en ligne avec un espacement adaptable */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 1.8vw, 28px);
+}
+
+/* Liens de la navigation */
+.nav a {
+  color: #35454c;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+/* Survol et focus clavier : le lien devient doré */
+.nav a:hover,
+.nav a:focus-visible {
+  color: var(--gold);
+}
+
+/* Sélecteur de langue (version boutons) : EN | FR | AR */
+.langs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: 0 0 auto;
+}
+
+/* Bouton de langue (sans bordure ni fond) */
+.langs button {
+  padding: 6px;
+  border: 0;
+  background: transparent;
+  color: #526168;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+/* Langue actuellement choisie */
+.langs button.active {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+/* Boutons dorés : .top-cta = bouton de l'en-tête, .button = bouton général du site */
+.top-cta,
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 18px;
+  border: 0;
+  background: var(--gold);
+  color: var(--paper);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+/* Le bouton de l'en-tête est plus petit que les boutons du reste du site */
+.top-cta {
+  flex: 0 0 auto;
+  padding: 11px 14px;
+  font-size: 10px;
+}
+
+/* Survol : or plus foncé et léger mouvement vers le haut */
+.top-cta:hover,
+.button:hover {
+  background: #a8792f;
+  transform: translateY(-1px);
+}
+
+/* Accessibilité : contour visible pour la navigation au clavier (touche Tab) */
+button:focus-visible,
+a:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 3px;
+}
+
+/* ===== /HEADER COMMUN ===== */
+
+/* ===== FOOTER COMMUN : bande sombre avec lignes de texte ===== */
+/* avis.html a un pied de page plus riche (.footer-brand, .footer-col...) géré dans reviews.css. */
+
+/* Bande sombre en bas de page */
+.footer {
+  padding: 26px 0;
+  background: #102430;
+  color: #eff0ea;
+}
+
+/* Contenu : texte à gauche et à droite, qui passe à la ligne si l'espace manque */
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  color: #bdc8c3;
+  font-size: 10px;
+}
+
+/* ===== /FOOTER COMMUN ===== */
+
+/* ===== RESPONSIVE : tablette et mobile ===== */
+
+/* Tablette (jusqu'à 900px) : l'en-tête passe à la ligne et la navigation prend toute la largeur */
+@media (max-width: 900px) {
+  .header-inner {
+    min-height: 72px;
+    padding-block: 12px;
+    flex-wrap: wrap;
+  }
+
+  .nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px 18px;
+  }
+}
+
+/* Mobile (jusqu'à 600px) : marges réduites, texte plus petit, bouton d'en-tête masqué, pied de page en colonne */
+@media (max-width: 600px) {
+  .wrap {
+    width: calc(100% - 34px);
+  }
+
+  .header-inner {
+    width: calc(100% - 28px);
+  }
+
+  .nav {
+    justify-content: flex-start;
+    gap: 8px 13px;
+  }
+
+  .nav a {
+    font-size: 10px;
+  }
+
+  .top-cta {
+    display: none;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+/* ===== /RESPONSIVE ===== */

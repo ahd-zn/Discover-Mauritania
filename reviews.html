@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Avis de voyageurs sur la Mauritanie : guides, expériences et séjours."
+    />
+    <title>Avis | Discover Mauritania</title>
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml" sizes="any" />
+
+    <link rel="icon" href="img/favicon.png" sizes="32x32" type="image/png" />
+
+    <link rel="apple-touch-icon" href="img/apple-icon.png" sizes="180x180" />
+
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link rel="stylesheet" href="CSS/reviews.css" />
+  </head>
+  <body>
+    <!-- ===== HEADER : logo + navigation principale + choix de la langue + bouton d'action ===== -->
+    <header class="header">
+      <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
+      <nav class="nav" aria-label="Navigation principale">
+        <!-- À FAIRE : remplacer chaque "#" par la vraie page (ex : destinations.html) -->
+
+        <a href="#">Accueil</a>
+        <a href="#">Destinations</a>
+        <a href="#">Expériences</a>
+        <a href="#">Guides locaux</a>
+        <a href="#">Hébergements</a>
+        <a href="#" class="active" aria-current="page">Avis</a>
+        <a href="#">Réservations</a>
+        <a href="#">Partenaires</a>
+        <a href="#">Notre histoire</a>
+      </nav>
+      <!-- Choix de la langue : "lang" indique aux lecteurs d'écran comment prononcer chaque lien -->
+
+      <div class="lang">
+        <a href="#" lang="en" hreflang="en">EN</a>
+        <a href="#" lang="fr" hreflang="fr" class="active" aria-current="true"
+          >FR</a
+        >
+        <a href="#" lang="ar" hreflang="ar">AR</a>
+      </div>
+
+      <a href="#" class="btn btn-gold">Préparer le voyage ↗</a>
+    </header>
+    <!-- ===== /HEADER ===== -->
+
+    <main>
+      <!-- ===== HERO : titre de la page ===== -->
+
+      <section class="reviews-hero">
+        <span class="eyebrow">LE VOYAGE, RACONTÉ PAR EUX</span>
+        <h1>Des histoires qui restent</h1>
+        <p>Les mots de voyageurs qui ont découvert quelque chose de rare.</p>
+      </section>
+      <!-- ===== /HERO ===== -->
+
+      <!-- ===== RÉSUMÉ DES NOTES : note globale + barres de notes + citation ===== -->
+      <section class="rating-summary" aria-labelledby="summary-title">
+        <!-- Titre masqué (à cacher en CSS avec la classe .sr-only) : utile pour les lecteurs d'écran et le référencement -->
+        <h2 id="summary-title" class="sr-only">Résumé des notes</h2>
+
+        <div class="rating-global">
+          <strong>4.8</strong><span>/5</span>
+          <div class="stars" role="img" aria-label="Note de 4,8 sur 5">
+            ★★★★★
+          </div>
+          <small>Moyenne basée sur des avis d'exemple</small>
+        </div>
+        <!-- Largeur de la barre = note / 5 x 100 (ex : 4.9 / 5 = 98%) -->
+
+        <ul class="rating-bars">
+          <li>
+            <span>Guides</span>
+            <div class="bar"><span style="width: 98%"></span></div>
+            <b>4.9</b>
+          </li>
+          <li>
+            <span>Expériences</span>
+            <div class="bar"><span style="width: 96%"></span></div>
+            <b>4.8</b>
+          </li>
+          <li>
+            <span>Séjours</span>
+            <div class="bar"><span style="width: 92%"></span></div>
+            <b>4.6</b>
+          </li>
+        </ul>
+
+        <blockquote class="rating-quote">
+          <p>Des personnes. Des lieux. Un lien plus profond.</p>
+          <small
+            >Contenu d'exemple pour l'aperçu du projet de fin d'études.</small
+          >
+        </blockquote>
+      </section>
+      <!-- ===== /RÉSUMÉ DES NOTES ===== -->
+
+      <!-- ===== AVIS : titre + filtres + cartes ===== -->
+      <section class="reviews-section">
+        <!-- ===== FILTRES : titre de la section + boutons de catégories ===== -->
+
+        <div class="reviews-bar">
+          <h2>Satisfaction des voyageurs</h2>
+
+          <!-- À FAIRE : relier ces boutons de filtre avec JavaScript (afficher/masquer les cartes par catégorie) -->
+
+          <div class="filters">
+            <button type="button" class="chip active">Tous les avis</button>
+            <button type="button" class="chip">Guides</button>
+            <button type="button" class="chip">Expériences</button>
+            <button type="button" class="chip">Séjours</button>
+          </div>
+        </div>
+        <!-- ===== /FILTRES ===== -->
+
+        <!-- ===== CARTES D'AVIS : une carte = un avis ===== -->
+
+        <div class="reviews-grid">
+          <!-- Avis 1 : Chinguetti -->
+          <article class="review-card">
+            <img
+              src="img/chinguetti.jpg"
+              alt="Vieille ville de Chinguetti"
+              width="400"
+              height="260"
+              loading="lazy"
+            />
+            <div class="review-body">
+              <div class="meta">
+                <span class="country">France</span>
+                <span class="verified">✓ Voyageur vérifié</span>
+              </div>
+              <div class="stars" role="img" aria-label="Note de 5 sur 5">
+                ★★★★★
+              </div>
+              <h3>Un voyage à Chinguetti</h3>
+              <p>« Notre guide a fait revivre la vieille ville… »</p>
+              <strong class="author">Claire M.</strong>
+            </div>
+          </article>
+
+          <!-- Avis 2 : Adrar -->
+          <article class="review-card">
+            <img
+              src="img/adrar.jpg"
+              alt="Paysage de l'Adrar"
+              width="400"
+              height="260"
+              loading="lazy"
+            />
+            <div class="review-body">
+              <div class="meta">
+                <span class="country">Mauritanie</span>
+                <span class="verified">✓ Voyageur vérifié</span>
+              </div>
+              <div class="stars" role="img" aria-label="Note de 5 sur 5">
+                ★★★★★
+              </div>
+              <h3>Une expérience dans l'Adrar</h3>
+              <p>« Un accueil généreux, un rythme juste et un ciel étoilé… »</p>
+              <strong class="author">Lamine D.</strong>
+            </div>
+          </article>
+
+          <!-- Avis 3 : Côte atlantique -->
+          <article class="review-card">
+            <img
+              src="img/atlantique.jpg"
+              alt="Littoral de l'océan Atlantique"
+              width="400"
+              height="260"
+              loading="lazy"
+            />
+            <div class="review-body">
+              <div class="meta">
+                <span class="country">Espagne</span>
+                <span class="verified">✓ Voyageur vérifié</span>
+              </div>
+              <div class="stars" role="img" aria-label="Note de 5 sur 5">
+                ★★★★★
+              </div>
+              <h3>Un séjour paisible sur l'Atlantique</h3>
+              <p>
+                « Le littoral était magnifique et nos hôtes ont rendu le séjour
+                très personnel… »
+              </p>
+              <strong class="author">Sofia R.</strong>
+            </div>
+          </article>
+        </div>
+
+        <!-- ===== /CARTES D'AVIS ===== -->
+
+        <p class="disclaimer">
+          Avis exemples pour la maquette. Noms, notes et commentaires sont
+          fictifs.
+        </p>
+        <a href="#" class="btn btn-gold">Partager votre expérience ↗</a>
+      </section>
+      <!-- ===== /AVIS ===== -->
+    </main>
+
+    <!-- ===== FOOTER : marque + liens + contact + droits d'auteur ===== -->
+
+    <footer class="footer">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
+        <p>Des personnes. Des lieux. Un lien plus profond.</p>
+        <small>Une découverte de la Mauritanie racontée localement.</small>
+      </div>
+
+      <nav class="footer-col" aria-label="Explorer">
+        <h4>EXPLORER</h4>
+        <a href="#">Accueil</a>
+        <a href="#">Destinations</a>
+        <a href="#">Expériences</a>
+        <a href="#">Guides locaux</a>
+        <a href="#">Hébergements</a>
+        <a href="#">Réservation</a>
+        <a href="#">Partenaires</a>
+        <a href="#">Notre histoire</a>
+      </nav>
+
+      <div class="footer-col">
+        <h4>NOUS CONTACTER</h4>
+        <a href="#">hello@discovermauritania.example</a>
+
+        <span>Nouakchott · Mauritanie</span>
+      </div>
+
+      <div class="footer-bottom">
+        <small>© 2027 Tous droits réservés</small>
+        <small>Contenu de projet étudiant.</small>
+      </div>
+    </footer>
+    <!-- ===== /FOOTER ===== -->
+  </body>
+</html>
