@@ -1,0 +1,107 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Beiruti:wght@200..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+:root {
+    --bg-color:white;
+    --btn-color:#BD8C3C; 
+    --font:DM Sans;
+    --font1:Playfair Display;
+    color: #182b37;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    --ink: #172d3a;
+    --ink-2: #29434c;
+    --sand: #f7f4ee;
+    --paper: #fffdf8;
+    --gold: #bd8c3c;
+    --gold-light: #d9b36f;
+    --teal: #1f6f70;
+    --muted: #7c817e;
+    --line: #e8e0d4;
+    --serif: "Playfair Display", Georgia, serif;
+    --shadow: 0 16px 40px #222b2c1a;
+    background: #f7f4ee;
+    font-family: DM Sans, Noto Sans Arabic, sans-serif;
+}
+*{
+    margin: 0;
+    border: 0;
+}
+body{
+    background-color:var(--bg-color) ;
+}
+.navBar ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 0.5px ;
+    margin: 0px;
+    padding: 0;
+    flex-wrap: nowrap;
+    font-family: var(--font);
+    font-weight:500;
+    font-size: 9px;
+}
+.navBar li a{
+    text-decoration-line: none;
+    color: #35454C;
+
+}
+.navbtn{
+    left: auto;
+    letter-spacing: .015px;
+    justify-content: center;
+    background-color: var(--btn-color);
+    border-radius: 3px;
+    padding: 12px 10px;
+    color: white;
+    margin: 2px;
+    font-size: 12px;
+    text-align: center;
+    display: inline-flex;
+
+}
+.logo{
+ width: 200px;
+ height: 72px;
+}
+.imBtn{
+    height: 16px;
+    width: 16px;
+    margin-left: 10px;
+}
+footer{
+    background-color: #102430;
+    font-family: var(--font);
+    font-size: 10px;.footer {
+  padding: 26px 0;
+  color: #eff0ea;
+}
+
+}
+footer a{
+    text-decoration: none;
+}
+.Blogo{
+    color: aliceblue;
+    font-family: var(--font1);
+ font-weight: bold;
+}
+footer span{
+    color:#D7B16E;
+font-family: var(--font1);
+}
+.txt{
+    color: #eff0ea;
+    word-spacing: 3%;
+}
+.links a{
+    color: #eff0ea;
+}
+.links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
