@@ -18,7 +18,8 @@
     <link rel="stylesheet" href="CSS/reviews.css" />
   </head>
   <body>
-    <!-- ===== HEADER : logo + navigation principale + choix de la langue + bouton d'action ===== -->
+    <!-- ===== HEADER : logo + navigation principale + choix de la langue + bouton jour/nuit + bouton d'action ===== -->
+
     <header class="header">
       <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
       <nav class="nav" aria-label="Navigation principale">
@@ -43,6 +44,32 @@
         >
         <a href="#" lang="ar" hreflang="ar">AR</a>
       </div>
+
+      <!-- Bouton jour/nuit : un seul bouton, deux icônes (la lune en mode clair, le soleil en mode sombre) -->
+
+      <button
+        type="button"
+        class="theme-toggle"
+        id="theme-toggle"
+        aria-label="Activer le mode sombre"
+        aria-pressed="false"
+        title="Mode sombre"
+      >
+        <!-- Icône lune : visible en mode clair -->
+
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+        </svg>
+
+        <!-- Icône soleil : visible en mode sombre -->
+
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" />
+          <path
+            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"
+          />
+        </svg>
+      </button>
 
       <a href="#" class="btn btn-gold">Préparer le voyage ↗</a>
     </header>
@@ -238,5 +265,8 @@
       </div>
     </footer>
     <!-- ===== /FOOTER ===== -->
+
+    <!-- Fichier JavaScript commun à toutes les pages (le code du bouton jour/nuit sera écrit dedans) -->
+    <script src="JavaScript/main.js"></script>
   </body>
 </html>
