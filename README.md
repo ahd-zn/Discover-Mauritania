@@ -63,7 +63,7 @@ L'identité visuelle repose sur :
 | Nom                           | GitHub |
 |-----                          |--------|
 | Mohamed Naji Mohameden Bebbah | [@mohamed-naji-01](https://github.com/mohamed-naji-01) |
-| Ahmed Ahmedou Zein            | [@ahd-/zn](https://github.com/ahd-/zn) |
+| Ahmed Ahmedou Zein            | [@ahd-zn](https://github.com/ahd-zn) |
 Le projet est développé de manière collaborative avec Git, GitHub et Visual Studio Code.
 
 ## 🚀 Installation

@@ -1,0 +1,479 @@
+/* ===== HEADER : logo + navigation principale + choix de la langue + bouton jour/nuit + bouton d'action ===== */
+/* Même hauteur, mêmes marges et mêmes tailles de texte que l'en-tête des autres pages (style.css) */
+.header {
+  /* Espace UNIQUE du header : entre le logo, les pages, les langues, l'icône jour/nuit et le bouton.
+     Pour changer toutes les distances d'un coup, modifier seulement cette valeur. */
+  --header-space: 16px;
+
+  display: flex;
+  align-items: center; /* tous les éléments sont centrés verticalement */
+  gap: var(--header-space);
+  min-height: 78px; /* hauteur de .header-inner dans style.css */
+  padding: 0 max(28px, calc((100% - 1380px) / 2)); /* largeur max 1380px, 28px minimum de chaque côté */
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+
+/* Logo : « Discover » sur la première ligne, <span>Mauritania</span> en dessous, en or (même style que .brand) */
+.logo {
+  flex-shrink: 0;
+  font: 600 22px/0.94 var(--serif);
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+  color: var(--ink);
+  text-decoration: none;
+}
+.logo span {
+  display: block;
+  color: var(--gold);
+}
+
+/* Navigation principale (.nav) */
+.nav {
+  display: flex;
+  flex-shrink: 0; /* la navigation ne se comprime jamais : les espaces restent exacts */
+  margin-inline-start: auto; /* l'espace libre se place entre le logo et la navigation */
+  gap: var(--header-space); /* même espace entre chaque page */
+}
+
+/* Choix de la langue : EN | FR | AR*/
+.lang {
+  display: flex;
+  flex-shrink: 0;
+  gap: var(--header-space); /* même espace entre EN, FR et AR  */
+}
+
+/* Liens de la navigation et des langues : même style, même hauteur (6px de marge intérieure en haut et en bas) */
+.nav a,
+.lang a {
+  position: relative;
+  padding: 6px 0;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: none;
+  white-space: nowrap;
+}
+/* Page actuelle / langue actuelle : texte doré + soulignement.
+   Le soulignement est dessiné avec ::after (position absolue) : il ne change PAS la hauteur du lien,
+   donc le texte reste parfaitement aligné avec les autres liens. */
+.nav a.active,
+.lang a.active {
+  color: var(--gold);
+}
+.nav a.active::after,
+.lang a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--gold);
+}
+
+/* Boutons : .btn = style de base, .btn-gold = variante dorée (bouton d'action) */
+.btn {
+  display: inline-block;
+  flex-shrink: 0;
+  white-space: nowrap;
+  padding: 10px 18px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 6px;
+}
+.btn-gold {
+  background: var(--gold);
+  color: #fff;
+}
+/* Bouton d'action de l'en-tête : mêmes dimensions que .top-cta dans style.css */
+.header .btn {
+  padding: 11px 14px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* Bouton jour/nuit : rond, entre le choix de la langue et le bouton d'action.
+   Les espaces autour de lui viennent de --header-space (défini dans .header) :
+   ils restent identiques même si on change la taille du bouton ci-dessous. */
+.theme-toggle {
+  /* Tailles modifiables ici (le reste du CSS suit automatiquement) */
+  --toggle-size: 30px; /* diamètre du bouton rond */
+  --toggle-icon: 18px; /* taille de l'icône lune / soleil (proche des icônes de la barre Chrome) */
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: var(--toggle-size);
+  height: var(--toggle-size);
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--sand);
+  color: #a8792f;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+.theme-toggle:hover {
+  background: var(--line);
+}
+/* Icônes : trait doré arrondi, sans remplissage */
+.theme-toggle svg {
+  width: var(--toggle-icon);
+  height: var(--toggle-icon);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+/* Mode clair : on voit la lune (pour passer en sombre) */
+.theme-toggle .icon-sun {
+  display: none;
+}
+/* ===== /HEADER ===== */
+
+/* ===== HERO : titre de la page ===== */
+.reviews-hero {
+  text-align: center;
+  padding: 60px 6% 40px;
+  background: var(--sand);
+}
+/* Eyebrow : petit texte au-dessus du titre principal */
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: var(--gold);
+  font-weight: 700;
+}
+.reviews-hero h1 {
+  font-family: var(--serif);
+  font-size: clamp(32px, 5vw, 48px);
+  color: var(--ink);
+  margin: 12px 0;
+}
+.reviews-hero p {
+  font-size: 13px;
+  color: var(--ink-2);
+}
+/* ===== /HERO ===== */
+
+/* ===== RÉSUMÉ DES NOTES : note globale + barres de notes + citation ===== */
+/* 3 colonnes : note globale | barres de notes | citation */
+.rating-summary {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1.5fr;
+  gap: 24px;
+  align-items: center;
+  width: min(
+    900px,
+    calc(100% - 56px)
+  ); /* 28px de marge de chaque côté (comme l'en-tête), 900px maximum */
+  margin: 0 auto 60px;
+  padding: 24px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+
+/* Titre masqué (<h2 class="sr-only">) : invisible à l'écran, mais lu par les lecteurs d'écran et les moteurs de recherche */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Note globale (ex : 4.8 /5 + étoiles) */
+.rating-global strong {
+  font-family: var(--serif);
+  font-size: 36px;
+}
+/* Les étoiles sont aussi utilisées dans chaque carte d'avis */
+.stars {
+  color: var(--gold);
+  letter-spacing: 2px;
+}
+
+/* Barres de notes : libellé | barre | note */
+.rating-bars {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.rating-bars li {
+  display: grid;
+  grid-template-columns: 90px 1fr 30px;
+  gap: 10px;
+  align-items: center;
+  font-size: 11px;
+  margin: 6px 0;
+}
+.bar {
+  height: 4px;
+  background: var(--line);
+}
+/* Largeur de la barre = note / 5 x 100 (définie dans le HTML, ex : width:98%) */
+.bar span {
+  display: block;
+  height: 100%;
+  background: var(--teal);
+}
+
+.rating-quote {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 14px;
+  border-inline-start: 1px solid var(--line);
+  padding-inline-start: 20px;
+}
+.rating-quote small {
+  display: block;
+  font: 11px var(--sans);
+  color: var(--ink-2);
+  margin-top: 6px;
+}
+/* ===== /RÉSUMÉ DES NOTES ===== */
+
+/* ===== AVIS : titre + filtres + cartes ===== */
+.reviews-section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 6% 60px;
+  text-align: center;
+}
+
+/* ===== FILTRES : titre de la section + boutons de catégories ===== */
+
+/* Barre du haut : titre (à gauche) + boutons de filtre (à droite) */
+.reviews-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.reviews-bar h2 {
+  font: 12px var(--sans);
+  color: var(--ink-2);
+  margin: 0;
+}
+
+/* Boutons de filtre (chips). À FAIRE : relier avec JavaScript pour afficher/masquer les cartes par catégorie */
+.filters {
+  display: flex;
+  gap: 8px;
+}
+.chip {
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: none;
+  font-size: 11px;
+  cursor: pointer;
+}
+/* Filtre sélectionné */
+.chip.active {
+  background: var(--ink);
+  color: #fff;
+  border-color: var(--ink);
+}
+
+/* ===== /FILTRES ===== */
+
+/* ===== CARTES D'AVIS : une carte = un avis ===== */
+
+/* Grille des avis : 3 colonnes, un <article class="review-card"> = un avis indépendant */
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    3,
+    minmax(0, 1fr)
+  ); /* minmax(0, ...) : empêche une carte de dépasser de l'écran */
+  gap: 16px;
+  text-align: start;
+}
+.review-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+.review-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  display: block;
+}
+/* Contenu de la carte : meta (pays + vérifié) > étoiles > titre > texte > auteur */
+.review-body {
+  padding: 14px;
+}
+.meta {
+  display: flex;
+  gap: 10px;
+  font-size: 9px;
+  color: var(--ink-2);
+}
+.verified {
+  color: var(--teal);
+}
+.review-body h3 {
+  font-family: var(--serif);
+  font-size: 15px;
+  margin: 8px 0;
+}
+.review-body p {
+  font-size: 11px;
+  color: var(--ink-2);
+  line-height: 1.6;
+}
+.author {
+  font-size: 11px;
+}
+/* ===== /CARTES D'AVIS ===== */
+
+/* Note sous la grille : avis d'exemple, noms fictifs */
+.disclaimer {
+  font-size: 10px;
+  color: var(--ink-2);
+  margin: 20px 0;
+}
+/* ===== /AVIS ===== */
+
+/* ===== FOOTER : marque + liens + contact + droits d'auteur ===== */
+/* 3 colonnes : marque | explorer (.footer-col) | contact (.footer-col) */
+.footer {
+  display: grid;
+  grid-template-columns: 2fr 1.5fr 1.5fr;
+  gap: 30px;
+  padding: 50px 6% 20px;
+  background: var(--ink);
+  color: #fff;
+}
+.footer a,
+.footer span {
+  display: block;
+  color: #cfd8dc;
+  font-size: 12px;
+  text-decoration: none;
+  margin: 6px 0;
+}
+.footer h4 {
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: var(--gold-light);
+}
+/* Logo du pied de page : « Discover » en blanc, « Mauritania » en or (remplace la règle générale .footer span) */
+.footer .logo {
+  color: #fff;
+}
+.footer .logo span {
+  color: var(--gold);
+  margin: 0;
+}
+/* Ligne des droits d'auteur : occupe toute la largeur sous les 3 colonnes */
+.footer-bottom {
+  grid-column: 1/-1;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #ffffff22;
+  padding-top: 14px;
+  font-size: 10px;
+}
+/* ===== /FOOTER ===== */
+
+/* ===== MODE SOMBRE : couleurs alternatives activées par <html data-theme="dark"> ===== */
+/* On redéfinit seulement les variables : tout le site change de couleur automatiquement */
+:root[data-theme="dark"] {
+  color-scheme: dark; /* barres de défilement et champs de formulaire sombres */
+  --ink: #f3efe6; /* texte principal : devient clair */
+  --ink-2: #b9c5ca; /* texte secondaire */
+  --sand: #0e1a21; /* fond de la page */
+  --paper: #15252e; /* fond des cartes et de l'en-tête */
+  --gold: #d19a46; /* or un peu plus lumineux */
+  --gold-light: #e3bd7c;
+  --teal: #3fb3ae; /* vert-bleu plus clair pour rester lisible */
+  --line: #27404b; /* bordures */
+}
+
+/* Mode sombre : icône soleil à la place de la lune */
+:root[data-theme="dark"] .theme-toggle .icon-moon {
+  display: none;
+}
+:root[data-theme="dark"] .theme-toggle .icon-sun {
+  display: block;
+}
+
+/* Éléments qui utilisaient --ink comme FOND : on fixe une couleur sombre pour éviter un fond clair */
+:root[data-theme="dark"] .footer {
+  background: #0a1318;
+}
+:root[data-theme="dark"] .chip.active {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #14232b;
+}
+/* Texte foncé sur or lumineux : meilleur contraste */
+:root[data-theme="dark"] .btn-gold {
+  color: #14232b;
+}
+
+/* Transition douce lors du changement de thème (désactivée si le visiteur préfère moins d'animations) */
+body,
+.header,
+.rating-summary,
+.review-card,
+.chip,
+.footer {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  body,
+  .header,
+  .rating-summary,
+  .review-card,
+  .chip,
+  .footer,
+  .theme-toggle {
+    transition: none;
+  }
+}
+/* ===== /MODE SOMBRE ===== */
+
+/* ===== RESPONSIVE : tablette et mobile ===== */
+/* Écrans moyens et tablette (jusqu'à 1180px) : l'en-tête passe à la ligne et la navigation occupe sa propre ligne (défilement horizontal).
+   Les 9 pages + langues + boutons ont besoin d'environ 1130px pour tenir sur une seule ligne. */
+@media (max-width: 1180px) {
+  .header {
+    flex-wrap: wrap;
+    padding-block: 12px;
+    row-gap: 8px;
+  }
+  .nav {
+    order: 3;
+    flex-basis: 100%;
+    flex-shrink: 1;
+    margin-inline-start: 0;
+    justify-content: flex-start;
+    overflow-x: auto;
+  }
+}
+/* Mobile : résumé, grille des avis et pied de page passent en une seule colonne */
+@media (max-width: 768px) {
+  .rating-summary,
+  .reviews-grid,
+  .footer {
+    grid-template-columns: 1fr;
+  }
+  .reviews-bar {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+/* ===== /RESPONSIVE ===== */
