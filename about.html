@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Notre histoire : une autre façon de découvrir la Mauritanie, avec des savoir-faire locaux, une hospitalité attentionnée et le respect des lieux."
+    />
+    <title>Notre histoire | Discover Mauritania</title>
+
+    <!-- Icônes du site : logo en SVG, favicon 32x32 et icône Apple 180x180 -->
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml" sizes="any" />
+    <link rel="icon" href="img/favicon.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="img/apple-icon.png" sizes="180x180" />
+
+    <!-- Feuilles de style : d'abord le CSS commun à tout le site, ensuite le CSS propre à cette page -->
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link rel="stylesheet" href="CSS/about.css" />
+  </head>
+  <body>
+    <!-- ===== HEADER : logo + navigation principale + choix de la langue + bouton jour/nuit + bouton d'action ===== -->
+
+    <header class="header">
+      <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="experiences.html">Expériences</a>
+        <a href="guides.html">Guides locaux</a>
+        <a href="stays.html">Hébergements</a>
+        <a href="reviews.html">Avis</a>
+        <a href="booking.html">Réservation</a>
+        <a href="partners.html">Partenaires</a>
+        <a href="about.html" class="active" aria-current="page"
+          >Notre histoire</a
+        >
+      </nav>
+
+      <!-- Choix de la langue : "lang" indique aux lecteurs d'écran comment prononcer chaque lien -->
+      <div class="lang">
+        <a href="#" lang="en" hreflang="en">EN</a>
+        <a href="#" lang="fr" hreflang="fr" class="active" aria-current="true"
+          >FR</a
+        >
+        <a href="#" lang="ar" hreflang="ar">AR</a>
+      </div>
+
+      <!-- Bouton jour/nuit : un seul bouton, deux icônes (lune en mode clair, soleil en mode sombre).
+         Pour le JavaScript : id="theme-toggle" + class="theme-toggle". Le mode sombre s'active avec <html data-theme="dark"> -->
+      <button
+        type="button"
+        class="theme-toggle"
+        id="theme-toggle"
+        aria-label="Activer le mode sombre"
+        aria-pressed="false"
+        title="Mode sombre"
+      >
+        <!-- Icône lune : visible en mode clair -->
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+        </svg>
+        <!-- Icône soleil : visible en mode sombre -->
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" />
+          <path
+            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"
+          />
+        </svg>
+      </button>
+
+      <!-- Le bouton d'action mène au formulaire de la page Réservation -->
+      <a href="booking.html#demande" class="btn btn-gold"
+        >Préparer le voyage ↗</a
+      >
+    </header>
+    <!-- ===== /HEADER ===== -->
+
+    <main>
+      <!-- ===== HERO : photo à gauche + titre sur fond sombre à droite ===== -->
+      <section class="about-hero">
+        <!-- Photo : à remplacer par img/about-hero.jpg (dunes et tente au coucher du soleil) -->
+        <figure class="about-hero-media">
+          <img
+            src="img/about-hero.jpg"
+            alt="Dunes et tente au coucher du soleil en Mauritanie"
+            width="800"
+            height="520"
+          />
+        </figure>
+
+        <div class="about-hero-panel">
+          <div class="about-hero-text">
+            <span class="eyebrow eyebrow-light"
+              >ANCRÉS ICI, OUVERTS AU MONDE</span
+            >
+            <h1>Une autre façon de découvrir la Mauritanie</h1>
+            <p>
+              Nous relions les voyageurs curieux aux savoir-faire locaux, aux
+              rencontres qui ont du sens et aux lieux à préserver.
+            </p>
+            <small class="hero-place">NOUAKCHOTT · MAURITANIA</small>
+          </div>
+        </div>
+      </section>
+      <!-- ===== /HERO ===== -->
+
+      <!-- ===== NOTRE VISION : texte d'introduction + 3 valeurs ===== -->
+      <section class="about-vision" aria-labelledby="vision-titre">
+        <div class="vision-layout">
+          <div class="vision-head">
+            <span class="eyebrow">NOTRE VISION</span>
+            <h2 id="vision-titre">
+              Une histoire locale, ouverte sur le monde.
+            </h2>
+          </div>
+
+          <div class="vision-body">
+            <p class="vision-lead">
+              La Mauritanie se découvre mieux avec celles et ceux qui y vivent.
+              Nous réunissons voyageurs et hôtes autour de séjours attentifs, au
+              service de la culture, des communautés et d'un tourisme plus
+              léger.
+            </p>
+
+            <!-- ===== VALEURS : trois engagements (un bloc = une valeur) ===== -->
+            <ul class="values">
+              <li class="value">
+                <b>01</b>
+                <h3>Savoir-faire local</h3>
+                <p>
+                  Des connaissances authentiques, partagées par celles et ceux
+                  qui vivent ces lieux.
+                </p>
+              </li>
+              <li class="value">
+                <b>02</b>
+                <h3>Hospitalité attentionnée</h3>
+                <p>
+                  Un accueil chaleureux et des détails pensés, loin des séjours
+                  standardisés.
+                </p>
+              </li>
+              <li class="value">
+                <b>03</b>
+                <h3>Respect des lieux</h3>
+                <p>
+                  Un voyage qui respecte le territoire, son patrimoine et ses
+                  habitants.
+                </p>
+              </li>
+            </ul>
+            <!-- ===== /VALEURS ===== -->
+          </div>
+        </div>
+      </section>
+      <!-- ===== /NOTRE VISION ===== -->
+
+      <!-- ===== CONTACT : informations (à gauche) + formulaire (à droite) sur fond sombre ===== -->
+      <section class="about-contact" aria-labelledby="contact-titre">
+        <div class="contact-layout">
+          <!-- ===== INFOS DE CONTACT : titre + coordonnées ===== -->
+          <div class="contact-info">
+            <span class="eyebrow eyebrow-light">NOUS CONTACTER</span>
+            <h2 id="contact-titre">Imaginons un voyage qui a du sens</h2>
+            <p>Parlez-nous un peu du voyage que vous avez en tête.</p>
+
+            <ul class="contact-list">
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"
+                  />
+                  <circle cx="12" cy="10" r="2.2" />
+                </svg>
+                <div>
+                  <strong>Nouakchott</strong>
+                  <span>Mauritanie · Afrique de l'Ouest</span>
+                </div>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 5h16v11H9l-5 4V5Z" />
+                </svg>
+                <div>
+                  <strong>Équipe locale</strong>
+                  <span
+                    >Nous répondons généralement sous deux jours ouvrés.</span
+                  >
+                </div>
+              </li>
+            </ul>
+
+            <small class="contact-coords">18° 04′ N · 15° 58′ O</small>
+          </div>
+          <!-- ===== /INFOS DE CONTACT ===== -->
+
+          <!-- ===== FORMULAIRE : nom + e-mail + message ===== -->
+          <!-- Chaque <label for="..."> est relié à son champ par l'id.
+             À FAIRE : relier ce formulaire avec JavaScript (id="contact-form") ou avec un service d'envoi -->
+          <form class="contact-form" id="contact-form" action="#" method="post">
+            <div class="field">
+              <label for="contact-nom">Votre nom</label>
+              <input
+                type="text"
+                id="contact-nom"
+                name="nom"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="contact-email">Adresse e-mail</label>
+              <input
+                type="email"
+                id="contact-email"
+                name="email"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="contact-message">Qu'aimeriez-vous découvrir ?</label>
+              <textarea id="contact-message" name="message" rows="4"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-gold btn-block">
+              Envoyer une demande ↗
+            </button>
+
+            <!-- Note sous le bouton : le formulaire est une démonstration -->
+            <p class="form-note">
+              Aperçu uniquement : ce formulaire ne sera ni envoyé ni enregistré.
+            </p>
+          </form>
+          <!-- ===== /FORMULAIRE ===== -->
+        </div>
+      </section>
+      <!-- ===== /CONTACT ===== -->
+    </main>
+
+    <!-- ===== FOOTER : marque + liens + contact + droits d'auteur ===== -->
+    <footer class="footer">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
+        <p>Des personnes. Des lieux. Un lien plus profond.</p>
+        <small>Une découverte de la Mauritanie racontée localement.</small>
+      </div>
+
+      <nav class="footer-col" aria-label="Explorer">
+        <h4>EXPLORER</h4>
+        <a href="index.html">Accueil</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="experiences.html">Expériences</a>
+        <a href="guides.html">Guides locaux</a>
+        <a href="stays.html">Hébergements</a>
+        <a href="booking.html">Réservation</a>
+        <a href="partners.html">Partenaires</a>
+        <a href="about.html">Notre histoire</a>
+      </nav>
+
+      <div class="footer-col">
+        <h4>NOUS CONTACTER</h4>
+        <a href="mailto:hello@discovermauritania.example"
+          >hello@discovermauritania.example</a
+        >
+        <span>Nouakchott · Mauritanie</span>
+      </div>
+
+      <div class="footer-bottom">
+        <small>© 2026 Tous droits réservés</small>
+        <small
+          >Contenu de projet étudiant. Les offres affichées sont
+          illustratives.</small
+        >
+        <small>Fait avec soin en Mauritanie</small>
+      </div>
+    </footer>
+    <!-- ===== /FOOTER ===== -->
+
+    <!-- Fichier JavaScript commun à toutes les pages (le code du bouton jour/nuit sera écrit dedans) -->
+    <script src="JavaScript/main.js"></script>
+  </body>
+</html>

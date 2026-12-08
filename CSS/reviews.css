@@ -3,7 +3,11 @@
 .header {
   /* Espace UNIQUE du header : entre le logo, les pages, les langues, l'icône jour/nuit et le bouton.
      Pour changer toutes les distances d'un coup, modifier seulement cette valeur. */
-  --header-space: 16px;
+  --header-space: clamp(
+    16px,
+    1.8vw,
+    32px
+  ); /* grandit avec la largeur de l'écran : 16px minimum, 32px maximum */
 
   display: flex;
   align-items: center; /* tous les éléments sont centrés verticalement */
@@ -32,15 +36,16 @@
 .nav {
   display: flex;
   flex-shrink: 0; /* la navigation ne se comprime jamais : les espaces restent exacts */
-  margin-inline-start: auto; /* l'espace libre se place entre le logo et la navigation */
+  margin-inline: auto; /* la navigation est centrée : l'espace libre est réparti à parts égales
+                                      entre le logo et la navigation, et entre la navigation et les langues */
   gap: var(--header-space); /* même espace entre chaque page */
 }
 
-/* Choix de la langue : EN | FR | AR*/
+/* Choix de la langue : EN | FR | AR */
 .lang {
   display: flex;
   flex-shrink: 0;
-  gap: var(--header-space); /* même espace entre EN, FR et AR  */
+  gap: var(--header-space); /* même espace entre EN, FR et AR */
 }
 
 /* Liens de la navigation et des langues : même style, même hauteur (6px de marge intérieure en haut et en bas) */
@@ -81,7 +86,7 @@
   font-size: 12px;
   font-weight: 600;
   text-decoration: none;
-  border-radius: 6px;
+  border-radius: 6px; /* coins arrondis : concerne le bouton de l'en-tête ET « Partager votre expérience » */
 }
 .btn-gold {
   background: var(--gold);
@@ -99,8 +104,8 @@
    ils restent identiques même si on change la taille du bouton ci-dessous. */
 .theme-toggle {
   /* Tailles modifiables ici (le reste du CSS suit automatiquement) */
-  --toggle-size: 30px; /* diamètre du bouton rond */
-  --toggle-icon: 18px; /* taille de l'icône lune / soleil (proche des icônes de la barre Chrome) */
+  --toggle-size: 28px; /* diamètre du bouton rond */
+  --toggle-icon: 16px; /* taille de l'icône lune / soleil (proche des icônes de la barre Chrome) */
 
   display: inline-flex;
   align-items: center;
@@ -112,7 +117,7 @@
   border: 0;
   border-radius: 50%;
   background: var(--sand);
-  color: #a8792f;
+  color: var(--gold);
   cursor: pointer;
   transition:
     background-color 0.2s ease,
@@ -447,9 +452,9 @@ body,
 /* ===== /MODE SOMBRE ===== */
 
 /* ===== RESPONSIVE : tablette et mobile ===== */
-/* Écrans moyens et tablette (jusqu'à 1180px) : l'en-tête passe à la ligne et la navigation occupe sa propre ligne (défilement horizontal).
-   Les 9 pages + langues + boutons ont besoin d'environ 1130px pour tenir sur une seule ligne. */
-@media (max-width: 1180px) {
+/* Écrans moyens et tablette (jusqu'à 1260px) : l'en-tête passe à la ligne et la navigation occupe sa propre ligne (défilement horizontal).
+   Les 9 pages + langues + boutons ont besoin d'environ 1240px pour tenir sur une seule ligne. */
+@media (max-width: 1260px) {
   .header {
     flex-wrap: wrap;
     padding-block: 12px;
