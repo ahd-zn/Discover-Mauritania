@@ -1,0 +1,746 @@
+/* ==========================================================================
+   booking.css : styles de la page RÉSERVATION (booking.html)
+   Chargé APRÈS style.css (variables, base) : il utilise ses couleurs et ses polices.
+   Les sections HEADER et MODE SOMBRE reprennent celles de reviews.css :
+   la page Réservation a donc exactement le même en-tête (mêmes espaces, même bouton jour/nuit).
+   Le FOOTER a les mêmes colonnes que reviews.css, avec des marges alignées sur l'en-tête.
+   ========================================================================== */
+
+/* ===== HEADER : logo + navigation principale + choix de la langue + bouton jour/nuit + bouton d'action ===== */
+/* Même hauteur, mêmes marges et mêmes tailles de texte que l'en-tête des autres pages (style.css) */
+.header {
+  /* Espace UNIQUE du header : entre le logo, les pages, les langues, l'icône jour/nuit et le bouton.
+     Pour changer toutes les distances d'un coup, modifier seulement cette valeur. */
+  --header-space: clamp(
+    16px,
+    1.8vw,
+    32px
+  ); /* grandit avec la largeur de l'écran : 16px minimum, 32px maximum */
+
+  display: flex;
+  align-items: center; /* tous les éléments sont centrés verticalement */
+  gap: var(--header-space);
+  min-height: 78px; /* hauteur de .header-inner dans style.css */
+  padding: 0 max(28px, calc((100% - 1380px) / 2)); /* largeur max 1380px, 28px minimum de chaque côté */
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+
+/* Logo : « Discover » sur la première ligne, <span>Mauritania</span> en dessous, en or (même style que .brand) */
+.logo {
+  flex-shrink: 0;
+  font: 600 22px/0.94 var(--serif);
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+  color: var(--ink);
+  text-decoration: none;
+}
+.logo span {
+  display: block;
+  color: var(--gold);
+}
+
+/* Navigation principale (.nav) */
+.nav {
+  display: flex;
+  flex-shrink: 0; /* la navigation ne se comprime jamais : les espaces restent exacts */
+  margin-inline: auto; /* la navigation est centrée : l'espace libre est réparti à parts égales
+                                      entre le logo et la navigation, et entre la navigation et les langues */
+  gap: var(--header-space); /* même espace entre chaque page */
+}
+
+/* Choix de la langue : EN | FR | عربي */
+.lang {
+  display: flex;
+  flex-shrink: 0;
+  gap: var(--header-space); /* même espace entre EN, FR et عربي */
+}
+
+/* Liens de la navigation et des langues : même style, même hauteur (6px de marge intérieure en haut et en bas) */
+.nav a,
+.lang a {
+  position: relative;
+  padding: 6px 0;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: none;
+  white-space: nowrap;
+}
+/* Page actuelle / langue actuelle : texte doré + soulignement.
+   Le soulignement est dessiné avec ::after (position absolue) : il ne change PAS la hauteur du lien,
+   donc le texte reste parfaitement aligné avec les autres liens. */
+.nav a.active,
+.lang a.active {
+  color: var(--gold);
+}
+.nav a.active::after,
+.lang a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--gold);
+}
+
+/* Boutons : .btn = style de base, .btn-gold = variante dorée (bouton d'action) */
+.btn {
+  display: inline-block;
+  flex-shrink: 0;
+  white-space: nowrap;
+  padding: 10px 18px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 6px; /* coins arrondis : concerne le bouton de l'en-tête ET « Partager votre expérience » */
+}
+.btn-gold {
+  background: var(--gold);
+  color: #fff;
+}
+/* Bouton d'action de l'en-tête : mêmes dimensions que .top-cta dans style.css */
+.header .btn {
+  padding: 11px 14px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* Bouton jour/nuit : rond, entre le choix de la langue et le bouton d'action.
+   Les espaces autour de lui viennent de --header-space (défini dans .header) :
+   ils restent identiques même si on change la taille du bouton ci-dessous. */
+.theme-toggle {
+  /* Tailles modifiables ici (le reste du CSS suit automatiquement) */
+  --toggle-size: 28px; /* diamètre du bouton rond */
+  --toggle-icon: 16px; /* taille de l'icône lune / soleil (proche des icônes de la barre Chrome) */
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: var(--toggle-size);
+  height: var(--toggle-size);
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--sand);
+  color: var(--gold);
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+.theme-toggle:hover {
+  background: var(--line);
+}
+/* Icônes : trait doré arrondi, sans remplissage */
+.theme-toggle svg {
+  width: var(--toggle-icon);
+  height: var(--toggle-icon);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+/* Mode clair : on voit la lune (pour passer en sombre) */
+.theme-toggle .icon-sun {
+  display: none;
+}
+/* ===== /HEADER ===== */
+
+/* ===== HERO : image du désert + titre + bouton + repère GPS ===== */
+/* Marges latérales identiques à l'en-tête : le texte est aligné avec le logo */
+.booking-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: clamp(360px, 32vw, 460px);
+  padding: 56px max(28px, calc((100% - 1380px) / 2));
+  color: #fff;
+  /* 1) dégradé sombre pour la lisibilité du texte  2) photo (img/reservation-hero.jpg)  3) couleur de secours si la photo manque */
+  background:
+    linear-gradient(
+      90deg,
+      rgba(10, 19, 24, 0.85) 0%,
+      rgba(10, 19, 24, 0.5) 55%,
+      rgba(10, 19, 24, 0.15) 100%
+    ),
+    url("../img/reservation-hero.jpg") center / cover no-repeat,
+    #1b2f3b;
+}
+.hero-content {
+  max-width: 560px;
+}
+.booking-hero h1 {
+  font: 500 clamp(36px, 4.6vw, 56px) / 1.05 var(--serif);
+  letter-spacing: -0.02em;
+  color: #fff;
+  margin: 14px 0 16px;
+}
+.booking-hero p {
+  max-width: 480px;
+  margin: 0 0 26px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #e6ecef;
+}
+
+/* Eyebrow : petit texte en majuscules au-dessus des titres (avec une petite icône dans le hero) */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: var(--gold);
+}
+/* Variante pour fond sombre : or clair */
+.eyebrow-light {
+  color: var(--gold-light);
+}
+.eyebrow svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Encart « repère GPS » : en bas à droite du hero, aligné avec le bord droit de l'en-tête */
+.hero-coords {
+  position: absolute;
+  right: max(28px, calc((100% - 1380px) / 2));
+  bottom: 28px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(10, 19, 24, 0.55);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+.hero-coords svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: var(--gold-light);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.hero-coords small {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  color: #cfd8dc;
+}
+.hero-coords strong {
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+}
+/* ===== /HERO ===== */
+
+/* ===== DEMANDE DE VOYAGE : titre + étapes + formulaire + encart latéral ===== */
+.booking-section {
+  padding: 64px max(28px, calc((100% - 1380px) / 2));
+  background: var(--sand);
+}
+/* Deux colonnes : contenu principal (formulaire) | encart latéral (photo + arguments) */
+.booking-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.9fr) minmax(280px, 1fr);
+  gap: 40px;
+  align-items: start;
+}
+
+/* Titre de la section */
+.section-head h2 {
+  font: 500 clamp(28px, 3.2vw, 38px) / 1.1 var(--serif);
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 10px 0 8px;
+}
+.section-head p {
+  margin: 0 0 24px;
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
+/* ----- ÉTAPES : liste des 3 étapes (réutilisée dans le bandeau sombre) ----- */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+  border-block: 1px solid var(--line);
+}
+.steps li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 14px 16px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--ink-2);
+  border-inline-start: 1px solid var(--line);
+}
+.steps li:first-child {
+  border-inline-start: 0;
+  padding-inline-start: 0;
+}
+/* Numéro de l'étape (01, 02, 03) */
+.steps b {
+  flex-shrink: 0;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: var(--gold);
+}
+
+/* ----- FORMULAIRE : carte blanche avec les champs ----- */
+.booking-form {
+  --field-bg: #fff; /* fond des champs (changé en mode sombre) */
+  display: grid;
+  gap: 18px;
+  padding: 28px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  box-shadow: 0 10px 30px rgba(23, 45, 58, 0.06);
+}
+/* Un champ = étiquette (label) + contrôle */
+.field {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+/* Ligne de deux champs côte à côte */
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.field label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.field .optional {
+  font-weight: 400;
+  color: var(--ink-2);
+}
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--field-bg);
+  color: var(--ink);
+  font-size: 14px;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.field textarea {
+  resize: vertical;
+  min-height: 96px;
+}
+.field input::placeholder,
+.field textarea::placeholder {
+  color: var(--ink-2);
+  opacity: 0.7;
+}
+/* Listes déroulantes : flèche personnalisée à droite (le style natif du navigateur est désactivé) */
+.field select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 36px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%238a9aa1' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+}
+/* Champ actif (clic ou touche Tab) : contour doré bien visible */
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(189, 140, 60, 0.22);
+}
+
+/* Bouton d'envoi : pleine largeur */
+.btn-block {
+  display: block;
+  width: 100%;
+  padding: 14px 18px;
+  border: 0;
+  text-align: center;
+  cursor: pointer;
+}
+/* Survol / clavier des boutons dorés de cette page */
+.btn-gold {
+  transition: background-color 0.2s ease;
+}
+.btn-gold:hover,
+.btn-gold:focus-visible {
+  background: #a8792f;
+}
+
+/* Note sous le bouton : icône + texte discret */
+.form-note {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+.form-note svg {
+  flex-shrink: 0;
+  width: 15px;
+  height: 15px;
+  margin-top: 1px;
+  fill: none;
+  stroke: var(--teal);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ----- ENCART LATÉRAL : photo + arguments ----- */
+.booking-aside {
+  --aside-bg: #ebe6da; /* fond de l'encart (changé en mode sombre) */
+  overflow: hidden;
+  background: var(--aside-bg);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.aside-photo {
+  position: relative;
+  margin: 0;
+  background: var(--line); /* couleur affichée si la photo manque */
+}
+.aside-photo img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+/* Légende posée sur la photo, avec un dégradé sombre pour rester lisible */
+.aside-photo figcaption {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 28px 16px 12px;
+  font: 500 14px var(--serif);
+  color: #fff;
+  background: linear-gradient(transparent, rgba(10, 19, 24, 0.72));
+}
+.aside-body {
+  padding: 20px;
+}
+.aside-body h3 {
+  font: 500 20px / 1.25 var(--serif);
+  color: var(--ink);
+  margin: 10px 0 16px;
+}
+.aside-list {
+  display: grid;
+  gap: 10px;
+  list-style: none;
+  margin: 0 0 18px;
+  padding: 0;
+}
+.aside-list li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+.aside-list svg {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: var(--teal);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.aside-link {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--teal);
+  text-decoration: none;
+}
+.aside-link:hover {
+  text-decoration: underline;
+}
+/* ===== /DEMANDE DE VOYAGE ===== */
+
+/* ===== APPEL FINAL : bandeau sombre + rappel des 3 étapes ===== */
+.booking-cta {
+  padding: 64px max(28px, calc((100% - 1380px) / 2));
+  background: #1b2f3b;
+  color: #fff;
+}
+.cta-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: 40px;
+  align-items: center;
+}
+.booking-cta h2 {
+  max-width: 13em;
+  margin: 12px 0 0;
+  font: 500 clamp(28px, 3.2vw, 40px) / 1.15 var(--serif);
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+/* Les étapes sur fond sombre : traits clairs et texte clair */
+.booking-cta .steps {
+  margin: 0;
+  border-color: rgba(255, 255, 255, 0.16);
+}
+.booking-cta .steps li {
+  color: #cfd8dc;
+  border-inline-start-color: rgba(255, 255, 255, 0.16);
+}
+.booking-cta .steps b {
+  color: var(--gold-light);
+}
+/* ===== /APPEL FINAL ===== */
+
+/* ===== FOOTER : marque + liens + contact + droits d'auteur ===== */
+/* 3 colonnes : marque | explorer (.footer-col) | contact (.footer-col) */
+.footer {
+  display: grid;
+  grid-template-columns: 2fr 1.5fr 1.5fr;
+  gap: 30px;
+  padding: 50px max(28px, calc((100% - 1380px) / 2)) 20px; /* mêmes marges que l'en-tête : tout est aligné avec le logo */
+  background: var(--ink);
+  color: #fff;
+}
+.footer a,
+.footer span {
+  display: block;
+  color: #cfd8dc;
+  font-size: 12px;
+  text-decoration: none;
+  margin: 6px 0;
+}
+.footer h4 {
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: var(--gold-light);
+}
+/* Logo du pied de page : « Discover » en blanc, « Mauritania » en or (remplace la règle générale .footer span) */
+.footer .logo {
+  color: #fff;
+  font-size: 22px; /* même taille que le logo de l'en-tête (la règle .footer a le rendait trop petit) */
+  margin: 0;
+}
+/* Phrase d'accroche et sous-titre sous le logo */
+.footer-brand p {
+  margin: 14px 0 6px;
+  font-size: 13px;
+  color: var(--footer-text);
+}
+.footer-brand small {
+  font-size: 11px;
+  color: var(--footer-text);
+  opacity: 0.8;
+}
+.footer .logo span {
+  color: var(--gold);
+  font-size: inherit; /* « Mauritania » garde la même taille que « Discover » */
+  margin: 0;
+}
+/* Ligne des droits d'auteur : occupe toute la largeur sous les 3 colonnes */
+.footer-bottom {
+  grid-column: 1/-1;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #ffffff22;
+  padding-top: 14px;
+  font-size: 10px;
+}
+/* ===== /FOOTER ===== */
+
+/* ===== MODE SOMBRE : couleurs alternatives activées par <html data-theme="dark"> ===== */
+/* On redéfinit seulement les variables : tout le site change de couleur automatiquement */
+:root[data-theme="dark"] {
+  color-scheme: dark; /* barres de défilement, calendrier et champs de formulaire sombres */
+  --ink: #f3efe6; /* texte principal : devient clair */
+  --ink-2: #b9c5ca; /* texte secondaire */
+  --sand: #0e1a21; /* fond de la page */
+  --paper: #15252e; /* fond des cartes et de l'en-tête */
+  --gold: #d19a46; /* or un peu plus lumineux */
+  --gold-light: #e3bd7c;
+  --teal: #3fb3ae; /* vert-bleu plus clair pour rester lisible */
+  --line: #27404b; /* bordures */
+}
+
+/* Mode sombre : icône soleil à la place de la lune */
+:root[data-theme="dark"] .theme-toggle .icon-moon {
+  display: none;
+}
+:root[data-theme="dark"] .theme-toggle .icon-sun {
+  display: block;
+}
+
+/* Éléments qui utilisaient --ink comme FOND : on fixe une couleur sombre pour éviter un fond clair */
+:root[data-theme="dark"] .footer {
+  background: #0a1318;
+}
+/* Texte foncé sur or lumineux : meilleur contraste */
+:root[data-theme="dark"] .btn-gold {
+  color: #14232b;
+}
+:root[data-theme="dark"] .btn-gold:hover,
+:root[data-theme="dark"] .btn-gold:focus-visible {
+  background: #e3bd7c;
+}
+/* Champs du formulaire, encart latéral et bandeau final adaptés au mode sombre */
+:root[data-theme="dark"] .booking-form {
+  --field-bg: var(--sand);
+  box-shadow: none;
+}
+:root[data-theme="dark"] .booking-aside {
+  --aside-bg: #122029;
+}
+:root[data-theme="dark"] .booking-cta {
+  background: #15252e;
+}
+
+/* Transition douce lors du changement de thème (désactivée si le visiteur préfère moins d'animations) */
+body,
+.header,
+.booking-section,
+.booking-form,
+.booking-aside,
+.booking-cta,
+.field input,
+.field select,
+.field textarea,
+.footer {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  body,
+  .header,
+  .booking-section,
+  .booking-form,
+  .booking-aside,
+  .booking-cta,
+  .field input,
+  .field select,
+  .field textarea,
+  .footer,
+  .theme-toggle {
+    transition: none;
+  }
+}
+/* ===== /MODE SOMBRE ===== */
+
+/* ===== RESPONSIVE : écrans moyens, tablette et mobile ===== */
+
+/* Écrans moyens et tablette (jusqu'à 1260px) : l'en-tête passe à la ligne et la navigation occupe sa propre ligne (défilement horizontal).
+   Les 9 pages + langues + boutons ont besoin d'environ 1240px pour tenir sur une seule ligne. */
+@media (max-width: 1260px) {
+  .header {
+    flex-wrap: wrap;
+    padding-block: 12px;
+    row-gap: 8px;
+  }
+  .nav {
+    order: 3;
+    flex-basis: 100%;
+    flex-shrink: 1;
+    margin-inline-start: 0;
+    justify-content: flex-start;
+    overflow-x: auto;
+  }
+}
+
+/* Tablette (jusqu'à 980px) : le formulaire et l'encart latéral passent l'un sous l'autre */
+@media (max-width: 980px) {
+  .booking-layout,
+  .cta-inner {
+    grid-template-columns: 1fr;
+  }
+  .booking-aside {
+    max-width: 560px;
+  }
+}
+
+/* Mobile (jusqu'à 768px) : pied de page en une seule colonne */
+@media (max-width: 768px) {
+  .footer {
+    grid-template-columns: 1fr;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    gap: 6px;
+  }
+}
+
+/* Petit mobile (jusqu'à 600px) : champs en une colonne, étapes empilées, repère GPS sous le texte */
+@media (max-width: 600px) {
+  .booking-hero {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 28px;
+    padding-block: 44px;
+  }
+  .hero-coords {
+    position: static;
+  }
+  .booking-section,
+  .booking-cta {
+    padding-block: 44px;
+  }
+  .booking-form {
+    padding: 20px;
+  }
+  .field-row {
+    grid-template-columns: 1fr;
+  }
+  .steps {
+    grid-template-columns: 1fr;
+  }
+  .steps li,
+  .steps li:first-child {
+    padding-inline: 0;
+    border-inline-start: 0;
+    border-top: 1px solid var(--line);
+  }
+  .steps li:first-child {
+    border-top: 0;
+  }
+  .booking-cta .steps li {
+    border-top-color: rgba(255, 255, 255, 0.16);
+  }
+  /* 16px minimum : évite le zoom automatique de l'iPhone dans les champs */
+  .field input,
+  .field select,
+  .field textarea {
+    font-size: 16px;
+  }
+}
+/* ===== /RESPONSIVE ===== */
