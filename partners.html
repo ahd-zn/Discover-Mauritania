@@ -1,1 +1,170 @@
-<!--  -->
+<!doctype html>
+<!-- Page en français par défaut : lang="fr" (la version arabe utilisera dir="rtl") -->
+<html lang="fr">
+  <head>
+    <!-- Encodage et affichage correct sur mobile -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Description courte pour Google -->
+    <meta name="description" content="Partenaires de Discover Mauritania : présentez votre activité locale." />
+    <title>Partenaires | Discover Mauritania</title>
+    <!-- Icônes du site -->
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml" sizes="any" />
+    <link rel="icon" href="img/favicon.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="img/apple-icon.png" sizes="180x180" />
+    <!-- CSS global d'abord, puis le CSS de cette page -->
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link rel="stylesheet" href="CSS/partners.css" />
+  </head>
+  <body>
+    <!-- ===== HEADER : logo + menu + langues + bouton jour/nuit + bouton d'action ===== -->
+    <header class="header">
+      <!-- Logo : retour à l'accueil -->
+      <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
+      <!-- Menu principal : la page actuelle a la classe "active" -->
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="experiences.html">Expériences</a>
+        <a href="guides.html">Guides locaux</a>
+        <a href="stays.html">Hébergements</a>
+        <a href="reviews.html">Avis</a>
+        <a href="booking.html">Réservations</a>
+        <a href="partners.html" class="active" aria-current="page">Partenaires</a>
+        <a href="about.html">Notre histoire</a>
+      </nav>
+      <!-- Choix de la langue : FR est actif par défaut -->
+      <div class="lang">
+        <a href="#" lang="en" hreflang="en">EN</a>
+        <a href="#" lang="fr" hreflang="fr" class="active" aria-current="true">FR</a>
+        <a href="#" lang="ar" hreflang="ar">AR</a>
+      </div>
+      <!-- Bouton jour/nuit : lune en mode clair, soleil en mode sombre -->
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Activer le mode sombre" aria-pressed="false" title="Mode sombre">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" /></svg>
+      </button>
+      <!-- Bouton d'action doré -->
+      <a href="booking.html" class="btn btn-gold">Préparer le voyage ↗</a>
+    </header>
+    <!-- ===== /HEADER ===== -->
+
+    <main>
+      <!-- ===== HERO : grande image + texte blanc par-dessus ===== -->
+      <section class="hero">
+        <!-- Image de fond (remplaçable) -->
+        <div class="media hero-bg" role="img" aria-label="Vieille cité de pierre et palmeraie">
+            <!-- IMAGE : pour mettre votre photo, supprimez le <svg> et écrivez : <img src="img/ma-photo.jpg" alt="Vieille cité de pierre et palmeraie" /> -->
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dhar%20Tichitt%20and%20Town.jpg?width=1800" alt="Vill">          </div>
+        <div class="hero-content">
+          <span class="eyebrow">UNE COMMUNAUTÉ TOURISTIQUE LOCALE PLUS FORTE</span>
+          <h1>Faites partie du voyage.</h1>
+          <p>Guide mauritanien, maison d'hôtes, camp, chauffeur ou prestataire d'activités ? Présentez votre métier et votre région aux voyageurs.</p>
+          <a href="#candidature" class="btn btn-gold">Présenter votre activité <span aria-hidden="true">↗</span></a>
+          <!-- Ligne fine avec petits textes en bas du hero -->
+          <div class="hero-line"><span>LOCAL KNOWLEDGE · SHARED WITH CARE</span><span>ADRAR · ATLANTIC COAST · NOUAKCHOTT</span></div>
+        </div>
+      </section>
+      <!-- ===== /HERO ===== -->
+
+      <!-- ===== 01 / PARTENAIRES LOCAUX : texte à gauche, 4 points à droite ===== -->
+      <section class="section split">
+        <div class="split-text">
+          <span class="eyebrow">01 / PARTENAIRES LOCAUX</span>
+          <h2>Le savoir local change tout</h2>
+          <p>Votre expérience aide les voyageurs à découvrir la Mauritanie avec plus de contexte, d'attention et de liens humains.</p>
+          <p class="where"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>De Nouakchott à l'Adrar et à la côte Atlantique</p>
+        </div>
+        <div class="features">
+            <!-- Point 01 -->
+            <article class="feature"><span class="num">01</span><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 15c0-4 3-7 8-7 0 5-3 8-8 8"/></svg></span><h3>Ancré en Mauritanie</h3><p>Présentez les communautés, les lieux et le savoir-faire qui fondent votre activité.</p></article>
+            <!-- Point 02 -->
+            <article class="feature"><span class="num">02</span><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></span><h3>Des informations claires</h3><p>Précisez ce qui est inclus, votre zone d'activité, la durée et les exigences pratiques.</p></article>
+            <!-- Point 03 -->
+            <article class="feature"><span class="num">03</span><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v6c0 4 3 7 7 9 4-2 7-5 7-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Accueil et sécurité</h3><p>Annoncez les attentes clairement et expliquez les mesures de sécurité pertinentes.</p></article>
+            <!-- Point 04 -->
+            <article class="feature"><span class="num">04</span><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><h3>Respect des lieux</h3><p>Montrez comment votre service valorise la culture, les moyens de subsistance et la nature.</p></article>
+        </div>
+      </section>
+      <!-- ===== /01 ===== -->
+
+      <!-- ===== 02 / PRÉSENTER VOTRE ACTIVITÉ : texte + formulaire ===== -->
+      <section class="section split" id="candidature">
+        <div class="split-text">
+          <span class="eyebrow">02 / PRÉSENTER VOTRE ACTIVITÉ</span>
+          <h2>Présentez votre service local</h2>
+          <p>Aidez-nous à comprendre votre activité et le service proposé.</p>
+          <p class="note"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>Une bonne collaboration commence par une présentation claire ; toute publication nécessitera un examen et une validation.</p>
+          <h3>Et ensuite ?</h3>
+          <p class="small">Un véritable programme de partenaires nécessite une procédure de vérification et d'intégration avant publication.</p>
+        </div>
+        <!-- Formulaire de démonstration (rien n'est envoyé) -->
+        <form class="form" action="#" method="post" novalidate>
+            <label class="field "><span>Nom de l'entreprise / organisation</span><input type="text" name="entreprise" placeholder="" /></label>
+            <label class="field "><span>Personne à contacter</span><input type="text" name="contact" placeholder="" /></label>
+            <label class="field "><span>Adresse e-mail</span><input type="email" name="email" placeholder="" /></label>
+            <label class="field "><span>Téléphone / WhatsApp (facultatif)</span><input type="tel" name="tel" placeholder="" /></label>
+            <label class="field full"><span>Type de service</span><select name="type"><option value="">Choisir un type de service</option><option>Guide local</option><option>Maison d'hôtes</option><option>Camp</option><option>Transport / chauffeur</option><option>Activité / expérience</option></select></label>
+            <label class="field full"><span>Nom du service ou de l'expérience</span><input type="text" name="service" placeholder="" /></label>
+            <label class="field "><span>Ville, région ou zone desservie</span><input type="text" name="zone" placeholder="" /></label>
+            <label class="field "><span>Langues proposées</span><input type="text" name="langues" placeholder="العربية · Français · English" /></label>
+            <label class="field full"><span>Décrivez votre service</span><textarea name="description" rows="5" placeholder="Que proposez-vous ? À qui ? Ajoutez les informations utiles aux voyageurs."></textarea></label>
+          <label class="check"><input type="checkbox" name="accord" /><span>Je confirme être autorisé à représenter cette entreprise et accepte d'être contacté au sujet de cette candidature.</span></label>
+          <button type="submit" class="btn btn-gold btn-wide">Préparer ma candidature <span aria-hidden="true">↗</span></button>
+          <p class="demo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v6c0 4 3 7 7 9 4-2 7-5 7-9V6z"/><path d="m9 12 2 2 4-4"/></svg>Formulaire de démonstration — les candidatures ne sont pas encore envoyées, stockées, examinées ou publiées depuis cette page.</p>
+        </form>
+      </section>
+      <!-- ===== /02 ===== -->
+
+      <!-- ===== BANDEAU FINAL : fond bleu nuit ===== -->
+      <section class="cta-band">
+        <div class="cta-inner">
+          <div>
+            <span class="eyebrow">UNE COMMUNAUTÉ TOURISTIQUE LOCALE PLUS FORTE</span>
+            <h2>Le savoir local mérite d'être partagé</h2>
+          </div>
+          <a href="booking.html" class="btn btn-gold">Préparer un voyage <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+      <!-- ===== /BANDEAU FINAL ===== -->
+    </main>
+
+    <!-- ===== FOOTER : marque + liens + contact + droits d'auteur ===== -->
+    <footer class="footer">
+      <!-- Colonne 1 : logo et slogan -->
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
+        <p>Des personnes. Des lieux. Un lien plus profond.</p>
+        <small>Une découverte de la Mauritanie racontée localement.</small>
+      </div>
+      <!-- Colonne 2 : liens vers les pages -->
+      <nav class="footer-col" aria-label="Explorer">
+        <h4>EXPLORER</h4>
+        <a href="index.html">Accueil</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="experiences.html">Expériences</a>
+        <a href="guides.html">Guides locaux</a>
+        <a href="stays.html">Hébergements</a>
+        <a href="reviews.html">Avis</a>
+        <a href="booking.html">Réservations</a>
+        <a href="partners.html">Partenaires</a>
+        <a href="about.html">Notre histoire</a>
+      </nav>
+      <!-- Colonne 3 : contact -->
+      <div class="footer-col">
+        <h4>NOUS CONTACTER</h4>
+        <a href="mailto:hello@discovermauritania.example">hello@discovermauritania.example</a>
+        <span>Nouakchott · Mauritanie</span>
+      </div>
+      <!-- Ligne du bas : droits d'auteur -->
+      <div class="footer-bottom">
+        <small>© 2027 Tous droits réservés</small>
+        <small>Contenu de projet étudiant.</small>
+      </div>
+    </footer>
+    <!-- ===== /FOOTER ===== -->
+
+    <!-- JavaScript commun à toutes les pages (bouton jour/nuit) -->
+    <script src="JavaScript/main.js"></script>
+  </body>
+</html>

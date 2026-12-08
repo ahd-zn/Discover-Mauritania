@@ -1,0 +1,213 @@
+/* ==== guides.css : styles propres à la page Guides locaux (chargé après style.css) ==== */
+/* ===== HEADER : logo + menu + langues + bouton jour/nuit + bouton d'action ===== */
+/* Le header est une ligne flex : tous les éléments sont centrés verticalement */
+.header {
+  --header-space: 16px; /* UNE seule valeur pour tous les espaces du header */
+  display: flex;
+  align-items: center;
+  gap: var(--header-space);
+  min-height: 78px;
+  padding: 0 max(28px, calc((100% - 1380px) / 2)); /* largeur max 1380px */
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+/* Logo : « Discover » puis « Mauritania » en or en dessous */
+.logo {
+  flex-shrink: 0;
+  font: 600 22px/0.94 var(--serif);
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+  color: var(--ink);
+}
+.logo span { display: block; color: var(--gold); }
+/* Menu : poussé vers la droite avec margin-inline-start (marche aussi en RTL) */
+.nav { display: flex; flex-shrink: 0; margin-inline-start: auto; gap: var(--header-space); }
+/* Langues : EN | FR | AR */
+.lang { display: flex; flex-shrink: 0; gap: var(--header-space); }
+/* Liens du menu et des langues : même style */
+.nav a, .lang a {
+  position: relative;
+  padding: 6px 0;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+}
+/* Lien actif : texte doré + trait doré dessiné avec ::after */
+.nav a.active, .lang a.active { color: var(--gold); }
+.nav a.active::after, .lang a.active::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 2px;
+  background: var(--gold);
+}
+/* Boutons : .btn = base, .btn-gold = bouton doré */
+.btn {
+  display: inline-block;
+  flex-shrink: 0;
+  white-space: nowrap;
+  padding: 10px 18px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 6px;
+}
+.btn-gold { background: var(--gold); color: #fff; }
+/* Bouton du header : un peu plus petit */
+.header .btn { padding: 11px 14px; font-size: 10px; font-weight: 700; }
+/* Bouton rond jour/nuit */
+.theme-toggle {
+  --toggle-size: 30px;
+  --toggle-icon: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: var(--toggle-size);
+  height: var(--toggle-size);
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--sand);
+  color: #a8792f;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.theme-toggle:hover { background: var(--line); }
+/* Icônes : simple trait arrondi, sans remplissage */
+.theme-toggle svg {
+  width: var(--toggle-icon);
+  height: var(--toggle-icon);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+/* Mode clair : on cache le soleil */
+.theme-toggle .icon-sun { display: none; }
+/* ===== /HEADER ===== */
+
+/* ===== BASE DES SECTIONS : titre de page, eyebrow, conteneur, filtres ===== */
+/* Bloc titre en haut de la page */
+.page-hero { text-align: center; padding: 60px 6% 40px; background: var(--sand); }
+/* Eyebrow : petit texte doré au-dessus du titre */
+.eyebrow { font-size: 10px; letter-spacing: 0.2em; color: var(--gold); font-weight: 700; }
+.page-hero h1 {
+  font-family: var(--serif);
+  font-size: clamp(32px, 5vw, 48px);
+  color: var(--ink);
+  margin: 12px 0;
+}
+.page-hero p { max-width: 560px; margin: 0 auto; font-size: 13px; color: var(--ink-2); }
+/* Conteneur des contenus (largeur max 1240px) */
+.section { width: min(1240px, calc(100% - 56px)); margin: 0 auto; padding: 0 0 60px; }
+/* Filtres : boutons ronds (chips) */
+.filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 28px; }
+.chip {
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: none;
+  color: var(--ink);
+  font-size: 11px;
+  cursor: pointer;
+}
+.chip.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+/* Petit texte de remarque sous les contenus */
+.disclaimer { text-align: center; font-size: 10px; color: var(--ink-2); margin: 24px 0; }
+/* ===== /BASE DES SECTIONS ===== */
+
+/* ===== PROFILS DES GUIDES ===== */
+/* Grille de 4 colonnes */
+.guide-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+/* Carte centrée avec photo ronde */
+.guide-card { padding: 26px 18px; text-align: center; background: var(--paper); border: 1px solid var(--line); transition: transform 0.2s ease, border-color 0.3s ease, background-color 0.3s ease; }
+.guide-card:hover { transform: translateY(-3px); }
+.guide-card img { width: 96px; height: 96px; margin: 0 auto 14px; border-radius: 50%; object-fit: cover; border: 2px solid var(--gold-light); }
+.guide-card h3 { font-size: 17px; margin: 0 0 4px; }
+.zone { font-size: 11px; font-weight: 600; color: var(--teal); margin: 0; }
+.spec { font-size: 12px; color: var(--ink-2); margin: 6px 0 12px; }
+/* Langues parlées : petite pastille */
+.langs-list { display: inline-block; padding: 3px 12px; margin-bottom: 16px; border: 1px solid var(--line); border-radius: 20px; font-size: 10px; letter-spacing: 0.08em; color: var(--ink-2); }
+/* ===== /PROFILS DES GUIDES ===== */
+
+/* ===== FOOTER : 3 colonnes (marque | explorer | contact) + ligne du bas ===== */
+.footer {
+  display: grid;
+  grid-template-columns: 2fr 1.5fr 1.5fr;
+  gap: 30px;
+  padding: 50px 6% 20px;
+  background: var(--ink);
+  color: #fff;
+}
+/* Liens et textes du footer : un par ligne */
+.footer a, .footer span {
+  display: block;
+  color: #cfd8dc;
+  font-size: 12px;
+  margin: 6px 0;
+}
+.footer h4 { font-size: 10px; letter-spacing: 0.2em; color: var(--gold-light); }
+/* Logo du footer : blanc + or */
+.footer .logo { color: #fff; }
+.footer .logo span { color: var(--gold); margin: 0; }
+/* Droits d'auteur : toute la largeur */
+.footer-bottom {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #ffffff22;
+  padding-top: 14px;
+  font-size: 10px;
+}
+/* ===== /FOOTER ===== */
+
+/* ===== MODE SOMBRE : on change seulement les variables (activé par <html data-theme="dark">) ===== */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #f3efe6;
+  --ink-2: #b9c5ca;
+  --sand: #0e1a21;
+  --paper: #15252e;
+  --gold: #d19a46;
+  --gold-light: #e3bd7c;
+  --teal: #3fb3ae;
+  --line: #27404b;
+}
+/* Mode sombre : soleil à la place de la lune */
+:root[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+:root[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+/* Éléments qui utilisaient --ink comme fond : on fixe une couleur sombre */
+:root[data-theme="dark"] .footer { background: #0a1318; }
+:root[data-theme="dark"] .chip.active { background: var(--gold); border-color: var(--gold); color: #14232b; }
+:root[data-theme="dark"] .btn-gold { color: #14232b; }
+
+/* Transition douce au changement de thème */
+body, .header, .chip, .footer, .guide-card {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+/* Si le visiteur préfère moins d'animations : pas de transition */
+@media (prefers-reduced-motion: reduce) {
+  body, .header, .chip, .footer, .guide-card, .theme-toggle { transition: none; }
+}
+/* ===== /MODE SOMBRE ===== */
+
+/* ===== ARABE (RTL) : le sens de lecture est inversé, la police change ===== */
+body[dir="rtl"] .logo, body[dir="rtl"] .eyebrow { letter-spacing: 0; }
+body[dir="rtl"] .nav a, body[dir="rtl"] .lang a, body[dir="rtl"] .btn { font-family: "Noto Sans Arabic", var(--sans), sans-serif; }
+/* ===== /ARABE ===== */
+
+/* ===== RESPONSIVE ===== */
+/* Tablette (jusqu'à 1180px) : le menu passe sur sa propre ligne et défile horizontalement */
+@media (max-width: 1180px) {
+  .header { flex-wrap: wrap; padding-block: 12px; row-gap: 8px; }
+  .nav { order: 3; flex-basis: 100%; flex-shrink: 1; margin-inline-start: 0; overflow-x: auto; }
+  .guide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+/* Mobile (jusqu'à 768px) : une seule colonne */
+@media (max-width: 768px) {
+  .footer { grid-template-columns: 1fr; }
+  .guide-grid { grid-template-columns: 1fr; }
+}
+/* ===== /RESPONSIVE ===== */

@@ -1,1 +1,177 @@
+<!doctype html>
+<!-- Page en français par défaut : lang="fr" (la version arabe utilisera dir="rtl") -->
+<html lang="fr">
+  <head>
+    <!-- Encodage et affichage correct sur mobile -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Description courte pour Google -->
+    <meta name="description" content="Hébergements en Mauritanie : maisons d'hôtes, campements, hôtels." />
+    <title>Hébergements | Discover Mauritania</title>
+    <!-- Icônes du site -->
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml" sizes="any" />
+    <link rel="icon" href="img/favicon.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="img/apple-icon.png" sizes="180x180" />
+    <!-- CSS global d'abord, puis le CSS de cette page -->
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link rel="stylesheet" href="CSS/stays.css" />
+  </head>
+  <body>
+    <!-- ===== HEADER : logo + menu + langues + bouton jour/nuit + bouton d'action ===== -->
+    <header class="header">
+      <!-- Logo : retour à l'accueil -->
+      <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
+      <!-- Menu principal : la page actuelle a la classe "active" -->
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="experiences.html">Expériences</a>
+        <a href="guides.html">Guides locaux</a>
+        <a href="stays.html" class="active" aria-current="page">Hébergements</a>
+        <a href="reviews.html">Avis</a>
+        <a href="booking.html">Réservations</a>
+        <a href="partners.html">Partenaires</a>
+        <a href="about.html">Notre histoire</a>
+      </nav>
+      <!-- Choix de la langue : FR est actif par défaut -->
+      <div class="lang">
+        <a href="#" lang="en" hreflang="en">EN</a>
+        <a href="#" lang="fr" hreflang="fr" class="active" aria-current="true">FR</a>
+        <a href="#" lang="ar" hreflang="ar">AR</a>
+      </div>
+      <!-- Bouton jour/nuit : lune en mode clair, soleil en mode sombre -->
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Activer le mode sombre" aria-pressed="false" title="Mode sombre">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" /></svg>
+      </button>
+      <!-- Bouton d'action doré -->
+      <a href="booking.html" class="btn btn-gold">Préparer le voyage ↗</a>
+    </header>
+    <!-- ===== /HEADER ===== -->
 
+    <main>
+      <!-- ===== HERO : titre de la page ===== -->
+      <section class="page-hero">
+        <span class="eyebrow">SE POSER</span>
+        <h1>Dormir autrement</h1>
+        <p>Maisons d'hôtes, campements et petits hôtels choisis pour leur accueil.</p>
+      </section>
+      <!-- ===== /HERO ===== -->
+
+      <!-- ===== HÉBERGEMENTS : filtres + cartes ===== -->
+      <section class="section">
+        <!-- Filtres (À FAIRE : relier avec JavaScript) -->
+        <div class="filters">
+          <button type="button" class="chip active">Tous</button>
+          <button type="button" class="chip">Maison d'hôtes</button>
+          <button type="button" class="chip">Campement</button>
+          <button type="button" class="chip">Hôtel</button>
+          <button type="button" class="chip">Chez l'habitant</button>
+        </div>
+        <!-- Grille : 3 colonnes, une carte = un hébergement -->
+        <div class="stay-grid">
+          <!-- Hébergement : Auberge de Chinguetti -->
+          <article class="stay-card">
+            <img src="img/auberge.jpg" alt="Auberge de Chinguetti" width="400" height="260" loading="lazy" />
+            <div class="stay-body">
+              <span class="tag">Maison d'hôtes</span>
+              <h3>Auberge de Chinguetti</h3>
+              <p class="feat">Petit-déjeuner · Terrasse · Wi-Fi</p>
+              <div class="price">À partir de <strong>45 €</strong> / nuit</div>
+            </div>
+          </article>
+          <!-- Hébergement : Camp de l'Adrar -->
+          <article class="stay-card">
+            <img src="img/camp.jpg" alt="Camp de l'Adrar" width="400" height="260" loading="lazy" />
+            <div class="stay-body">
+              <span class="tag">Campement</span>
+              <h3>Camp de l'Adrar</h3>
+              <p class="feat">Dîner inclus · Tentes · Feu de camp</p>
+              <div class="price">À partir de <strong>70 €</strong> / nuit</div>
+            </div>
+          </article>
+          <!-- Hébergement : Hôtel Atlantique, Nouakchott -->
+          <article class="stay-card">
+            <img src="img/hotel.jpg" alt="Hôtel Atlantique, Nouakchott" width="400" height="260" loading="lazy" />
+            <div class="stay-body">
+              <span class="tag">Hôtel</span>
+              <h3>Hôtel Atlantique, Nouakchott</h3>
+              <p class="feat">Climatisation · Piscine · Wi-Fi</p>
+              <div class="price">À partir de <strong>95 €</strong> / nuit</div>
+            </div>
+          </article>
+          <!-- Hébergement : Gîte de l'oasis de Terjit -->
+          <article class="stay-card">
+            <img src="img/oasis.jpg" alt="Gîte de l'oasis de Terjit" width="400" height="260" loading="lazy" />
+            <div class="stay-body">
+              <span class="tag">Gîte</span>
+              <h3>Gîte de l'oasis de Terjit</h3>
+              <p class="feat">Cuisine locale · Jardin · Source</p>
+              <div class="price">À partir de <strong>55 €</strong> / nuit</div>
+            </div>
+          </article>
+          <!-- Hébergement : Maison de Nouamghar -->
+          <article class="stay-card">
+            <img src="img/nouamghar.jpg" alt="Maison de Nouamghar" width="400" height="260" loading="lazy" />
+            <div class="stay-body">
+              <span class="tag">Chez l'habitant</span>
+              <h3>Maison de Nouamghar</h3>
+              <p class="feat">Repas de poisson · Plage · Hôtes</p>
+              <div class="price">À partir de <strong>40 €</strong> / nuit</div>
+            </div>
+          </article>
+          <!-- Hébergement : Maison de pierre à Ouadane -->
+          <article class="stay-card">
+            <img src="img/ouadane.jpg" alt="Maison de pierre à Ouadane" width="400" height="260" loading="lazy" />
+            <div class="stay-body">
+              <span class="tag">Maison d'hôtes</span>
+              <h3>Maison de pierre à Ouadane</h3>
+              <p class="feat">Patio · Petit-déjeuner · Vue</p>
+              <div class="price">À partir de <strong>50 €</strong> / nuit</div>
+            </div>
+          </article>
+        </div>
+        <p class="disclaimer">Prix d'exemple pour la maquette.</p>
+      </section>
+      <!-- ===== /HÉBERGEMENTS ===== -->
+    </main>
+
+    <!-- ===== FOOTER : marque + liens + contact + droits d'auteur ===== -->
+    <footer class="footer">
+      <!-- Colonne 1 : logo et slogan -->
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
+        <p>Des personnes. Des lieux. Un lien plus profond.</p>
+        <small>Une découverte de la Mauritanie racontée localement.</small>
+      </div>
+      <!-- Colonne 2 : liens vers les pages -->
+      <nav class="footer-col" aria-label="Explorer">
+        <h4>EXPLORER</h4>
+        <a href="index.html">Accueil</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="experiences.html">Expériences</a>
+        <a href="guides.html">Guides locaux</a>
+        <a href="stays.html">Hébergements</a>
+        <a href="reviews.html">Avis</a>
+        <a href="booking.html">Réservations</a>
+        <a href="partners.html">Partenaires</a>
+        <a href="about.html">Notre histoire</a>
+      </nav>
+      <!-- Colonne 3 : contact -->
+      <div class="footer-col">
+        <h4>NOUS CONTACTER</h4>
+        <a href="mailto:hello@discovermauritania.example">hello@discovermauritania.example</a>
+        <span>Nouakchott · Mauritanie</span>
+      </div>
+      <!-- Ligne du bas : droits d'auteur -->
+      <div class="footer-bottom">
+        <small>© 2027 Tous droits réservés</small>
+        <small>Contenu de projet étudiant.</small>
+      </div>
+    </footer>
+    <!-- ===== /FOOTER ===== -->
+
+    <!-- JavaScript commun à toutes les pages (bouton jour/nuit) -->
+    <script src="JavaScript/main.js"></script>
+  </body>
+</html>

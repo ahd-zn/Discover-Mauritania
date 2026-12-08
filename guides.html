@@ -1,0 +1,153 @@
+<!doctype html>
+<!-- Page en français par défaut : lang="fr" (la version arabe utilisera dir="rtl") -->
+<html lang="fr">
+  <head>
+    <!-- Encodage et affichage correct sur mobile -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Description courte pour Google -->
+    <meta name="description" content="Guides locaux de Mauritanie : histoire, désert, nature et gastronomie." />
+    <title>Guides locaux | Discover Mauritania</title>
+    <!-- Icônes du site -->
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml" sizes="any" />
+    <link rel="icon" href="img/favicon.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="img/apple-icon.png" sizes="180x180" />
+    <!-- CSS global d'abord, puis le CSS de cette page -->
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link rel="stylesheet" href="CSS/guides.css" />
+  </head>
+  <body>
+    <!-- ===== HEADER : logo + menu + langues + bouton jour/nuit + bouton d'action ===== -->
+    <header class="header">
+      <!-- Logo : retour à l'accueil -->
+      <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
+      <!-- Menu principal : la page actuelle a la classe "active" -->
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="experiences.html">Expériences</a>
+        <a href="guides.html" class="active" aria-current="page">Guides locaux</a>
+        <a href="stays.html">Hébergements</a>
+        <a href="reviews.html">Avis</a>
+        <a href="booking.html">Réservations</a>
+        <a href="partners.html">Partenaires</a>
+        <a href="about.html">Notre histoire</a>
+      </nav>
+      <!-- Choix de la langue : FR est actif par défaut -->
+      <div class="lang">
+        <a href="#" lang="en" hreflang="en">EN</a>
+        <a href="#" lang="fr" hreflang="fr" class="active" aria-current="true">FR</a>
+        <a href="#" lang="ar" hreflang="ar">AR</a>
+      </div>
+      <!-- Bouton jour/nuit : lune en mode clair, soleil en mode sombre -->
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Activer le mode sombre" aria-pressed="false" title="Mode sombre">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" /></svg>
+      </button>
+      <!-- Bouton d'action doré -->
+      <a href="booking.html" class="btn btn-gold">Préparer le voyage ↗</a>
+    </header>
+    <!-- ===== /HEADER ===== -->
+
+    <main>
+      <!-- ===== HERO : titre de la page ===== -->
+      <section class="page-hero">
+        <span class="eyebrow">LES VISAGES DU VOYAGE</span>
+        <h1>Des guides d'ici</h1>
+        <p>Des habitants qui connaissent chaque piste, chaque histoire et chaque famille.</p>
+      </section>
+      <!-- ===== /HERO ===== -->
+
+      <!-- ===== GUIDES : filtres + profils ===== -->
+      <section class="section">
+        <!-- Filtres (À FAIRE : relier avec JavaScript) -->
+        <div class="filters">
+          <button type="button" class="chip active">Tous</button>
+          <button type="button" class="chip">Culture</button>
+          <button type="button" class="chip">Désert</button>
+          <button type="button" class="chip">Nature</button>
+          <button type="button" class="chip">Ville</button>
+        </div>
+        <!-- Grille : 4 colonnes, une carte = un guide -->
+        <div class="guide-grid">
+          <!-- Guide : Mohamed Ould A. -->
+          <article class="guide-card">
+            <img src="img/guide-1.jpg" alt="Portrait de Mohamed Ould A." width="96" height="96" loading="lazy" />
+            <h3>Mohamed Ould A.</h3>
+            <p class="zone">Chinguetti & Ouadane</p>
+            <p class="spec">Histoire et manuscrits</p>
+            <div class="langs-list">FR · EN · AR</div>
+            <a href="#" class="btn btn-gold">Contacter ↗</a>
+          </article>
+          <!-- Guide : Aïcha Mint S. -->
+          <article class="guide-card">
+            <img src="img/guide-2.jpg" alt="Portrait de Aïcha Mint S." width="96" height="96" loading="lazy" />
+            <h3>Aïcha Mint S.</h3>
+            <p class="zone">Nouakchott & côte</p>
+            <p class="spec">Gastronomie et artisanat</p>
+            <div class="langs-list">FR · AR</div>
+            <a href="#" class="btn btn-gold">Contacter ↗</a>
+          </article>
+          <!-- Guide : Sidi Brahim -->
+          <article class="guide-card">
+            <img src="img/guide-3.jpg" alt="Portrait de Sidi Brahim" width="96" height="96" loading="lazy" />
+            <h3>Sidi Brahim</h3>
+            <p class="zone">Adrar & Terjit</p>
+            <p class="spec">Randonnée et bivouac</p>
+            <div class="langs-list">FR · EN · AR</div>
+            <a href="#" class="btn btn-gold">Contacter ↗</a>
+          </article>
+          <!-- Guide : Fatimata D. -->
+          <article class="guide-card">
+            <img src="img/guide-4.jpg" alt="Portrait de Fatimata D." width="96" height="96" loading="lazy" />
+            <h3>Fatimata D.</h3>
+            <p class="zone">Banc d'Arguin</p>
+            <p class="spec">Nature et oiseaux</p>
+            <div class="langs-list">FR · EN</div>
+            <a href="#" class="btn btn-gold">Contacter ↗</a>
+          </article>
+        </div>
+        <p class="disclaimer">Profils d'exemple. Noms fictifs.</p>
+      </section>
+      <!-- ===== /GUIDES ===== -->
+    </main>
+
+    <!-- ===== FOOTER : marque + liens + contact + droits d'auteur ===== -->
+    <footer class="footer">
+      <!-- Colonne 1 : logo et slogan -->
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
+        <p>Des personnes. Des lieux. Un lien plus profond.</p>
+        <small>Une découverte de la Mauritanie racontée localement.</small>
+      </div>
+      <!-- Colonne 2 : liens vers les pages -->
+      <nav class="footer-col" aria-label="Explorer">
+        <h4>EXPLORER</h4>
+        <a href="index.html">Accueil</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="experiences.html">Expériences</a>
+        <a href="guides.html">Guides locaux</a>
+        <a href="stays.html">Hébergements</a>
+        <a href="reviews.html">Avis</a>
+        <a href="booking.html">Réservations</a>
+        <a href="partners.html">Partenaires</a>
+        <a href="about.html">Notre histoire</a>
+      </nav>
+      <!-- Colonne 3 : contact -->
+      <div class="footer-col">
+        <h4>NOUS CONTACTER</h4>
+        <a href="mailto:hello@discovermauritania.example">hello@discovermauritania.example</a>
+        <span>Nouakchott · Mauritanie</span>
+      </div>
+      <!-- Ligne du bas : droits d'auteur -->
+      <div class="footer-bottom">
+        <small>© 2027 Tous droits réservés</small>
+        <small>Contenu de projet étudiant.</small>
+      </div>
+    </footer>
+    <!-- ===== /FOOTER ===== -->
+
+    <!-- JavaScript commun à toutes les pages (bouton jour/nuit) -->
+    <script src="JavaScript/main.js"></script>
+  </body>
+</html>

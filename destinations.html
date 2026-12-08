@@ -1,43 +1,177 @@
-<!DOCTYPE html>
+<!doctype html>
+<!-- Page en français par défaut : lang="fr" (la version arabe utilisera dir="rtl") -->
 <html lang="fr">
+  <head>
+    <!-- Encodage et affichage correct sur mobile -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Description courte pour Google -->
+    <meta name="description" content="Destinations de Mauritanie : Chinguetti, Adrar, Banc d'Arguin et plus." />
+    <title>Destinations | Discover Mauritania</title>
+    <!-- Icônes du site -->
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml" sizes="any" />
+    <link rel="icon" href="img/favicon.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="img/apple-icon.png" sizes="180x180" />
+    <!-- CSS global d'abord, puis le CSS de cette page -->
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link rel="stylesheet" href="CSS/destinations.css" />
+  </head>
+  <body>
+    <!-- ===== HEADER : logo + menu + langues + bouton jour/nuit + bouton d'action ===== -->
+    <header class="header">
+      <!-- Logo : retour à l'accueil -->
+      <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
+      <!-- Menu principal : la page actuelle a la classe "active" -->
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="destinations.html" class="active" aria-current="page">Destinations</a>
+        <a href="experiences.html">Expériences</a>
+        <a href="guides.html">Guides locaux</a>
+        <a href="stays.html">Hébergements</a>
+        <a href="reviews.html">Avis</a>
+        <a href="booking.html">Réservations</a>
+        <a href="partners.html">Partenaires</a>
+        <a href="about.html">Notre histoire</a>
+      </nav>
+      <!-- Choix de la langue : FR est actif par défaut -->
+      <div class="lang">
+        <a href="#" lang="en" hreflang="en">EN</a>
+        <a href="#" lang="fr" hreflang="fr" class="active" aria-current="true">FR</a>
+        <a href="#" lang="ar" hreflang="ar">AR</a>
+      </div>
+      <!-- Bouton jour/nuit : lune en mode clair, soleil en mode sombre -->
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Activer le mode sombre" aria-pressed="false" title="Mode sombre">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" /></svg>
+      </button>
+      <!-- Bouton d'action doré -->
+      <a href="booking.html" class="btn btn-gold">Préparer le voyage ↗</a>
+    </header>
+    <!-- ===== /HEADER ===== -->
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Descover Mauritania</title>
-    <link rel="stylesheet" href="CSS\destinations.css">
-</head>
+    <main>
+      <!-- ===== HERO : titre de la page ===== -->
+      <section class="page-hero">
+        <span class="eyebrow">OÙ PARTIR</span>
+        <h1>Des lieux à part</h1>
+        <p>Du désert de l'Adrar à l'océan Atlantique : six étapes pour commencer.</p>
+      </section>
+      <!-- ===== /HERO ===== -->
 
-<body>
-    <nav class="navBar">
-        <ul>
-            <a href="index.html"><img class="logo" src="CSS/logo.svg" alt="logo"></a>
-            <li><a href="index.html">Accueil</a></li>
-            <li><a href="destinations.html">Destinations</a></li>
-            <li><a href="experiences.html">Experiences</a></li>
-            <li><a href="guides.html">Guides locaux</a></li>
-            <li><a href="stays.html">Hebergements</a></li>
-            <li><a href="stories.html">Avis</a></li>
-            <li><a href="trip-planner.html">Reservation</a></li>
-            <li><a href="join.html">Partenaires</a></li>
-            <li><a href="about.html">Notre histoire</a></li>
-            <li><button class="navbtn">Préparer le voyage<img src="CSS/arrowIcon.svg" class="imBtn"></button></li>
-        </ul>
-    </nav>
-    <footer>
-        <a href="index.html" class="Blogo">Discover<br><span>Mauritania</span></a>
-        <h4 class="txt">Des personnes. Des lieux. Un lien plus profond.</h4>
-        <p class="txt">Une decouverte de la Mauritanie ancree localement.</p>
-        <div class="links"><a href="index.html">Accueil</a></li>
-            <a href="destinations.html">Destinations</a>
-            <a href="experiences.html">Experiences</a>
-            <a href="guides.html">Guides locaux</a>
-            <a href="stays.html">Hebergements</a>
-            <a href="stories.html">Avis</a>
-            <a href="trip-planner.html">Reservation</a>
-            <a href="join.html">Partenaires</a>
-            <a href="about.html">Notre histoire</a></div>
+      <!-- ===== DESTINATIONS : filtres + cartes ===== -->
+      <section class="section">
+        <!-- Filtres (À FAIRE : relier avec JavaScript) -->
+        <div class="filters">
+          <button type="button" class="chip active">Toutes</button>
+          <button type="button" class="chip">Désert</button>
+          <button type="button" class="chip">Patrimoine</button>
+          <button type="button" class="chip">Nature</button>
+          <button type="button" class="chip">Ville</button>
+        </div>
+        <!-- Grille : 3 colonnes, une carte = une destination -->
+        <div class="dest-grid">
+          <!-- Destination : Chinguetti -->
+          <article class="dest-card">
+            <img src="img/chinguetti.jpg" alt="Vieille ville de Chinguetti" width="400" height="260" loading="lazy" />
+            <div class="dest-body">
+              <span class="tag">Patrimoine</span>
+              <h3>Chinguetti</h3>
+              <p>Ville sainte du désert, célèbre pour ses bibliothèques de manuscrits anciens.</p>
+              <a href="#" class="dest-link">Découvrir ›</a>
+            </div>
+          </article>
+          <!-- Destination : Adrar -->
+          <article class="dest-card">
+            <img src="img/adrar.jpg" alt="Paysage de l'Adrar" width="400" height="260" loading="lazy" />
+            <div class="dest-body">
+              <span class="tag">Désert</span>
+              <h3>Adrar</h3>
+              <p>Plateaux, oasis et dunes : le cœur spectaculaire du Sahara mauritanien.</p>
+              <a href="#" class="dest-link">Découvrir ›</a>
+            </div>
+          </article>
+          <!-- Destination : Ouadane -->
+          <article class="dest-card">
+            <img src="img/ouadane.jpg" alt="Ruines de Ouadane" width="400" height="260" loading="lazy" />
+            <div class="dest-body">
+              <span class="tag">Patrimoine</span>
+              <h3>Ouadane</h3>
+              <p>Ancienne cité caravanière en pierre, au bord du plateau.</p>
+              <a href="#" class="dest-link">Découvrir ›</a>
+            </div>
+          </article>
+          <!-- Destination : Banc d'Arguin -->
+          <article class="dest-card">
+            <img src="img/arguin.jpg" alt="Banc d'Arguin" width="400" height="260" loading="lazy" />
+            <div class="dest-body">
+              <span class="tag">Nature</span>
+              <h3>Banc d'Arguin</h3>
+              <p>Parc national où des milliers d'oiseaux migrateurs se rassemblent.</p>
+              <a href="#" class="dest-link">Découvrir ›</a>
+            </div>
+          </article>
+          <!-- Destination : Nouakchott -->
+          <article class="dest-card">
+            <img src="img/nouakchott.jpg" alt="Front de mer de Nouakchott" width="400" height="260" loading="lazy" />
+            <div class="dest-body">
+              <span class="tag">Ville</span>
+              <h3>Nouakchott</h3>
+              <p>La capitale vivante, entre marché de poissons et plage atlantique.</p>
+              <a href="#" class="dest-link">Découvrir ›</a>
+            </div>
+          </article>
+          <!-- Destination : Oasis de Terjit -->
+          <article class="dest-card">
+            <img src="img/terjit.jpg" alt="Oasis de Terjit" width="400" height="260" loading="lazy" />
+            <div class="dest-body">
+              <span class="tag">Désert</span>
+              <h3>Oasis de Terjit</h3>
+              <p>Palmiers, source chaude et falaises : une pause fraîche dans l'Adrar.</p>
+              <a href="#" class="dest-link">Découvrir ›</a>
+            </div>
+          </article>
+        </div>
+        <p class="disclaimer">Contenu d'exemple pour la maquette.</p>
+      </section>
+      <!-- ===== /DESTINATIONS ===== -->
+    </main>
+
+    <!-- ===== FOOTER : marque + liens + contact + droits d'auteur ===== -->
+    <footer class="footer">
+      <!-- Colonne 1 : logo et slogan -->
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
+        <p>Des personnes. Des lieux. Un lien plus profond.</p>
+        <small>Une découverte de la Mauritanie racontée localement.</small>
+      </div>
+      <!-- Colonne 2 : liens vers les pages -->
+      <nav class="footer-col" aria-label="Explorer">
+        <h4>EXPLORER</h4>
+        <a href="index.html">Accueil</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="experiences.html">Expériences</a>
+        <a href="guides.html">Guides locaux</a>
+        <a href="stays.html">Hébergements</a>
+        <a href="reviews.html">Avis</a>
+        <a href="booking.html">Réservations</a>
+        <a href="partners.html">Partenaires</a>
+        <a href="about.html">Notre histoire</a>
+      </nav>
+      <!-- Colonne 3 : contact -->
+      <div class="footer-col">
+        <h4>NOUS CONTACTER</h4>
+        <a href="mailto:hello@discovermauritania.example">hello@discovermauritania.example</a>
+        <span>Nouakchott · Mauritanie</span>
+      </div>
+      <!-- Ligne du bas : droits d'auteur -->
+      <div class="footer-bottom">
+        <small>© 2027 Tous droits réservés</small>
+        <small>Contenu de projet étudiant.</small>
+      </div>
     </footer>
-</body>
+    <!-- ===== /FOOTER ===== -->
 
+    <!-- JavaScript commun à toutes les pages (bouton jour/nuit) -->
+    <script src="JavaScript/main.js"></script>
+  </body>
 </html>
