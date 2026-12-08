@@ -6,7 +6,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Description courte pour Google -->
-    <meta name="description" content="Guides locaux de Mauritanie : histoire, désert, nature et gastronomie." />
+    <meta name="description" content="Guides locaux de Mauritanie : histoire, désert, nature, gastronomie." />
     <title>Guides locaux | Discover Mauritania</title>
     <!-- Icônes du site -->
     <link rel="icon" href="img/logo.svg" type="image/svg+xml" sizes="any" />
@@ -50,75 +50,123 @@
     <!-- ===== /HEADER ===== -->
 
     <main>
-      <!-- ===== HERO : titre de la page ===== -->
-      <section class="page-hero">
-        <span class="eyebrow">LES VISAGES DU VOYAGE</span>
-        <h1>Des guides d'ici</h1>
-        <p>Des habitants qui connaissent chaque piste, chaque histoire et chaque famille.</p>
+      <!-- ===== HERO : grande image + texte blanc par-dessus ===== -->
+      <section class="hero">
+        <!-- Image de fond (remplaçable) -->
+        <div class="media hero-bg">
+            <!-- IMAGE : photo en ligne (Wikimedia Commons). Pour utiliser votre fichier, remplacez le src par : img/ma-photo.jpg -->
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dhar%20Tichitt%20and%20Town.jpg?width=1800" alt="Village de pierre au pied de la falaise de Tichitt" loading="lazy" />
+          </div>
+        <div class="hero-content">
+          <span class="eyebrow">RENCONTREZ CEUX QUI CONNAISSENT LA ROUTE</span>
+          <h1>Des guides d'ici</h1>
+          <p>Des habitants qui connaissent chaque piste, chaque histoire et chaque famille.</p>
+          <!-- Ligne fine avec petits textes en bas du hero -->
+          <div class="hero-line"><span>LOCAL KNOWLEDGE · SHARED WITH CARE</span></div>
+        </div>
       </section>
       <!-- ===== /HERO ===== -->
-
-      <!-- ===== GUIDES : filtres + profils ===== -->
+      <!-- ===== CONTENU PRINCIPAL ===== -->
       <section class="section">
-        <!-- Filtres (À FAIRE : relier avec JavaScript) -->
-        <div class="filters">
-          <button type="button" class="chip active">Tous</button>
-          <button type="button" class="chip">Culture</button>
-          <button type="button" class="chip">Désert</button>
-          <button type="button" class="chip">Nature</button>
-          <button type="button" class="chip">Ville</button>
+        <!-- Barre : titre à gauche + filtres à droite (À FAIRE : relier avec JavaScript) -->
+        <div class="bar">
+          <h2><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>Les guides locaux</h2>
+          <div class="filters">
+            <button type="button" class="chip active">Tous</button>
+            <button type="button" class="chip">Désert</button>
+            <button type="button" class="chip">Culture</button>
+            <button type="button" class="chip">Nature</button>
+            <button type="button" class="chip">Ville</button>
+          </div>
         </div>
-        <!-- Grille : 4 colonnes, une carte = un guide -->
-        <div class="guide-grid">
-          <!-- Guide : Mohamed Ould A. -->
-          <article class="guide-card">
-            <img src="img/guide-1.jpg" alt="Portrait de Mohamed Ould A." width="96" height="96" loading="lazy" />
-            <h3>Mohamed Ould A.</h3>
-            <p class="zone">Chinguetti & Ouadane</p>
-            <p class="spec">Histoire et manuscrits</p>
-            <div class="langs-list">FR · EN · AR</div>
-            <a href="#" class="btn btn-gold">Contacter ↗</a>
+        <!-- Grille des cartes -->
+        <div class="grid">
+          <!-- Carte : Mohamed Ould A. -->
+          <article class="card guide">
+            <div class="card-img">
+              <div class="media " role="img" aria-label="Portrait de Mohamed Ould A.">
+            <!-- IMAGE : pour mettre votre photo, supprimez le <svg> et écrivez : <img src="img/ma-photo.jpg" alt="Portrait de Mohamed Ould A." /> -->
+            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="400" height="260" fill="#d9b36f"/><path d="M110 260 Q200 150 290 260Z" fill="#1f6f70"/><circle cx="200" cy="105" r="50" fill="#a8792f"/><path d="M148 105 Q200 30 252 105 Q252 62 200 58 Q148 62 148 105Z" fill="#172d3a"/></svg>
+          </div>
+              <span class="label">Chinguetti</span>
+            </div>
+            <div class="card-body">
+              <h3>Mohamed Ould A.</h3>
+              <p>Histoire et manuscrits</p>
+              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>Langues</dt><dd>FR · EN · AR</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5 7 21l5-3 5 3-1.5-7.5"/></svg>Expérience</dt><dd>12 ans</dd></div></dl>
+              <a href="#" class="more">Contacter ›</a>
+            </div>
           </article>
-          <!-- Guide : Aïcha Mint S. -->
-          <article class="guide-card">
-            <img src="img/guide-2.jpg" alt="Portrait de Aïcha Mint S." width="96" height="96" loading="lazy" />
-            <h3>Aïcha Mint S.</h3>
-            <p class="zone">Nouakchott & côte</p>
-            <p class="spec">Gastronomie et artisanat</p>
-            <div class="langs-list">FR · AR</div>
-            <a href="#" class="btn btn-gold">Contacter ↗</a>
+          <!-- Carte : Aïcha Mint S. -->
+          <article class="card guide">
+            <div class="card-img">
+              <div class="media " role="img" aria-label="Portrait de Aïcha Mint S.">
+            <!-- IMAGE : pour mettre votre photo, supprimez le <svg> et écrivez : <img src="img/ma-photo.jpg" alt="Portrait de Aïcha Mint S." /> -->
+            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="400" height="260" fill="#d9b36f"/><path d="M110 260 Q200 150 290 260Z" fill="#1f6f70"/><circle cx="200" cy="105" r="50" fill="#a8792f"/><path d="M148 105 Q200 30 252 105 Q252 62 200 58 Q148 62 148 105Z" fill="#172d3a"/></svg>
+          </div>
+              <span class="label">Nouakchott</span>
+            </div>
+            <div class="card-body">
+              <h3>Aïcha Mint S.</h3>
+              <p>Gastronomie et artisanat</p>
+              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>Langues</dt><dd>FR · AR</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5 7 21l5-3 5 3-1.5-7.5"/></svg>Expérience</dt><dd>8 ans</dd></div></dl>
+              <a href="#" class="more">Contacter ›</a>
+            </div>
           </article>
-          <!-- Guide : Sidi Brahim -->
-          <article class="guide-card">
-            <img src="img/guide-3.jpg" alt="Portrait de Sidi Brahim" width="96" height="96" loading="lazy" />
-            <h3>Sidi Brahim</h3>
-            <p class="zone">Adrar & Terjit</p>
-            <p class="spec">Randonnée et bivouac</p>
-            <div class="langs-list">FR · EN · AR</div>
-            <a href="#" class="btn btn-gold">Contacter ↗</a>
+          <!-- Carte : Sidi Brahim -->
+          <article class="card guide">
+            <div class="card-img">
+              <div class="media " role="img" aria-label="Portrait de Sidi Brahim">
+            <!-- IMAGE : pour mettre votre photo, supprimez le <svg> et écrivez : <img src="img/ma-photo.jpg" alt="Portrait de Sidi Brahim" /> -->
+            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="400" height="260" fill="#d9b36f"/><path d="M110 260 Q200 150 290 260Z" fill="#1f6f70"/><circle cx="200" cy="105" r="50" fill="#a8792f"/><path d="M148 105 Q200 30 252 105 Q252 62 200 58 Q148 62 148 105Z" fill="#172d3a"/></svg>
+          </div>
+              <span class="label">Adrar</span>
+            </div>
+            <div class="card-body">
+              <h3>Sidi Brahim</h3>
+              <p>Randonnée et bivouac</p>
+              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>Langues</dt><dd>FR · EN · AR</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5 7 21l5-3 5 3-1.5-7.5"/></svg>Expérience</dt><dd>15 ans</dd></div></dl>
+              <a href="#" class="more">Contacter ›</a>
+            </div>
           </article>
-          <!-- Guide : Fatimata D. -->
-          <article class="guide-card">
-            <img src="img/guide-4.jpg" alt="Portrait de Fatimata D." width="96" height="96" loading="lazy" />
-            <h3>Fatimata D.</h3>
-            <p class="zone">Banc d'Arguin</p>
-            <p class="spec">Nature et oiseaux</p>
-            <div class="langs-list">FR · EN</div>
-            <a href="#" class="btn btn-gold">Contacter ↗</a>
+          <!-- Carte : Fatimata D. -->
+          <article class="card guide">
+            <div class="card-img">
+              <div class="media " role="img" aria-label="Portrait de Fatimata D.">
+            <!-- IMAGE : pour mettre votre photo, supprimez le <svg> et écrivez : <img src="img/ma-photo.jpg" alt="Portrait de Fatimata D." /> -->
+            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="400" height="260" fill="#d9b36f"/><path d="M110 260 Q200 150 290 260Z" fill="#1f6f70"/><circle cx="200" cy="105" r="50" fill="#a8792f"/><path d="M148 105 Q200 30 252 105 Q252 62 200 58 Q148 62 148 105Z" fill="#172d3a"/></svg>
+          </div>
+              <span class="label">Banc d'Arguin</span>
+            </div>
+            <div class="card-body">
+              <h3>Fatimata D.</h3>
+              <p>Nature et oiseaux</p>
+              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>Langues</dt><dd>FR · EN</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5 7 21l5-3 5 3-1.5-7.5"/></svg>Expérience</dt><dd>10 ans</dd></div></dl>
+              <a href="#" class="more">Contacter ›</a>
+            </div>
           </article>
         </div>
-        <p class="disclaimer">Profils d'exemple. Noms fictifs.</p>
       </section>
-      <!-- ===== /GUIDES ===== -->
+      <!-- ===== /CONTENU PRINCIPAL ===== -->
+
+      <!-- ===== CITATION : grande phrase centrée ===== -->
+      <section class="quote">
+        <span class="quote-mark" aria-hidden="true">“</span>
+        <blockquote><p>Un bon guide ne montre pas seulement un lieu : il raconte ceux qui l’habitent.</p></blockquote>
+        <small>CHINGUETTI · MAURITANIA</small>
+      </section>
+      <!-- ===== /CITATION ===== -->
+      <!-- Crédits des photos -->
+      <p class="credits">Photos : Wikimedia Commons et NASA (voir la page de chaque fichier pour l'auteur et la licence).</p>
     </main>
 
     <!-- ===== FOOTER : marque + liens + contact + droits d'auteur ===== -->
     <footer class="footer">
-      <!-- Colonne 1 : logo et slogan -->
+      <!-- Colonne 1 : logo, slogan et petite phrase -->
       <div class="footer-brand">
         <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
         <p>Des personnes. Des lieux. Un lien plus profond.</p>
-        <small>Une découverte de la Mauritanie racontée localement.</small>
+        <small>Une découverte de la Mauritanie ancrée localement.</small>
       </div>
       <!-- Colonne 2 : liens vers les pages -->
       <nav class="footer-col" aria-label="Explorer">
@@ -128,21 +176,21 @@
         <a href="experiences.html">Expériences</a>
         <a href="guides.html">Guides locaux</a>
         <a href="stays.html">Hébergements</a>
-        <a href="reviews.html">Avis</a>
-        <a href="booking.html">Réservations</a>
+        <a href="booking.html">Réservation</a>
         <a href="partners.html">Partenaires</a>
-        <a href="about.html">Notre histoire</a>
       </nav>
       <!-- Colonne 3 : contact -->
       <div class="footer-col">
         <h4>NOUS CONTACTER</h4>
+        <a href="about.html">Notre histoire</a>
         <a href="mailto:hello@discovermauritania.example">hello@discovermauritania.example</a>
-        <span>Nouakchott · Mauritanie</span>
+        <span>Nouakchott · Mauritania</span>
       </div>
-      <!-- Ligne du bas : droits d'auteur -->
+      <!-- Ligne du bas : droits, mention du projet, signature -->
       <div class="footer-bottom">
-        <small>© 2027 Tous droits réservés</small>
-        <small>Contenu de projet étudiant.</small>
+        <small>© 2026 Discover Mauritania · Tous droits réservés</small>
+        <small>Concept de projet étudiant. Les offres affichées sont illustratives.</small>
+        <small>Made with care in Mauritania</small>
       </div>
     </footer>
     <!-- ===== /FOOTER ===== -->

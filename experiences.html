@@ -6,7 +6,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Description courte pour Google -->
-    <meta name="description" content="Expériences en Mauritanie : méharée, manuscrits, train du minerai, pêche." />
+    <meta name="description" content="Expériences en Mauritanie : méharée, manuscrits, pêche, train du minerai." />
     <title>Expériences | Discover Mauritania</title>
     <!-- Icônes du site -->
     <link rel="icon" href="img/logo.svg" type="image/svg+xml" sizes="any" />
@@ -50,80 +50,155 @@
     <!-- ===== /HEADER ===== -->
 
     <main>
-      <!-- ===== HERO : titre de la page ===== -->
-      <section class="page-hero">
-        <span class="eyebrow">VIVRE AUTREMENT</span>
-        <h1>Des expériences qui comptent</h1>
-        <p>Des moments simples, guidés par des habitants, loin des circuits habituels.</p>
+      <!-- ===== HERO : grande image + texte blanc par-dessus ===== -->
+      <section class="hero">
+        <!-- Image de fond (remplaçable) -->
+        <div class="media hero-bg">
+            <!-- IMAGE : photo en ligne (Wikimedia Commons). Pour utiliser votre fichier, remplacez le src par : img/ma-photo.jpg -->
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Best%20View%20In%20Mauritania%20%2814980010810%29.jpg?width=1800" alt="Panorama de montagnes et de désert en Mauritanie" loading="lazy" />
+          </div>
+        <div class="hero-content">
+          <span class="eyebrow">VIVRE LA MAURITANIE AUTREMENT</span>
+          <h1>Des expériences qui comptent</h1>
+          <p>Des moments simples, guidés par des habitants, loin des circuits habituels.</p>
+          <!-- Ligne fine avec petits textes en bas du hero -->
+          <div class="hero-line"><span>LOCAL KNOWLEDGE · SHARED WITH CARE</span><span>ADRAR · ATLANTIC COAST · NOUAKCHOTT</span></div>
+        </div>
       </section>
       <!-- ===== /HERO ===== -->
-
-      <!-- ===== EXPÉRIENCES : filtres + cartes ===== -->
+      <!-- ===== CONTENU PRINCIPAL ===== -->
       <section class="section">
-        <!-- Filtres (À FAIRE : relier avec JavaScript) -->
-        <div class="filters">
-          <button type="button" class="chip active">Toutes</button>
-          <button type="button" class="chip">Désert</button>
-          <button type="button" class="chip">Culture</button>
-          <button type="button" class="chip">Aventure</button>
-          <button type="button" class="chip">Océan</button>
+        <!-- Barre : titre à gauche + filtres à droite (À FAIRE : relier avec JavaScript) -->
+        <div class="bar">
+          <h2><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>Les expériences locales</h2>
+          <div class="filters">
+            <button type="button" class="chip active">Toutes</button>
+            <button type="button" class="chip">Désert</button>
+            <button type="button" class="chip">Culture</button>
+            <button type="button" class="chip">Océan</button>
+            <button type="button" class="chip">Aventure</button>
+          </div>
         </div>
-        <!-- Grille : 2 colonnes, image à gauche et texte à droite -->
-        <div class="exp-grid">
-          <!-- Expérience : Randonnée à dos de dromadaire -->
-          <article class="exp-card">
-            <img src="img/meharee.jpg" alt="Randonnée à dos de dromadaire" width="300" height="260" loading="lazy" />
-            <div class="exp-body">
-              <span class="badge">Désert</span>
-              <h3>Randonnée à dos de dromadaire</h3>
-              <p>Caravane tranquille entre dunes et campements sous les étoiles.</p>
-              <div class="exp-meta"><span>⏱ 3 jours</span><strong>À partir de 240 €</strong></div>
+        <!-- Grille des cartes -->
+        <div class="grid">
+          <!-- Carte : Méharée en Adrar -->
+          <article class="card ">
+            <div class="card-img">
+              <div class="media ">
+            <!-- IMAGE : photo en ligne (Wikimedia Commons). Pour utiliser votre fichier, remplacez le src par : img/ma-photo.jpg -->
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dunes%20rondes.jpg?width=900" alt="Dunes arrondies du désert mauritanien" loading="lazy" />
+          </div>
+              <span class="label">Désert</span>
+            </div>
+            <div class="card-body">
+              <h3>Méharée en Adrar</h3>
+              <p>Une caravane tranquille entre dunes et bivouacs sous les étoiles.</p>
+              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Durée</dt><dd>3 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-6M12 20V8M19 20V4"/></svg>Niveau</dt><dd>Modéré</dd></div></dl>
+              <a href="#" class="more">Voir l'expérience ›</a>
             </div>
           </article>
-          <!-- Expérience : Visite des bibliothèques de manuscrits -->
-          <article class="exp-card">
-            <img src="img/manuscrits.jpg" alt="Visite des bibliothèques de manuscrits" width="300" height="260" loading="lazy" />
-            <div class="exp-body">
-              <span class="badge">Culture</span>
-              <h3>Visite des bibliothèques de manuscrits</h3>
-              <p>Découvrez les manuscrits anciens avec les familles qui les gardent.</p>
-              <div class="exp-meta"><span>⏱ 3 heures</span><strong>À partir de 35 €</strong></div>
+          <!-- Carte : Les bibliothèques de Chinguetti -->
+          <article class="card ">
+            <div class="card-img">
+              <div class="media ">
+            <!-- IMAGE : photo en ligne (Wikimedia Commons). Pour utiliser votre fichier, remplacez le src par : img/ma-photo.jpg -->
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chinguetti-biblio.jpg?width=900" alt="Manuscrits anciens dans une bibliothèque de Chinguetti" loading="lazy" />
+          </div>
+              <span class="label">Culture</span>
+            </div>
+            <div class="card-body">
+              <h3>Les bibliothèques de Chinguetti</h3>
+              <p>Rencontre avec les familles qui gardent les manuscrits anciens.</p>
+              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Durée</dt><dd>3 heures</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-6M12 20V8M19 20V4"/></svg>Niveau</dt><dd>Facile</dd></div></dl>
+              <a href="#" class="more">Voir l'expérience ›</a>
             </div>
           </article>
-          <!-- Expérience : Voyage en train du minerai -->
-          <article class="exp-card">
-            <img src="img/train.jpg" alt="Voyage en train du minerai" width="300" height="260" loading="lazy" />
-            <div class="exp-body">
-              <span class="badge">Aventure</span>
-              <h3>Voyage en train du minerai</h3>
-              <p>Un des plus longs trains du monde, à travers le désert.</p>
-              <div class="exp-meta"><span>⏱ 1 jour</span><strong>À partir de 60 €</strong></div>
+          <!-- Carte : Pêche à Nouamghar -->
+          <article class="card ">
+            <div class="card-img">
+              <div class="media ">
+            <!-- IMAGE : pour mettre votre photo, supprimez le <svg> et écrivez : <img src="img/ma-photo.jpg" alt="Pêche à Nouamghar" /> -->
+            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="s10" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f4ee"/><stop offset="1" stop-color="#d9b36f"/></linearGradient></defs><rect width="400" height="260" fill="url(#s10)"/><rect y="120" width="400" height="90" fill="#1f6f70"/><path d="M0 150 Q50 140 100 150 T200 150 T300 150 T400 150" stroke="#f7f4ee" stroke-width="1.5" fill="none" opacity=".6"/><path d="M0 205 Q150 190 400 215 V260 H0Z" fill="#d9b36f"/><path d="M130 160 H210 L195 178 H145Z" fill="#172d3a"/><path d="M170 158 V108 L205 156Z" fill="#fffdf8"/><circle cx="320" cy="70" r="22" fill="#bd8c3c" opacity=".8"/></svg>
+          </div>
+              <span class="label">Océan</span>
+            </div>
+            <div class="card-body">
+              <h3>Pêche à Nouamghar</h3>
+              <p>Embarquez avec les pêcheurs imraguen sur leurs voiliers traditionnels.</p>
+              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Durée</dt><dd>1 journée</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-6M12 20V8M19 20V4"/></svg>Niveau</dt><dd>Facile</dd></div></dl>
+              <a href="#" class="more">Voir l'expérience ›</a>
             </div>
           </article>
-          <!-- Expérience : Pêche traditionnelle à Nouamghar -->
-          <article class="exp-card">
-            <img src="img/peche.jpg" alt="Pêche traditionnelle à Nouamghar" width="300" height="260" loading="lazy" />
-            <div class="exp-body">
-              <span class="badge">Océan</span>
-              <h3>Pêche traditionnelle à Nouamghar</h3>
-              <p>Embarquez avec les pêcheurs imraguen sur leurs voiliers.</p>
-              <div class="exp-meta"><span>⏱ 1 journée</span><strong>À partir de 80 €</strong></div>
+          <!-- Carte : Le train du minerai -->
+          <article class="card ">
+            <div class="card-img">
+              <div class="media " role="img" aria-label="Le train du minerai">
+            <!-- IMAGE : pour mettre votre photo, supprimez le <svg> et écrivez : <img src="img/ma-photo.jpg" alt="Le train du minerai" /> -->
+            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="s11" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9b36f"/><stop offset="1" stop-color="#bd8c3c"/></linearGradient></defs><rect width="400" height="260" fill="url(#s11)"/><path d="M0 40 L60 20 L130 50 L190 15 L260 60 L330 25 L400 55 V190 H0Z" fill="#a8792f"/><path d="M0 90 L80 70 L150 100 L240 75 L320 105 L400 85 V200 H0Z" fill="#8a5f25"/><path d="M0 200 Q150 170 400 205 V260 H0Z" fill="#d9b36f"/></svg>
+          </div>
+              <span class="label">Aventure</span>
+            </div>
+            <div class="card-body">
+              <h3>Le train du minerai</h3>
+              <p>L'un des plus longs trains du monde, à travers un désert immense.</p>
+              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Durée</dt><dd>1 jour</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-6M12 20V8M19 20V4"/></svg>Niveau</dt><dd>Exigeant</dd></div></dl>
+              <a href="#" class="more">Voir l'expérience ›</a>
+            </div>
+          </article>
+          <!-- Carte : Nuit sous la tente -->
+          <article class="card ">
+            <div class="card-img">
+              <div class="media " role="img" aria-label="Nuit sous la tente">
+            <!-- IMAGE : pour mettre votre photo, supprimez le <svg> et écrivez : <img src="img/ma-photo.jpg" alt="Nuit sous la tente" /> -->
+            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="s12" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#172d3a"/><stop offset="1" stop-color="#1f6f70"/></linearGradient></defs><rect width="400" height="260" fill="url(#s12)"/><circle cx="40" cy="30" r="1.6" fill="#f7f4ee"/><circle cx="90" cy="60" r="1.6" fill="#f7f4ee"/><circle cx="150" cy="25" r="1.6" fill="#f7f4ee"/><circle cx="220" cy="45" r="1.6" fill="#f7f4ee"/><circle cx="280" cy="20" r="1.6" fill="#f7f4ee"/><circle cx="340" cy="55" r="1.6" fill="#f7f4ee"/><circle cx="370" cy="25" r="1.6" fill="#f7f4ee"/><circle cx="60" cy="100" r="1.6" fill="#f7f4ee"/><circle cx="310" cy="100" r="1.6" fill="#f7f4ee"/><path d="M0 190 Q120 150 250 185 T400 170 V260 H0Z" fill="#29434c"/><path d="M0 230 Q150 195 300 225 T400 215 V260 H0Z" fill="#172d3a"/><path d="M140 205 L200 125 L260 205Z" fill="#d9b36f"/><path d="M200 125 L182 205 H218Z" fill="#172d3a"/></svg>
+          </div>
+              <span class="label">Désert</span>
+            </div>
+            <div class="card-body">
+              <h3>Nuit sous la tente</h3>
+              <p>Thé, feu de camp et ciel étoilé dans un campement traditionnel.</p>
+              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Durée</dt><dd>1 nuit</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-6M12 20V8M19 20V4"/></svg>Niveau</dt><dd>Facile</dd></div></dl>
+              <a href="#" class="more">Voir l'expérience ›</a>
+            </div>
+          </article>
+          <!-- Carte : Une journée à Terjit -->
+          <article class="card ">
+            <div class="card-img">
+              <div class="media " role="img" aria-label="Une journée à Terjit">
+            <!-- IMAGE : photo en ligne (Wikimedia Commons). Pour utiliser votre fichier, remplacez le src par : img/ma-photo.jpg -->
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Leaving%20The%20Oasis%20%2814980100797%29.jpg?width=900" alt="Chemin quittant une oasis de l'Adrar" loading="lazy" />
+          </div>
+              <span class="label">Oasis</span>
+            </div>
+            <div class="card-body">
+              <h3>Une journée à Terjit</h3>
+              <p>Baignade dans la source, thé sous les palmiers et marche dans les falaises.</p>
+              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Durée</dt><dd>1 jour</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-6M12 20V8M19 20V4"/></svg>Niveau</dt><dd>Facile</dd></div></dl>
+              <a href="#" class="more">Voir l'expérience ›</a>
             </div>
           </article>
         </div>
-        <p class="disclaimer">Prix et durées d'exemple pour la maquette.</p>
-        <p style="text-align:center"><a href="booking.html" class="btn btn-gold">Réserver une expérience ↗</a></p>
       </section>
-      <!-- ===== /EXPÉRIENCES ===== -->
+      <!-- ===== /CONTENU PRINCIPAL ===== -->
+
+      <!-- ===== CITATION : grande phrase centrée ===== -->
+      <section class="quote">
+        <span class="quote-mark" aria-hidden="true">“</span>
+        <blockquote><p>Ici, le voyage commence par un thé partagé.</p></blockquote>
+        <small>NOUAKCHOTT · MAURITANIA</small>
+      </section>
+      <!-- ===== /CITATION ===== -->
+      <!-- Crédits des photos -->
+      <p class="credits">Photos : Wikimedia Commons et NASA (voir la page de chaque fichier pour l'auteur et la licence).</p>
     </main>
 
     <!-- ===== FOOTER : marque + liens + contact + droits d'auteur ===== -->
     <footer class="footer">
-      <!-- Colonne 1 : logo et slogan -->
+      <!-- Colonne 1 : logo, slogan et petite phrase -->
       <div class="footer-brand">
         <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
         <p>Des personnes. Des lieux. Un lien plus profond.</p>
-        <small>Une découverte de la Mauritanie racontée localement.</small>
+        <small>Une découverte de la Mauritanie ancrée localement.</small>
       </div>
       <!-- Colonne 2 : liens vers les pages -->
       <nav class="footer-col" aria-label="Explorer">
@@ -133,21 +208,21 @@
         <a href="experiences.html">Expériences</a>
         <a href="guides.html">Guides locaux</a>
         <a href="stays.html">Hébergements</a>
-        <a href="reviews.html">Avis</a>
-        <a href="booking.html">Réservations</a>
+        <a href="booking.html">Réservation</a>
         <a href="partners.html">Partenaires</a>
-        <a href="about.html">Notre histoire</a>
       </nav>
       <!-- Colonne 3 : contact -->
       <div class="footer-col">
         <h4>NOUS CONTACTER</h4>
+        <a href="about.html">Notre histoire</a>
         <a href="mailto:hello@discovermauritania.example">hello@discovermauritania.example</a>
-        <span>Nouakchott · Mauritanie</span>
+        <span>Nouakchott · Mauritania</span>
       </div>
-      <!-- Ligne du bas : droits d'auteur -->
+      <!-- Ligne du bas : droits, mention du projet, signature -->
       <div class="footer-bottom">
-        <small>© 2027 Tous droits réservés</small>
-        <small>Contenu de projet étudiant.</small>
+        <small>© 2026 Discover Mauritania · Tous droits réservés</small>
+        <small>Concept de projet étudiant. Les offres affichées sont illustratives.</small>
+        <small>Made with care in Mauritania</small>
       </div>
     </footer>
     <!-- ===== /FOOTER ===== -->

@@ -2,15 +2,18 @@
 /* ===== HEADER : logo + menu + langues + bouton jour/nuit + bouton d'action ===== */
 /* Le header est une ligne flex : tous les éléments sont centrés verticalement */
 .header {
-  --header-space: 16px; /* UNE seule valeur pour tous les espaces du header */
+  --header-space: 16px;
+  /* UNE seule valeur pour tous les espaces du header */
   display: flex;
   align-items: center;
   gap: var(--header-space);
   min-height: 78px;
-  padding: 0 max(28px, calc((100% - 1380px) / 2)); /* largeur max 1380px */
+  padding: 0 max(28px, calc((100% - 1380px) / 2));
+  /* largeur max 1380px */
   background: var(--paper);
   border-bottom: 1px solid var(--line);
 }
+
 /* Logo : « Discover » puis « Mauritania » en or en dessous */
 .logo {
   flex-shrink: 0;
@@ -19,13 +22,30 @@
   white-space: nowrap;
   color: var(--ink);
 }
-.logo span { display: block; color: var(--gold); }
+
+.logo span {
+  display: block;
+  color: var(--gold);
+}
+
 /* Menu : poussé vers la droite avec margin-inline-start (marche aussi en RTL) */
-.nav { display: flex; flex-shrink: 0; margin-inline-start: auto; gap: var(--header-space); }
+.nav {
+  display: flex;
+  flex-shrink: 0;
+  margin-inline-start: auto;
+  gap: var(--header-space);
+}
+
 /* Langues : EN | FR | AR */
-.lang { display: flex; flex-shrink: 0; gap: var(--header-space); }
+.lang {
+  display: flex;
+  flex-shrink: 0;
+  gap: var(--header-space);
+}
+
 /* Liens du menu et des langues : même style */
-.nav a, .lang a {
+.nav a,
+.lang a {
   position: relative;
   padding: 6px 0;
   font-size: 11px;
@@ -33,15 +53,24 @@
   color: var(--ink);
   white-space: nowrap;
 }
+
 /* Lien actif : texte doré + trait doré dessiné avec ::after */
-.nav a.active, .lang a.active { color: var(--gold); }
-.nav a.active::after, .lang a.active::after {
+.nav a.active,
+.lang a.active {
+  color: var(--gold);
+}
+
+.nav a.active::after,
+.lang a.active::after {
   content: "";
   position: absolute;
-  left: 0; right: 0; bottom: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
   height: 2px;
   background: var(--gold);
 }
+
 /* Boutons : .btn = base, .btn-gold = bouton doré */
 .btn {
   display: inline-block;
@@ -52,9 +81,19 @@
   font-weight: 600;
   border-radius: 6px;
 }
-.btn-gold { background: var(--gold); color: #fff; }
+
+.btn-gold {
+  background: var(--gold);
+  color: #fff;
+}
+
 /* Bouton du header : un peu plus petit */
-.header .btn { padding: 11px 14px; font-size: 10px; font-weight: 700; }
+.header .btn {
+  padding: 11px 14px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
 /* Bouton rond jour/nuit */
 .theme-toggle {
   --toggle-size: 30px;
@@ -73,7 +112,11 @@
   cursor: pointer;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
-.theme-toggle:hover { background: var(--line); }
+
+.theme-toggle:hover {
+  background: var(--line);
+}
+
 /* Icônes : simple trait arrondi, sans remplissage */
 .theme-toggle svg {
   width: var(--toggle-icon);
@@ -84,26 +127,60 @@
   stroke-linecap: round;
   stroke-linejoin: round;
 }
+
 /* Mode clair : on cache le soleil */
-.theme-toggle .icon-sun { display: none; }
+.theme-toggle .icon-sun {
+  display: none;
+}
+
 /* ===== /HEADER ===== */
 
 /* ===== BASE DES SECTIONS : titre de page, eyebrow, conteneur, filtres ===== */
 /* Bloc titre en haut de la page */
-.page-hero { text-align: center; padding: 60px 6% 40px; background: var(--sand); }
+.page-hero {
+  text-align: center;
+  padding: 60px 6% 40px;
+  background: var(--sand);
+}
+
 /* Eyebrow : petit texte doré au-dessus du titre */
-.eyebrow { font-size: 10px; letter-spacing: 0.2em; color: var(--gold); font-weight: 700; }
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: var(--gold);
+  font-weight: 700;
+}
+
 .page-hero h1 {
   font-family: var(--serif);
   font-size: clamp(32px, 5vw, 48px);
   color: var(--ink);
   margin: 12px 0;
 }
-.page-hero p { max-width: 560px; margin: 0 auto; font-size: 13px; color: var(--ink-2); }
+
+.page-hero p {
+  max-width: 560px;
+  margin: 0 auto;
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
 /* Conteneur des contenus (largeur max 1240px) */
-.section { width: min(1240px, calc(100% - 56px)); margin: 0 auto; padding: 0 0 60px; }
+.section {
+  width: min(1240px, calc(100% - 56px));
+  margin: 0 auto;
+  padding: 0 0 60px;
+}
+
 /* Filtres : boutons ronds (chips) */
-.filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 28px; }
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
 .chip {
   padding: 6px 14px;
   border: 1px solid var(--line);
@@ -113,25 +190,445 @@
   font-size: 11px;
   cursor: pointer;
 }
-.chip.active { background: var(--ink); color: #fff; border-color: var(--ink); }
-/* Petit texte de remarque sous les contenus */
-.disclaimer { text-align: center; font-size: 10px; color: var(--ink-2); margin: 24px 0; }
-/* ===== /BASE DES SECTIONS ===== */
 
-/* ===== CARTES DESTINATIONS ===== */
-/* Grille de 3 colonnes (minmax(0,1fr) empêche le débordement) */
-.dest-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
-/* Carte : fond papier + bordure fine, légère montée au survol */
-.dest-card { background: var(--paper); border: 1px solid var(--line); transition: transform 0.2s ease, border-color 0.3s ease, background-color 0.3s ease; }
-.dest-card:hover { transform: translateY(-3px); }
-.dest-card img { width: 100%; height: 190px; object-fit: cover; }
-.dest-body { padding: 18px; }
-/* Tag : petite catégorie en vert-bleu */
-.tag { font-size: 9px; letter-spacing: 0.15em; text-transform: uppercase; font-weight: 700; color: var(--teal); }
-.dest-body h3 { font-size: 20px; margin: 8px 0; }
-.dest-body p { font-size: 12px; line-height: 1.6; color: var(--ink-2); margin: 0 0 14px; }
-.dest-link { font-size: 11px; font-weight: 700; color: var(--gold); }
-/* ===== /CARTES DESTINATIONS ===== */
+.chip.active {
+  background: var(--ink);
+  color: #fff;
+  border-color: var(--ink);
+}
+
+/* Petit texte de remarque sous les contenus */
+.disclaimer {
+  text-align: center;
+  font-size: 10px;
+  color: var(--ink-2);
+  margin: 24px 0;
+}
+
+/* ===== /BASE DES SECTIONS ===== */
+/* ===== HEADER : logo + menu + langues + bouton jour/nuit + bouton d'action ===== */
+/* Le header est une ligne flex : tous les éléments sont centrés verticalement */
+.header {
+  --header-space: 16px;
+  /* UNE seule valeur pour tous les espaces du header */
+  display: flex;
+  align-items: center;
+  gap: var(--header-space);
+  min-height: 78px;
+  padding: 0 max(28px, calc((100% - 1380px) / 2));
+  /* largeur max 1380px */
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+
+/* Logo : « Discover » puis « Mauritania » en or en dessous */
+.logo {
+  flex-shrink: 0;
+  font: 600 22px/0.94 var(--serif);
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+  color: var(--ink);
+}
+
+.logo span {
+  display: block;
+  color: var(--gold);
+}
+
+/* Menu : poussé vers la droite avec margin-inline-start (marche aussi en RTL) */
+.nav {
+  display: flex;
+  flex-shrink: 0;
+  margin-inline-start: auto;
+  gap: var(--header-space);
+}
+
+/* Langues : EN | FR | AR */
+.lang {
+  display: flex;
+  flex-shrink: 0;
+  gap: var(--header-space);
+}
+
+/* Liens du menu et des langues : même style */
+.nav a,
+.lang a {
+  position: relative;
+  padding: 6px 0;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+/* Lien actif : texte doré + trait doré dessiné avec ::after */
+.nav a.active,
+.lang a.active {
+  color: var(--gold);
+}
+
+.nav a.active::after,
+.lang a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--gold);
+}
+
+/* Boutons : .btn = base, .btn-gold = bouton doré */
+.btn {
+  display: inline-block;
+  flex-shrink: 0;
+  white-space: nowrap;
+  padding: 10px 18px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 6px;
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: #fff;
+}
+
+/* Bouton du header : un peu plus petit */
+.header .btn {
+  padding: 11px 14px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* Bouton rond jour/nuit */
+.theme-toggle {
+  --toggle-size: 30px;
+  --toggle-icon: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: var(--toggle-size);
+  height: var(--toggle-size);
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--sand);
+  color: #a8792f;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.theme-toggle:hover {
+  background: var(--line);
+}
+
+/* Icônes : simple trait arrondi, sans remplissage */
+.theme-toggle svg {
+  width: var(--toggle-icon);
+  height: var(--toggle-icon);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Mode clair : on cache le soleil */
+.theme-toggle .icon-sun {
+  display: none;
+}
+
+/* ===== /HEADER ===== */
+
+
+/* ===== BASE DES PAGES : hero plein écran, barre de filtres, cartes, citation ===== */
+/* Hero : grande image avec voile sombre, texte blanc à gauche */
+.hero {
+  position: relative;
+  display: flex;
+  min-height: 460px;
+  overflow: hidden;
+  background: #0a1318;
+  color: #fff;
+}
+
+/* L'image (svg ou img) remplit tout le hero sans se déformer */
+.media {
+  position: relative;
+  overflow: hidden;
+  background: var(--sand);
+}
+
+.media svg,
+.media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+}
+
+/* Voile sombre : rend le texte blanc lisible */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(10, 19, 24, 0.72), rgba(10, 19, 24, 0.18) 70%);
+}
+
+/* Contenu du hero : au-dessus de l'image (z-index) */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: min(1240px, calc(100% - 56px));
+  margin: 0 auto;
+  padding: 70px 0 30px;
+}
+
+.hero .eyebrow {
+  color: var(--gold-light);
+}
+
+/* Eyebrow : petit texte doré en majuscules */
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.hero h1 {
+  max-width: 900px;
+  margin: 14px 0;
+  font-size: clamp(40px, 7vw, 84px);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: #fff;
+}
+
+.hero p {
+  max-width: 520px;
+  margin: 0 0 22px;
+  font-size: 15px;
+  color: #fff;
+}
+
+.hero .btn {
+  align-self: flex-start;
+  padding: 16px 28px;
+  font-size: 12px;
+}
+
+/* Ligne fine + petits textes en bas du hero */
+.hero-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.4);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.hero .btn+.hero-line,
+.hero p+.hero-line {
+  margin-top: 40px;
+}
+
+/* Conteneur des contenus (largeur max 1240px) */
+.section {
+  width: min(1240px, calc(100% - 56px));
+  margin: 0 auto;
+  padding: 60px 0;
+}
+
+/* Barre : titre (à gauche) + filtres (à droite) */
+.bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.bar h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font: 13px var(--sans);
+  color: var(--ink-2);
+}
+
+.bar h2 svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  padding: 8px 16px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: none;
+  color: var(--ink);
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.chip.active {
+  background: var(--ink);
+  color: #fff;
+  border-color: var(--ink);
+}
+
+/* Carte : fond papier, bordure fine */
+.card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  transition: transform 0.2s ease, background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card-img {
+  position: relative;
+}
+
+.card-img .media {
+  aspect-ratio: 3 / 2;
+}
+
+/* Étiquette posée sur l'image (ex : Adrar) */
+.label {
+  position: absolute;
+  top: 14px;
+  inset-inline-start: 14px;
+  padding: 5px 10px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 11px;
+}
+
+.card-body {
+  padding: 18px;
+}
+
+.card h3 {
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+
+.card p {
+  margin: 0 0 12px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+
+/* Fiche d'infos : titre / valeur */
+.facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 14px;
+  margin: 0 0 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.facts dt {
+  font-size: 9px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+.facts dd {
+  margin: 2px 0 0;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.more {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+/* Citation : grande phrase serif centrée */
+.quote {
+  padding: 90px 6%;
+  text-align: center;
+  background: var(--sand);
+}
+
+.quote-mark {
+  display: block;
+  font: 700 60px/1 var(--serif);
+  color: var(--gold);
+}
+
+.quote blockquote {
+  max-width: 860px;
+  margin: 24px auto 20px;
+}
+
+.quote p {
+  margin: 0;
+  font: 400 clamp(26px, 4vw, 42px)/1.3 var(--serif);
+}
+
+.quote small {
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+/* ===== /BASE DES PAGES ===== */
+
+/* ===== GRILLE : 3 colonnes ===== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* ===== /GRILLE ===== */
+
+/* Crédits des photos : petit texte centré sous le contenu */
+.credits {
+  margin: 0;
+  padding: 0 6% 24px;
+  text-align: center;
+  font-size: 10px;
+  color: var(--ink-2);
+}
 
 /* ===== FOOTER : 3 colonnes (marque | explorer | contact) + ligne du bas ===== */
 .footer {
@@ -142,17 +639,50 @@
   background: var(--ink);
   color: #fff;
 }
+
 /* Liens et textes du footer : un par ligne */
-.footer a, .footer span {
+.footer a,
+.footer span {
   display: block;
   color: #cfd8dc;
   font-size: 12px;
   margin: 6px 0;
 }
-.footer h4 { font-size: 10px; letter-spacing: 0.2em; color: var(--gold-light); }
-/* Logo du footer : blanc + or */
-.footer .logo { color: #fff; }
-.footer .logo span { color: var(--gold); margin: 0; }
+
+.footer h4 {
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: var(--gold-light);
+}
+
+/* Logo du pied de page : « Discover » en blanc, « Mauritania » en or (remplace la règle générale .footer span) */
+.footer .logo {
+  color: #fff;
+  font-size: 22px;
+  /* même taille que le logo de l'en-tête (la règle .footer a le rendait trop petit) */
+  margin: 0;
+}
+
+/* Phrase d'accroche et sous-titre sous le logo */
+.footer-brand p {
+  margin: 14px 0 6px;
+  font-size: 13px;
+  color: var(--footer-text);
+}
+
+.footer-brand small {
+  font-size: 11px;
+  color: var(--footer-text);
+  opacity: 0.8;
+}
+
+.footer .logo span {
+  color: var(--gold);
+  font-size: inherit;
+  /* « Mauritania » garde la même taille que « Discover » */
+  margin: 0;
+}
+
 /* Droits d'auteur : toute la largeur */
 .footer-bottom {
   grid-column: 1 / -1;
@@ -162,6 +692,7 @@
   padding-top: 14px;
   font-size: 10px;
 }
+
 /* ===== /FOOTER ===== */
 
 /* ===== MODE SOMBRE : on change seulement les variables (activé par <html data-theme="dark">) ===== */
@@ -176,39 +707,275 @@
   --teal: #3fb3ae;
   --line: #27404b;
 }
+
 /* Mode sombre : soleil à la place de la lune */
-:root[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
-:root[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+:root[data-theme="dark"] .theme-toggle .icon-moon {
+  display: none;
+}
+
+:root[data-theme="dark"] .theme-toggle .icon-sun {
+  display: block;
+}
+
 /* Éléments qui utilisaient --ink comme fond : on fixe une couleur sombre */
-:root[data-theme="dark"] .footer { background: #0a1318; }
-:root[data-theme="dark"] .chip.active { background: var(--gold); border-color: var(--gold); color: #14232b; }
-:root[data-theme="dark"] .btn-gold { color: #14232b; }
+:root[data-theme="dark"] .footer {
+  background: #0a1318;
+}
+
+:root[data-theme="dark"] .chip.active {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #14232b;
+}
+
+:root[data-theme="dark"] .btn-gold {
+  color: #14232b;
+}
 
 /* Transition douce au changement de thème */
-body, .header, .chip, .footer, .dest-card {
+body,
+.header,
+.chip,
+.footer,
+.card,
+.chip {
   transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
 }
+
 /* Si le visiteur préfère moins d'animations : pas de transition */
 @media (prefers-reduced-motion: reduce) {
-  body, .header, .chip, .footer, .dest-card, .theme-toggle { transition: none; }
+
+  body,
+  .header,
+  .chip,
+  .footer,
+  .card,
+  .chip,
+  .theme-toggle {
+    transition: none;
+  }
 }
+
 /* ===== /MODE SOMBRE ===== */
 
 /* ===== ARABE (RTL) : le sens de lecture est inversé, la police change ===== */
-body[dir="rtl"] .logo, body[dir="rtl"] .eyebrow { letter-spacing: 0; }
-body[dir="rtl"] .nav a, body[dir="rtl"] .lang a, body[dir="rtl"] .btn { font-family: "Noto Sans Arabic", var(--sans), sans-serif; }
+body[dir="rtl"] .logo,
+body[dir="rtl"] .eyebrow {
+  letter-spacing: 0;
+}
+
+body[dir="rtl"] .nav a,
+body[dir="rtl"] .lang a,
+body[dir="rtl"] .btn {
+  font-family: "Noto Sans Arabic", var(--sans), sans-serif;
+}
+
 /* ===== /ARABE ===== */
 
 /* ===== RESPONSIVE ===== */
 /* Tablette (jusqu'à 1180px) : le menu passe sur sa propre ligne et défile horizontalement */
 @media (max-width: 1180px) {
-  .header { flex-wrap: wrap; padding-block: 12px; row-gap: 8px; }
-  .nav { order: 3; flex-basis: 100%; flex-shrink: 1; margin-inline-start: 0; overflow-x: auto; }
-  .dest-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .header {
+    flex-wrap: wrap;
+    padding-block: 12px;
+    row-gap: 8px;
+  }
+
+  .nav {
+    order: 3;
+    flex-basis: 100%;
+    flex-shrink: 1;
+    margin-inline-start: 0;
+    overflow-x: auto;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
 }
+
 /* Mobile (jusqu'à 768px) : une seule colonne */
 @media (max-width: 768px) {
-  .footer { grid-template-columns: 1fr; }
-  .dest-grid { grid-template-columns: 1fr; }
+  .footer {
+    grid-template-columns: 1fr;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero {
+    min-height: 400px;
+  }
+
+  .hero-line {
+    flex-direction: column;
+    gap: 6px;
+  }
+
 }
+
 /* ===== /RESPONSIVE ===== */
+
+/* ===== AFFINAGES : en-tête, icônes, citation, pied de page ===== */
+/* En-tête : au survol ou au clavier (Tab), le lien devient doré et un trait apparaît */
+.nav a,
+.lang a {
+  transition: color 0.2s ease;
+}
+
+.nav a:hover,
+.lang a:hover,
+.nav a:focus-visible,
+.lang a:focus-visible {
+  color: var(--gold);
+}
+
+.nav a:not(.active)::after,
+.lang a:not(.active)::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transition: transform 0.2s ease;
+}
+
+.nav a:not(.active):hover::after,
+.lang a:not(.active):hover::after,
+.nav a:not(.active):focus-visible::after,
+.lang a:not(.active):focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* Bouton doré : un peu plus foncé au survol (plus clair en mode sombre pour garder le contraste) */
+.btn-gold {
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-gold:hover {
+  background: #a8792f;
+  transform: translateY(-1px);
+}
+
+:root[data-theme="dark"] .btn-gold:hover {
+  background: var(--gold-light);
+}
+
+/* Contour visible au clavier pour tous les éléments cliquables */
+.theme-toggle:focus-visible,
+.chip:focus-visible,
+.btn:focus-visible,
+.card a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 3px;
+}
+
+/* Petit mobile : marges réduites, menu plus serré, bouton du header masqué (comme style.css) */
+@media (max-width: 600px) {
+  .header {
+    padding-inline: 14px;
+    gap: 10px;
+  }
+
+  .nav {
+    gap: 14px;
+  }
+
+  .header .btn {
+    display: none;
+  }
+}
+
+/* Icônes de la fiche d'infos : trait doré fin, sans remplissage (même style que le bouton jour/nuit) */
+.facts dt {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.facts dt svg {
+  flex-shrink: 0;
+  width: 12px;
+  height: 12px;
+  fill: none;
+  stroke: var(--gold);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Citation : deux filets fins en haut et en bas, et un petit trait doré avant la source */
+.quote {
+  border-block: 1px solid var(--line);
+}
+
+.quote small::before {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 1px;
+  margin: 0 auto 14px;
+  background: var(--gold);
+}
+
+/* Pied de page : dégradé bleu nuit, slogan en police serif */
+.footer {
+  background: linear-gradient(180deg, #172d3a, #102430);
+}
+
+:root[data-theme="dark"] .footer {
+  background: linear-gradient(180deg, #0e1a21, #0a1318);
+}
+
+.footer-brand p {
+  margin: 14px 0 4px;
+  font: 600 17px/1.3 var(--serif);
+  color: #fff;
+}
+
+.footer-brand small {
+  font-size: 12px;
+  color: #cfd8dc;
+}
+
+/* Liens du pied de page : doré au survol et au clavier */
+.footer a {
+  transition: color 0.2s ease;
+}
+
+.footer a:hover,
+.footer a:focus-visible {
+  color: var(--gold-light);
+}
+
+/* Ligne du bas : 3 textes répartis sur la largeur */
+.footer-bottom {
+  align-items: center;
+  gap: 16px;
+}
+
+.footer-bottom small {
+  color: #cfd8dc;
+}
+
+@media (max-width: 768px) {
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}
+
+/* ===== /AFFINAGES ===== */

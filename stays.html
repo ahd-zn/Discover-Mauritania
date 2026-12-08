@@ -6,7 +6,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Description courte pour Google -->
-    <meta name="description" content="Hébergements en Mauritanie : maisons d'hôtes, campements, hôtels." />
+    <meta name="description" content="Hébergements en Mauritanie : maisons d'hôtes, camps, hôtels." />
     <title>Hébergements | Discover Mauritania</title>
     <!-- Icônes du site -->
     <link rel="icon" href="img/logo.svg" type="image/svg+xml" sizes="any" />
@@ -50,99 +50,155 @@
     <!-- ===== /HEADER ===== -->
 
     <main>
-      <!-- ===== HERO : titre de la page ===== -->
-      <section class="page-hero">
-        <span class="eyebrow">SE POSER</span>
-        <h1>Dormir autrement</h1>
-        <p>Maisons d'hôtes, campements et petits hôtels choisis pour leur accueil.</p>
+      <!-- ===== HERO : grande image + texte blanc par-dessus ===== -->
+      <section class="hero">
+        <!-- Image de fond (remplaçable) -->
+        <div class="media hero-bg">
+            <!-- IMAGE : pour mettre votre photo, supprimez le <svg> et écrivez : <img src="img/ma-photo.jpg" alt="Camp au crépuscule" /> -->
+            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="s26" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#172d3a"/><stop offset="1" stop-color="#1f6f70"/></linearGradient></defs><rect width="400" height="260" fill="url(#s26)"/><circle cx="40" cy="30" r="1.6" fill="#f7f4ee"/><circle cx="90" cy="60" r="1.6" fill="#f7f4ee"/><circle cx="150" cy="25" r="1.6" fill="#f7f4ee"/><circle cx="220" cy="45" r="1.6" fill="#f7f4ee"/><circle cx="280" cy="20" r="1.6" fill="#f7f4ee"/><circle cx="340" cy="55" r="1.6" fill="#f7f4ee"/><circle cx="370" cy="25" r="1.6" fill="#f7f4ee"/><circle cx="60" cy="100" r="1.6" fill="#f7f4ee"/><circle cx="310" cy="100" r="1.6" fill="#f7f4ee"/><path d="M0 190 Q120 150 250 185 T400 170 V260 H0Z" fill="#29434c"/><path d="M0 230 Q150 195 300 225 T400 215 V260 H0Z" fill="#172d3a"/><path d="M140 205 L200 125 L260 205Z" fill="#d9b36f"/><path d="M200 125 L182 205 H218Z" fill="#172d3a"/></svg>
+          </div>
+        <div class="hero-content">
+          <span class="eyebrow">DORMIR AUTREMENT</span>
+          <h1>Une halte, une histoire</h1>
+          <p>Maisons d'hôtes, camps et petits hôtels choisis pour la chaleur de leur accueil.</p>
+          <!-- Ligne fine avec petits textes en bas du hero -->
+          <div class="hero-line"><span>ADRAR · ATLANTIC COAST · NOUAKCHOTT</span></div>
+        </div>
       </section>
       <!-- ===== /HERO ===== -->
-
-      <!-- ===== HÉBERGEMENTS : filtres + cartes ===== -->
+      <!-- ===== CONTENU PRINCIPAL ===== -->
       <section class="section">
-        <!-- Filtres (À FAIRE : relier avec JavaScript) -->
-        <div class="filters">
-          <button type="button" class="chip active">Tous</button>
-          <button type="button" class="chip">Maison d'hôtes</button>
-          <button type="button" class="chip">Campement</button>
-          <button type="button" class="chip">Hôtel</button>
-          <button type="button" class="chip">Chez l'habitant</button>
+        <!-- Barre : titre à gauche + filtres à droite (À FAIRE : relier avec JavaScript) -->
+        <div class="bar">
+          <h2><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>Les lieux d'accueil</h2>
+          <div class="filters">
+            <button type="button" class="chip active">Tous</button>
+            <button type="button" class="chip">Maison d'hôtes</button>
+            <button type="button" class="chip">Camp</button>
+            <button type="button" class="chip">Hôtel</button>
+            <button type="button" class="chip">Chez l'habitant</button>
+          </div>
         </div>
-        <!-- Grille : 3 colonnes, une carte = un hébergement -->
-        <div class="stay-grid">
-          <!-- Hébergement : Auberge de Chinguetti -->
-          <article class="stay-card">
-            <img src="img/auberge.jpg" alt="Auberge de Chinguetti" width="400" height="260" loading="lazy" />
-            <div class="stay-body">
-              <span class="tag">Maison d'hôtes</span>
-              <h3>Auberge de Chinguetti</h3>
-              <p class="feat">Petit-déjeuner · Terrasse · Wi-Fi</p>
-              <div class="price">À partir de <strong>45 €</strong> / nuit</div>
+        <!-- Grille des cartes -->
+        <div class="grid">
+          <!-- Carte : Auberge de la vieille ville -->
+          <article class="card ">
+            <div class="card-img">
+              <div class="media " role="img" aria-label="Auberge de la vieille ville">
+            <!-- IMAGE : photo en ligne (Wikimedia Commons). Pour utiliser votre fichier, remplacez le src par : img/ma-photo.jpg -->
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chinguetti%20Mosque%202007.jpg?width=900" alt="Vieille mosquée de Chinguetti vue de l'extérieur" loading="lazy" />
+          </div>
+              <span class="label">Chinguetti</span>
+            </div>
+            <div class="card-body">
+              <h3>Auberge de la vieille ville</h3>
+              <p>Maison d'hôtes en pierre, terrasse et petit-déjeuner chez l'habitant.</p>
+              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg>Type</dt><dd>Maison d'hôtes</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg>À partir de</dt><dd>45 € / nuit</dd></div></dl>
+              <a href="#" class="more">Voir l'adresse ›</a>
             </div>
           </article>
-          <!-- Hébergement : Camp de l'Adrar -->
-          <article class="stay-card">
-            <img src="img/camp.jpg" alt="Camp de l'Adrar" width="400" height="260" loading="lazy" />
-            <div class="stay-body">
-              <span class="tag">Campement</span>
+          <!-- Carte : Camp de l'Adrar -->
+          <article class="card ">
+            <div class="card-img">
+              <div class="media ">
+            <!-- IMAGE : pour mettre votre photo, supprimez le <svg> et écrivez : <img src="img/ma-photo.jpg" alt="Camp de l'Adrar" /> -->
+            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="s21" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#172d3a"/><stop offset="1" stop-color="#1f6f70"/></linearGradient></defs><rect width="400" height="260" fill="url(#s21)"/><circle cx="40" cy="30" r="1.6" fill="#f7f4ee"/><circle cx="90" cy="60" r="1.6" fill="#f7f4ee"/><circle cx="150" cy="25" r="1.6" fill="#f7f4ee"/><circle cx="220" cy="45" r="1.6" fill="#f7f4ee"/><circle cx="280" cy="20" r="1.6" fill="#f7f4ee"/><circle cx="340" cy="55" r="1.6" fill="#f7f4ee"/><circle cx="370" cy="25" r="1.6" fill="#f7f4ee"/><circle cx="60" cy="100" r="1.6" fill="#f7f4ee"/><circle cx="310" cy="100" r="1.6" fill="#f7f4ee"/><path d="M0 190 Q120 150 250 185 T400 170 V260 H0Z" fill="#29434c"/><path d="M0 230 Q150 195 300 225 T400 215 V260 H0Z" fill="#172d3a"/><path d="M140 205 L200 125 L260 205Z" fill="#d9b36f"/><path d="M200 125 L182 205 H218Z" fill="#172d3a"/></svg>
+          </div>
+              <span class="label">Adrar</span>
+            </div>
+            <div class="card-body">
               <h3>Camp de l'Adrar</h3>
-              <p class="feat">Dîner inclus · Tentes · Feu de camp</p>
-              <div class="price">À partir de <strong>70 €</strong> / nuit</div>
+              <p>Tentes traditionnelles, dîner au feu de camp et ciel étoilé.</p>
+              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg>Type</dt><dd>Camp</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg>À partir de</dt><dd>70 € / nuit</dd></div></dl>
+              <a href="#" class="more">Voir l'adresse ›</a>
             </div>
           </article>
-          <!-- Hébergement : Hôtel Atlantique, Nouakchott -->
-          <article class="stay-card">
-            <img src="img/hotel.jpg" alt="Hôtel Atlantique, Nouakchott" width="400" height="260" loading="lazy" />
-            <div class="stay-body">
-              <span class="tag">Hôtel</span>
-              <h3>Hôtel Atlantique, Nouakchott</h3>
-              <p class="feat">Climatisation · Piscine · Wi-Fi</p>
-              <div class="price">À partir de <strong>95 €</strong> / nuit</div>
+          <!-- Carte : Hôtel Atlantique -->
+          <article class="card ">
+            <div class="card-img">
+              <div class="media " role="img" aria-label="Hôtel Atlantique">
+            <!-- IMAGE : pour mettre votre photo, supprimez le <svg> et écrivez : <img src="img/ma-photo.jpg" alt="Hôtel Atlantique" /> -->
+            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="s22" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f4ee"/><stop offset="1" stop-color="#d9b36f"/></linearGradient></defs><rect width="400" height="260" fill="url(#s22)"/><rect y="120" width="400" height="90" fill="#1f6f70"/><path d="M0 150 Q50 140 100 150 T200 150 T300 150 T400 150" stroke="#f7f4ee" stroke-width="1.5" fill="none" opacity=".6"/><path d="M0 205 Q150 190 400 215 V260 H0Z" fill="#d9b36f"/><path d="M130 160 H210 L195 178 H145Z" fill="#172d3a"/><path d="M170 158 V108 L205 156Z" fill="#fffdf8"/><circle cx="320" cy="70" r="22" fill="#bd8c3c" opacity=".8"/></svg>
+          </div>
+              <span class="label">Nouakchott</span>
+            </div>
+            <div class="card-body">
+              <h3>Hôtel Atlantique</h3>
+              <p>Chambres calmes près de l'océan, idéal pour arriver ou repartir.</p>
+              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg>Type</dt><dd>Hôtel</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg>À partir de</dt><dd>95 € / nuit</dd></div></dl>
+              <a href="#" class="more">Voir l'adresse ›</a>
             </div>
           </article>
-          <!-- Hébergement : Gîte de l'oasis de Terjit -->
-          <article class="stay-card">
-            <img src="img/oasis.jpg" alt="Gîte de l'oasis de Terjit" width="400" height="260" loading="lazy" />
-            <div class="stay-body">
-              <span class="tag">Gîte</span>
-              <h3>Gîte de l'oasis de Terjit</h3>
-              <p class="feat">Cuisine locale · Jardin · Source</p>
-              <div class="price">À partir de <strong>55 €</strong> / nuit</div>
+          <!-- Carte : Gîte de l'oasis -->
+          <article class="card ">
+            <div class="card-img">
+              <div class="media " role="img" aria-label="Gîte de l'oasis">
+            <!-- IMAGE : photo en ligne (Wikimedia Commons). Pour utiliser votre fichier, remplacez le src par : img/ma-photo.jpg -->
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Another%20Oasis%20%2814979906650%29.jpg?width=900" alt="Palmeraie d'une oasis de l'Adrar" loading="lazy" />
+          </div>
+              <span class="label">Terjit</span>
+            </div>
+            <div class="card-body">
+              <h3>Gîte de l'oasis</h3>
+              <p>Cuisine locale, jardin de palmiers et source chaude à deux pas.</p>
+              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg>Type</dt><dd>Gîte</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg>À partir de</dt><dd>55 € / nuit</dd></div></dl>
+              <a href="#" class="more">Voir l'adresse ›</a>
             </div>
           </article>
-          <!-- Hébergement : Maison de Nouamghar -->
-          <article class="stay-card">
-            <img src="img/nouamghar.jpg" alt="Maison de Nouamghar" width="400" height="260" loading="lazy" />
-            <div class="stay-body">
-              <span class="tag">Chez l'habitant</span>
-              <h3>Maison de Nouamghar</h3>
-              <p class="feat">Repas de poisson · Plage · Hôtes</p>
-              <div class="price">À partir de <strong>40 €</strong> / nuit</div>
+          <!-- Carte : Maison de pêcheurs -->
+          <article class="card ">
+            <div class="card-img">
+              <div class="media ">
+            <!-- IMAGE : pour mettre votre photo, supprimez le <svg> et écrivez : <img src="img/ma-photo.jpg" alt="Maison de pêcheurs" /> -->
+            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="s24" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f4ee"/><stop offset="1" stop-color="#d9b36f"/></linearGradient></defs><rect width="400" height="260" fill="url(#s24)"/><rect y="120" width="400" height="90" fill="#1f6f70"/><path d="M0 150 Q50 140 100 150 T200 150 T300 150 T400 150" stroke="#f7f4ee" stroke-width="1.5" fill="none" opacity=".6"/><path d="M0 205 Q150 190 400 215 V260 H0Z" fill="#d9b36f"/><path d="M130 160 H210 L195 178 H145Z" fill="#172d3a"/><path d="M170 158 V108 L205 156Z" fill="#fffdf8"/><circle cx="320" cy="70" r="22" fill="#bd8c3c" opacity=".8"/></svg>
+          </div>
+              <span class="label">Nouamghar</span>
+            </div>
+            <div class="card-body">
+              <h3>Maison de pêcheurs</h3>
+              <p>Chez l'habitant, repas de poisson frais et plage à perte de vue.</p>
+              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg>Type</dt><dd>Chez l'habitant</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg>À partir de</dt><dd>40 € / nuit</dd></div></dl>
+              <a href="#" class="more">Voir l'adresse ›</a>
             </div>
           </article>
-          <!-- Hébergement : Maison de pierre à Ouadane -->
-          <article class="stay-card">
-            <img src="img/ouadane.jpg" alt="Maison de pierre à Ouadane" width="400" height="260" loading="lazy" />
-            <div class="stay-body">
-              <span class="tag">Maison d'hôtes</span>
-              <h3>Maison de pierre à Ouadane</h3>
-              <p class="feat">Patio · Petit-déjeuner · Vue</p>
-              <div class="price">À partir de <strong>50 €</strong> / nuit</div>
+          <!-- Carte : Maison de pierre -->
+          <article class="card ">
+            <div class="card-img">
+              <div class="media " role="img" aria-label="Maison de pierre">
+            <!-- IMAGE : photo en ligne (Wikimedia Commons). Pour utiliser votre fichier, remplacez le src par : img/ma-photo.jpg -->
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dhar%20Tichitt%20and%20Town.jpg?width=900" alt="Maisons de pierre au pied du Dhar Tichitt" loading="lazy" />
+          </div>
+              <span class="label">Ouadane</span>
+            </div>
+            <div class="card-body">
+              <h3>Maison de pierre</h3>
+              <p>Patio, terrasse et vue sur les ruines de la cité caravanière.</p>
+              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg>Type</dt><dd>Maison d'hôtes</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg>À partir de</dt><dd>50 € / nuit</dd></div></dl>
+              <a href="#" class="more">Voir l'adresse ›</a>
             </div>
           </article>
         </div>
-        <p class="disclaimer">Prix d'exemple pour la maquette.</p>
       </section>
-      <!-- ===== /HÉBERGEMENTS ===== -->
+      <!-- ===== /CONTENU PRINCIPAL ===== -->
+
+      <!-- ===== CITATION : grande phrase centrée ===== -->
+      <section class="quote">
+        <span class="quote-mark" aria-hidden="true">“</span>
+        <blockquote><p>Au bout de la piste, il y a toujours une porte ouverte.</p></blockquote>
+        <small>THE ATLANTIC COAST · MAURITANIA</small>
+      </section>
+      <!-- ===== /CITATION ===== -->
+      <!-- Crédits des photos -->
+      <p class="credits">Photos : Wikimedia Commons et NASA (voir la page de chaque fichier pour l'auteur et la licence).</p>
     </main>
 
     <!-- ===== FOOTER : marque + liens + contact + droits d'auteur ===== -->
     <footer class="footer">
-      <!-- Colonne 1 : logo et slogan -->
+      <!-- Colonne 1 : logo, slogan et petite phrase -->
       <div class="footer-brand">
         <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
         <p>Des personnes. Des lieux. Un lien plus profond.</p>
-        <small>Une découverte de la Mauritanie racontée localement.</small>
+        <small>Une découverte de la Mauritanie ancrée localement.</small>
       </div>
       <!-- Colonne 2 : liens vers les pages -->
       <nav class="footer-col" aria-label="Explorer">
@@ -152,21 +208,21 @@
         <a href="experiences.html">Expériences</a>
         <a href="guides.html">Guides locaux</a>
         <a href="stays.html">Hébergements</a>
-        <a href="reviews.html">Avis</a>
-        <a href="booking.html">Réservations</a>
+        <a href="booking.html">Réservation</a>
         <a href="partners.html">Partenaires</a>
-        <a href="about.html">Notre histoire</a>
       </nav>
       <!-- Colonne 3 : contact -->
       <div class="footer-col">
         <h4>NOUS CONTACTER</h4>
+        <a href="about.html">Notre histoire</a>
         <a href="mailto:hello@discovermauritania.example">hello@discovermauritania.example</a>
-        <span>Nouakchott · Mauritanie</span>
+        <span>Nouakchott · Mauritania</span>
       </div>
-      <!-- Ligne du bas : droits d'auteur -->
+      <!-- Ligne du bas : droits, mention du projet, signature -->
       <div class="footer-bottom">
-        <small>© 2027 Tous droits réservés</small>
-        <small>Contenu de projet étudiant.</small>
+        <small>© 2026 Discover Mauritania · Tous droits réservés</small>
+        <small>Concept de projet étudiant. Les offres affichées sont illustratives.</small>
+        <small>Made with care in Mauritania</small>
       </div>
     </footer>
     <!-- ===== /FOOTER ===== -->

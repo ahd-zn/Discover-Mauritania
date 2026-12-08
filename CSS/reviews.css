@@ -374,9 +374,28 @@
 /* Logo du pied de page : « Discover » en blanc, « Mauritania » en or (remplace la règle générale .footer span) */
 .footer .logo {
   color: #fff;
+  font-size: 22px;
+  /* même taille que le logo de l'en-tête (la règle .footer a le rendait trop petit) */
+  margin: 0;
 }
+
+/* Phrase d'accroche et sous-titre sous le logo */
+.footer-brand p {
+  margin: 14px 0 6px;
+  font-size: 13px;
+  color: var(--footer-text);
+}
+
+.footer-brand small {
+  font-size: 11px;
+  color: var(--footer-text);
+  opacity: 0.8;
+}
+
 .footer .logo span {
   color: var(--gold);
+  font-size: inherit;
+  /* « Mauritania » garde la même taille que « Discover » */
   margin: 0;
 }
 /* Ligne des droits d'auteur : occupe toute la largeur sous les 3 colonnes */
