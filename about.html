@@ -9,17 +9,17 @@
     />
     <title>Notre histoire | Discover Mauritania</title>
 
-    <!-- Icônes du site : logo en SVG, favicon 32x32 et icône Apple 180x180 -->
+    <!-- Icônes du site -->
     <link rel="icon" href="img/logo.svg" type="image/svg+xml" sizes="any" />
     <link rel="icon" href="img/favicon.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="img/apple-icon.png" sizes="180x180" />
 
-    <!-- Feuilles de style : d'abord le CSS commun à tout le site, ensuite le CSS propre à cette page -->
+    <!-- Feuilles de style -->
     <link rel="stylesheet" href="CSS/style.css" />
     <link rel="stylesheet" href="CSS/about.css" />
   </head>
   <body>
-    <!-- ===== HEADER : logo + navigation principale + choix de la langue + bouton jour/nuit + bouton d'action ===== -->
+    <!-- HEADER -->
 
     <header class="header">
       <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
@@ -38,7 +38,7 @@
         >
       </nav>
 
-      <!-- Choix de la langue : "lang" indique aux lecteurs d'écran comment prononcer chaque lien -->
+      <!-- Choix de la langue -->
       <div class="lang">
         <a href="#" lang="en" hreflang="en">EN</a>
         <a href="#" lang="fr" hreflang="fr" class="active" aria-current="true"
@@ -47,8 +47,7 @@
         <a href="#" lang="ar" hreflang="ar">AR</a>
       </div>
 
-      <!-- Bouton jour/nuit : un seul bouton, deux icônes (lune en mode clair, soleil en mode sombre).
-         Pour le JavaScript : id="theme-toggle" + class="theme-toggle". Le mode sombre s'active avec <html data-theme="dark"> -->
+      <!-- Bouton jour/nuit -->
       <button
         type="button"
         class="theme-toggle"
@@ -57,11 +56,11 @@
         aria-pressed="false"
         title="Mode sombre"
       >
-        <!-- Icône lune : visible en mode clair -->
+        <!-- Icône lune -->
         <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
         </svg>
-        <!-- Icône soleil : visible en mode sombre -->
+        <!-- Icône soleil -->
         <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
           <circle cx="12" cy="12" r="4" />
           <path
@@ -70,17 +69,16 @@
         </svg>
       </button>
 
-      <!-- Le bouton d'action mène au formulaire de la page Réservation -->
+      <!-- Le bouton d'action -->
       <a href="booking.html#demande" class="btn btn-gold"
         >Préparer le voyage ↗</a
       >
     </header>
-    <!-- ===== /HEADER ===== -->
+    <!-- /HEADER -->
 
     <main>
-      <!-- ===== HERO : photo à gauche + titre sur fond sombre à droite ===== -->
+      <!-- HERO -->
       <section class="about-hero">
-        <!-- Photo : à remplacer par img/about-hero.jpg (dunes et tente au coucher du soleil) -->
         <figure class="about-hero-media">
           <img
             src="img/about-hero.jpg"
@@ -104,9 +102,9 @@
           </div>
         </div>
       </section>
-      <!-- ===== /HERO ===== -->
+      <!-- /HERO -->
 
-      <!-- ===== NOTRE VISION : texte d'introduction + 3 valeurs ===== -->
+      <!-- NOTRE VISION -->
       <section class="about-vision" aria-labelledby="vision-titre">
         <div class="vision-layout">
           <div class="vision-head">
@@ -124,7 +122,7 @@
               léger.
             </p>
 
-            <!-- ===== VALEURS : trois engagements (un bloc = une valeur) ===== -->
+            <!-- VALEURS -->
             <ul class="values">
               <li class="value">
                 <b>01</b>
@@ -151,16 +149,16 @@
                 </p>
               </li>
             </ul>
-            <!-- ===== /VALEURS ===== -->
+            <!-- /VALEURS -->
           </div>
         </div>
       </section>
-      <!-- ===== /NOTRE VISION ===== -->
+      <!-- /NOTRE VISION -->
 
-      <!-- ===== CONTACT : informations (à gauche) + formulaire (à droite) sur fond sombre ===== -->
+      <!-- CONTACT -->
       <section class="about-contact" aria-labelledby="contact-titre">
         <div class="contact-layout">
-          <!-- ===== INFOS DE CONTACT : titre + coordonnées ===== -->
+          <!-- INFOS DE CONTACT -->
           <div class="contact-info">
             <span class="eyebrow eyebrow-light">NOUS CONTACTER</span>
             <h2 id="contact-titre">Imaginons un voyage qui a du sens</h2>
@@ -194,11 +192,9 @@
 
             <small class="contact-coords">18° 04′ N · 15° 58′ O</small>
           </div>
-          <!-- ===== /INFOS DE CONTACT ===== -->
+          <!-- /INFOS DE CONTACT -->
 
-          <!-- ===== FORMULAIRE : nom + e-mail + message ===== -->
-          <!-- Chaque <label for="..."> est relié à son champ par l'id.
-             À FAIRE : relier ce formulaire avec JavaScript (id="contact-form") ou avec un service d'envoi -->
+          <!-- FORMULAIRE -->
           <form class="contact-form" id="contact-form" action="#" method="post">
             <div class="field">
               <label for="contact-nom">Votre nom</label>
@@ -231,18 +227,18 @@
               Envoyer une demande ↗
             </button>
 
-            <!-- Note sous le bouton : le formulaire est une démonstration -->
+            <!-- Note sous le bouton -->
             <p class="form-note">
               Aperçu uniquement : ce formulaire ne sera ni envoyé ni enregistré.
             </p>
           </form>
-          <!-- ===== /FORMULAIRE ===== -->
+          <!-- /FORMULAIRE -->
         </div>
       </section>
-      <!-- ===== /CONTACT ===== -->
+      <!-- /CONTACT -->
     </main>
 
-    <!-- ===== FOOTER : marque + liens + contact + droits d'auteur ===== -->
+    <!-- FOOTER -->
     <footer class="footer">
       <div class="footer-brand">
         <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
@@ -271,7 +267,7 @@
       </div>
 
       <div class="footer-bottom">
-        <small>© 2026 Tous droits réservés</small>
+        <small>© 2027 Tous droits réservés</small>
         <small
           >Contenu de projet étudiant. Les offres affichées sont
           illustratives.</small
@@ -279,7 +275,7 @@
         <small>Fait avec soin en Mauritanie</small>
       </div>
     </footer>
-    <!-- ===== /FOOTER ===== -->
+    <!-- /FOOTER -->
 
     <!-- Fichier JavaScript commun à toutes les pages (le code du bouton jour/nuit sera écrit dedans) -->
     <script src="JavaScript/main.js"></script>
