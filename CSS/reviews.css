@@ -76,6 +76,38 @@
   height: 2px;
   background: var(--gold);
 }
+/* En-tête : au survol ou au clavier (Tab), le lien devient doré et un trait apparaît */
+.nav a,
+.lang a {
+  transition: color 0.2s ease;
+}
+
+.nav a:hover,
+.lang a:hover,
+.nav a:focus-visible,
+.lang a:focus-visible {
+  color: var(--gold);
+}
+
+.nav a:not(.active)::after,
+.lang a:not(.active)::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transition: transform 0.2s ease;
+}
+
+.nav a:not(.active):hover::after,
+.lang a:not(.active):hover::after,
+.nav a:not(.active):focus-visible::after,
+.lang a:not(.active):focus-visible::after {
+  transform: scaleX(1);
+}
 
 /* Boutons : .btn = style de base, .btn-gold = variante dorée (bouton d'action) */
 .btn {
