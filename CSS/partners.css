@@ -80,6 +80,12 @@
   align-items: start;
 }
 
+.split-text {
+  position: sticky;
+  top: 115px;
+
+}
+
 .split-text h2 {
   margin: 12px 0;
   font-size: clamp(32px, 4.5vw, 52px);
@@ -200,6 +206,8 @@
   padding: 30px;
   background: var(--paper);
   border: 1px solid var(--line);
+  z-index: 1;
+  position: relative;
 }
 
 .field {
@@ -321,6 +329,7 @@
 
 /* Si le visiteur préfère moins d'animations */
 @media (prefers-reduced-motion: reduce) {
+
   .feature,
   .form {
     transition: none;

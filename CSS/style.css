@@ -121,6 +121,8 @@ body[dir="rtl"] h3 {
 .header {
   position: relative;
   z-index: 5;
+  position: sticky;
+  top: 0;
 }
 
 /* Zone interne centrée */
@@ -498,7 +500,7 @@ select:focus-visible {
 
 /* Bande sombre en bas de page */
 .footer {
-  padding: 26px 0;
+  padding: 26px 65px;
 }
 
 /* Contenu */
