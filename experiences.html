@@ -1,31 +1,31 @@
 <!doctype html>
-<!-- Page en français par défaut : lang="fr" (la version arabe utilisera dir="rtl") -->
 <html lang="fr">
   <head>
-    <!-- Encodage et affichage correct sur mobile -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- Description courte pour Google -->
-    <meta name="description" content="Expériences en Mauritanie : méharée, manuscrits, pêche, train du minerai." />
+    <meta
+      name="description"
+      content="Expériences en Mauritanie : méharée, manuscrits, pêche, train du minerai."
+    />
     <title>Expériences | Discover Mauritania</title>
     <!-- Icônes du site -->
     <link rel="icon" href="img/logo.svg" type="image/svg+xml" sizes="any" />
     <link rel="icon" href="img/favicon.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="img/apple-icon.png" sizes="180x180" />
-    <!-- CSS global d'abord, puis le CSS de cette page -->
+    <!-- Feuilles de style -->
     <link rel="stylesheet" href="CSS/style.css" />
     <link rel="stylesheet" href="CSS/experiences.css" />
   </head>
   <body>
-    <!-- ===== HEADER : logo + menu + langues + bouton jour/nuit + bouton d'action ===== -->
+    <!-- HEADER -->
     <header class="header">
-      <!-- Logo : retour à l'accueil -->
       <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
-      <!-- Menu principal : la page actuelle a la classe "active" -->
       <nav class="nav" aria-label="Navigation principale">
         <a href="index.html">Accueil</a>
         <a href="destinations.html">Destinations</a>
-        <a href="experiences.html" class="active" aria-current="page">Expériences</a>
+        <a href="experiences.html" class="active" aria-current="page"
+          >Expériences</a
+        >
         <a href="guides.html">Guides locaux</a>
         <a href="stays.html">Hébergements</a>
         <a href="reviews.html">Avis</a>
@@ -33,44 +33,75 @@
         <a href="partners.html">Partenaires</a>
         <a href="about.html">Notre histoire</a>
       </nav>
-      <!-- Choix de la langue : FR est actif par défaut -->
+      <!-- Choix de la langue -->
       <div class="lang">
         <a href="#" lang="en" hreflang="en">EN</a>
-        <a href="#" lang="fr" hreflang="fr" class="active" aria-current="true">FR</a>
+        <a href="#" lang="fr" hreflang="fr" class="active" aria-current="true"
+          >FR</a
+        >
         <a href="#" lang="ar" hreflang="ar">AR</a>
       </div>
-      <!-- Bouton jour/nuit : lune en mode clair, soleil en mode sombre -->
-      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Activer le mode sombre" aria-pressed="false" title="Mode sombre">
-        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /></svg>
-        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" /></svg>
+      <!-- Bouton jour/nuit -->
+      <button
+        type="button"
+        class="theme-toggle"
+        id="theme-toggle"
+        aria-label="Activer le mode sombre"
+        aria-pressed="false"
+        title="Mode sombre"
+      >
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" />
+          <path
+            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"
+          />
+        </svg>
       </button>
-      <!-- Bouton d'action doré -->
+      <!-- Le bouton d'action -->
       <a href="booking.html" class="btn btn-gold">Préparer le voyage ↗</a>
     </header>
-    <!-- ===== /HEADER ===== -->
+    <!-- /HEADER -->
 
     <main>
-      <!-- ===== HERO : grande image + texte blanc par-dessus ===== -->
+      <!-- HERO -->
       <section class="hero">
-        <!-- Image de fond (remplaçable) -->
+        <!-- Image de fond -->
         <div class="media hero-bg">
-            <!-- IMAGE : photo en ligne (Wikimedia Commons). Pour utiliser votre fichier, remplacez le src par : img/ma-photo.jpg -->
-            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Best%20View%20In%20Mauritania%20%2814980010810%29.jpg?width=1800" alt="Panorama de montagnes et de désert en Mauritanie" loading="lazy" />
-          </div>
+          <!-- Image : photo en ligne (remplacer le src par img/ma-photo.jpg) -->
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Best%20View%20In%20Mauritania%20%2814980010810%29.jpg?width=1800"
+            alt="Panorama de montagnes et de désert en Mauritanie"
+            loading="lazy"
+          />
+        </div>
         <div class="hero-content">
           <span class="eyebrow">VIVRE LA MAURITANIE AUTREMENT</span>
           <h1>Des expériences qui comptent</h1>
-          <p>Des moments simples, guidés par des habitants, loin des circuits habituels.</p>
-          <!-- Ligne fine avec petits textes en bas du hero -->
-          <div class="hero-line"><span>LOCAL KNOWLEDGE · SHARED WITH CARE</span><span>ADRAR · ATLANTIC COAST · NOUAKCHOTT</span></div>
+          <p>
+            Des moments simples, guidés par des habitants, loin des circuits
+            habituels.
+          </p>
+          <!-- Repères en bas du texte -->
+          <div class="hero-line">
+            <span>LOCAL KNOWLEDGE · SHARED WITH CARE</span
+            ><span>ADRAR · ATLANTIC COAST · NOUAKCHOTT</span>
+          </div>
         </div>
       </section>
-      <!-- ===== /HERO ===== -->
-      <!-- ===== CONTENU PRINCIPAL ===== -->
+      <!-- /HERO -->
+      <!-- CONTENU PRINCIPAL -->
       <section class="section">
-        <!-- Barre : titre à gauche + filtres à droite (À FAIRE : relier avec JavaScript) -->
+        <!-- Barre de filtres (À FAIRE : relier avec JavaScript) -->
         <div class="bar">
-          <h2><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>Les expériences locales</h2>
+          <h2>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <path d="m15.5 8.5-2 5-5 2 2-5z" /></svg
+            >Les expériences locales
+          </h2>
           <div class="filters">
             <button type="button" class="chip active">Toutes</button>
             <button type="button" class="chip">Désert</button>
@@ -82,125 +113,343 @@
         <!-- Grille des cartes -->
         <div class="grid">
           <!-- Carte : Méharée en Adrar -->
-          <article class="card ">
+          <article class="card">
             <div class="card-img">
-              <div class="media ">
-            <!-- IMAGE : photo en ligne (Wikimedia Commons). Pour utiliser votre fichier, remplacez le src par : img/ma-photo.jpg -->
-            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dunes%20rondes.jpg?width=900" alt="Dunes arrondies du désert mauritanien" loading="lazy" />
-          </div>
+              <div class="media">
+                <!-- Image : photo en ligne (remplacer le src par img/ma-photo.jpg) -->
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/Dunes%20rondes.jpg?width=900"
+                  alt="Dunes arrondies du désert mauritanien"
+                  loading="lazy"
+                />
+              </div>
               <span class="label">Désert</span>
             </div>
             <div class="card-body">
               <h3>Méharée en Adrar</h3>
-              <p>Une caravane tranquille entre dunes et bivouacs sous les étoiles.</p>
-              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Durée</dt><dd>3 jours</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-6M12 20V8M19 20V4"/></svg>Niveau</dt><dd>Modéré</dd></div></dl>
+              <p>
+                Une caravane tranquille entre dunes et bivouacs sous les
+                étoiles.
+              </p>
+              <dl class="facts">
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="12" r="9" />
+                      <path d="M12 7v5l3 2" /></svg
+                    >Durée
+                  </dt>
+                  <dd>3 jours</dd>
+                </div>
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M5 20v-6M12 20V8M19 20V4" /></svg
+                    >Niveau
+                  </dt>
+                  <dd>Modéré</dd>
+                </div>
+              </dl>
               <a href="#" class="more">Voir l'expérience ›</a>
             </div>
           </article>
           <!-- Carte : Les bibliothèques de Chinguetti -->
-          <article class="card ">
+          <article class="card">
             <div class="card-img">
-              <div class="media ">
-            <!-- IMAGE : photo en ligne (Wikimedia Commons). Pour utiliser votre fichier, remplacez le src par : img/ma-photo.jpg -->
-            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chinguetti-biblio.jpg?width=900" alt="Manuscrits anciens dans une bibliothèque de Chinguetti" loading="lazy" />
-          </div>
+              <div class="media">
+                <!-- Image : photo en ligne (remplacer le src par img/ma-photo.jpg) -->
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/Chinguetti-biblio.jpg?width=900"
+                  alt="Manuscrits anciens dans une bibliothèque de Chinguetti"
+                  loading="lazy"
+                />
+              </div>
               <span class="label">Culture</span>
             </div>
             <div class="card-body">
               <h3>Les bibliothèques de Chinguetti</h3>
-              <p>Rencontre avec les familles qui gardent les manuscrits anciens.</p>
-              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Durée</dt><dd>3 heures</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-6M12 20V8M19 20V4"/></svg>Niveau</dt><dd>Facile</dd></div></dl>
+              <p>
+                Rencontre avec les familles qui gardent les manuscrits anciens.
+              </p>
+              <dl class="facts">
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="12" r="9" />
+                      <path d="M12 7v5l3 2" /></svg
+                    >Durée
+                  </dt>
+                  <dd>3 heures</dd>
+                </div>
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M5 20v-6M12 20V8M19 20V4" /></svg
+                    >Niveau
+                  </dt>
+                  <dd>Facile</dd>
+                </div>
+              </dl>
               <a href="#" class="more">Voir l'expérience ›</a>
             </div>
           </article>
           <!-- Carte : Pêche à Nouamghar -->
-          <article class="card ">
+          <article class="card">
             <div class="card-img">
-              <div class="media ">
-            <!-- IMAGE : pour mettre votre photo, supprimez le <svg> et écrivez : <img src="img/ma-photo.jpg" alt="Pêche à Nouamghar" /> -->
-            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="s10" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f4ee"/><stop offset="1" stop-color="#d9b36f"/></linearGradient></defs><rect width="400" height="260" fill="url(#s10)"/><rect y="120" width="400" height="90" fill="#1f6f70"/><path d="M0 150 Q50 140 100 150 T200 150 T300 150 T400 150" stroke="#f7f4ee" stroke-width="1.5" fill="none" opacity=".6"/><path d="M0 205 Q150 190 400 215 V260 H0Z" fill="#d9b36f"/><path d="M130 160 H210 L195 178 H145Z" fill="#172d3a"/><path d="M170 158 V108 L205 156Z" fill="#fffdf8"/><circle cx="320" cy="70" r="22" fill="#bd8c3c" opacity=".8"/></svg>
-          </div>
+              <div class="media">
+                <!-- Image : remplacer le <svg> par <img src="img/ma-photo.jpg" alt="Pêche à Nouamghar" /> -->
+                <svg
+                  viewBox="0 0 400 260"
+                  preserveAspectRatio="xMidYMid slice"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <defs>
+                    <linearGradient id="s10" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#f7f4ee" />
+                      <stop offset="1" stop-color="#d9b36f" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="400" height="260" fill="url(#s10)" />
+                  <rect y="120" width="400" height="90" fill="#1f6f70" />
+                  <path
+                    d="M0 150 Q50 140 100 150 T200 150 T300 150 T400 150"
+                    stroke="#f7f4ee"
+                    stroke-width="1.5"
+                    fill="none"
+                    opacity=".6"
+                  />
+                  <path d="M0 205 Q150 190 400 215 V260 H0Z" fill="#d9b36f" />
+                  <path d="M130 160 H210 L195 178 H145Z" fill="#172d3a" />
+                  <path d="M170 158 V108 L205 156Z" fill="#fffdf8" />
+                  <circle cx="320" cy="70" r="22" fill="#bd8c3c" opacity=".8" />
+                </svg>
+              </div>
               <span class="label">Océan</span>
             </div>
             <div class="card-body">
               <h3>Pêche à Nouamghar</h3>
-              <p>Embarquez avec les pêcheurs imraguen sur leurs voiliers traditionnels.</p>
-              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Durée</dt><dd>1 journée</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-6M12 20V8M19 20V4"/></svg>Niveau</dt><dd>Facile</dd></div></dl>
+              <p>
+                Embarquez avec les pêcheurs imraguen sur leurs voiliers
+                traditionnels.
+              </p>
+              <dl class="facts">
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="12" r="9" />
+                      <path d="M12 7v5l3 2" /></svg
+                    >Durée
+                  </dt>
+                  <dd>1 journée</dd>
+                </div>
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M5 20v-6M12 20V8M19 20V4" /></svg
+                    >Niveau
+                  </dt>
+                  <dd>Facile</dd>
+                </div>
+              </dl>
               <a href="#" class="more">Voir l'expérience ›</a>
             </div>
           </article>
           <!-- Carte : Le train du minerai -->
-          <article class="card ">
+          <article class="card">
             <div class="card-img">
-              <div class="media " role="img" aria-label="Le train du minerai">
-            <!-- IMAGE : pour mettre votre photo, supprimez le <svg> et écrivez : <img src="img/ma-photo.jpg" alt="Le train du minerai" /> -->
-            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="s11" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9b36f"/><stop offset="1" stop-color="#bd8c3c"/></linearGradient></defs><rect width="400" height="260" fill="url(#s11)"/><path d="M0 40 L60 20 L130 50 L190 15 L260 60 L330 25 L400 55 V190 H0Z" fill="#a8792f"/><path d="M0 90 L80 70 L150 100 L240 75 L320 105 L400 85 V200 H0Z" fill="#8a5f25"/><path d="M0 200 Q150 170 400 205 V260 H0Z" fill="#d9b36f"/></svg>
-          </div>
+              <div class="media" role="img" aria-label="Le train du minerai">
+                <!-- Image : remplacer le <svg> par <img src="img/ma-photo.jpg" alt="Le train du minerai" /> -->
+                <svg
+                  viewBox="0 0 400 260"
+                  preserveAspectRatio="xMidYMid slice"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <defs>
+                    <linearGradient id="s11" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#d9b36f" />
+                      <stop offset="1" stop-color="#bd8c3c" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="400" height="260" fill="url(#s11)" />
+                  <path
+                    d="M0 40 L60 20 L130 50 L190 15 L260 60 L330 25 L400 55 V190 H0Z"
+                    fill="#a8792f"
+                  />
+                  <path
+                    d="M0 90 L80 70 L150 100 L240 75 L320 105 L400 85 V200 H0Z"
+                    fill="#8a5f25"
+                  />
+                  <path d="M0 200 Q150 170 400 205 V260 H0Z" fill="#d9b36f" />
+                </svg>
+              </div>
               <span class="label">Aventure</span>
             </div>
             <div class="card-body">
               <h3>Le train du minerai</h3>
-              <p>L'un des plus longs trains du monde, à travers un désert immense.</p>
-              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Durée</dt><dd>1 jour</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-6M12 20V8M19 20V4"/></svg>Niveau</dt><dd>Exigeant</dd></div></dl>
+              <p>
+                L'un des plus longs trains du monde, à travers un désert
+                immense.
+              </p>
+              <dl class="facts">
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="12" r="9" />
+                      <path d="M12 7v5l3 2" /></svg
+                    >Durée
+                  </dt>
+                  <dd>1 jour</dd>
+                </div>
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M5 20v-6M12 20V8M19 20V4" /></svg
+                    >Niveau
+                  </dt>
+                  <dd>Exigeant</dd>
+                </div>
+              </dl>
               <a href="#" class="more">Voir l'expérience ›</a>
             </div>
           </article>
           <!-- Carte : Nuit sous la tente -->
-          <article class="card ">
+          <article class="card">
             <div class="card-img">
-              <div class="media " role="img" aria-label="Nuit sous la tente">
-            <!-- IMAGE : pour mettre votre photo, supprimez le <svg> et écrivez : <img src="img/ma-photo.jpg" alt="Nuit sous la tente" /> -->
-            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="s12" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#172d3a"/><stop offset="1" stop-color="#1f6f70"/></linearGradient></defs><rect width="400" height="260" fill="url(#s12)"/><circle cx="40" cy="30" r="1.6" fill="#f7f4ee"/><circle cx="90" cy="60" r="1.6" fill="#f7f4ee"/><circle cx="150" cy="25" r="1.6" fill="#f7f4ee"/><circle cx="220" cy="45" r="1.6" fill="#f7f4ee"/><circle cx="280" cy="20" r="1.6" fill="#f7f4ee"/><circle cx="340" cy="55" r="1.6" fill="#f7f4ee"/><circle cx="370" cy="25" r="1.6" fill="#f7f4ee"/><circle cx="60" cy="100" r="1.6" fill="#f7f4ee"/><circle cx="310" cy="100" r="1.6" fill="#f7f4ee"/><path d="M0 190 Q120 150 250 185 T400 170 V260 H0Z" fill="#29434c"/><path d="M0 230 Q150 195 300 225 T400 215 V260 H0Z" fill="#172d3a"/><path d="M140 205 L200 125 L260 205Z" fill="#d9b36f"/><path d="M200 125 L182 205 H218Z" fill="#172d3a"/></svg>
-          </div>
+              <div class="media" role="img" aria-label="Nuit sous la tente">
+                <!-- Image : remplacer le <svg> par <img src="img/ma-photo.jpg" alt="Nuit sous la tente" /> -->
+                <svg
+                  viewBox="0 0 400 260"
+                  preserveAspectRatio="xMidYMid slice"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <defs>
+                    <linearGradient id="s12" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#172d3a" />
+                      <stop offset="1" stop-color="#1f6f70" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="400" height="260" fill="url(#s12)" />
+                  <circle cx="40" cy="30" r="1.6" fill="#f7f4ee" />
+                  <circle cx="90" cy="60" r="1.6" fill="#f7f4ee" />
+                  <circle cx="150" cy="25" r="1.6" fill="#f7f4ee" />
+                  <circle cx="220" cy="45" r="1.6" fill="#f7f4ee" />
+                  <circle cx="280" cy="20" r="1.6" fill="#f7f4ee" />
+                  <circle cx="340" cy="55" r="1.6" fill="#f7f4ee" />
+                  <circle cx="370" cy="25" r="1.6" fill="#f7f4ee" />
+                  <circle cx="60" cy="100" r="1.6" fill="#f7f4ee" />
+                  <circle cx="310" cy="100" r="1.6" fill="#f7f4ee" />
+                  <path
+                    d="M0 190 Q120 150 250 185 T400 170 V260 H0Z"
+                    fill="#29434c"
+                  />
+                  <path
+                    d="M0 230 Q150 195 300 225 T400 215 V260 H0Z"
+                    fill="#172d3a"
+                  />
+                  <path d="M140 205 L200 125 L260 205Z" fill="#d9b36f" />
+                  <path d="M200 125 L182 205 H218Z" fill="#172d3a" />
+                </svg>
+              </div>
               <span class="label">Désert</span>
             </div>
             <div class="card-body">
               <h3>Nuit sous la tente</h3>
-              <p>Thé, feu de camp et ciel étoilé dans un campement traditionnel.</p>
-              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Durée</dt><dd>1 nuit</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-6M12 20V8M19 20V4"/></svg>Niveau</dt><dd>Facile</dd></div></dl>
+              <p>
+                Thé, feu de camp et ciel étoilé dans un campement traditionnel.
+              </p>
+              <dl class="facts">
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="12" r="9" />
+                      <path d="M12 7v5l3 2" /></svg
+                    >Durée
+                  </dt>
+                  <dd>1 nuit</dd>
+                </div>
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M5 20v-6M12 20V8M19 20V4" /></svg
+                    >Niveau
+                  </dt>
+                  <dd>Facile</dd>
+                </div>
+              </dl>
               <a href="#" class="more">Voir l'expérience ›</a>
             </div>
           </article>
           <!-- Carte : Une journée à Terjit -->
-          <article class="card ">
+          <article class="card">
             <div class="card-img">
-              <div class="media " role="img" aria-label="Une journée à Terjit">
-            <!-- IMAGE : photo en ligne (Wikimedia Commons). Pour utiliser votre fichier, remplacez le src par : img/ma-photo.jpg -->
-            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Leaving%20The%20Oasis%20%2814980100797%29.jpg?width=900" alt="Chemin quittant une oasis de l'Adrar" loading="lazy" />
-          </div>
+              <div class="media" role="img" aria-label="Une journée à Terjit">
+                <!-- Image : photo en ligne (remplacer le src par img/ma-photo.jpg) -->
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/Leaving%20The%20Oasis%20%2814980100797%29.jpg?width=900"
+                  alt="Chemin quittant une oasis de l'Adrar"
+                  loading="lazy"
+                />
+              </div>
               <span class="label">Oasis</span>
             </div>
             <div class="card-body">
               <h3>Une journée à Terjit</h3>
-              <p>Baignade dans la source, thé sous les palmiers et marche dans les falaises.</p>
-              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Durée</dt><dd>1 jour</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-6M12 20V8M19 20V4"/></svg>Niveau</dt><dd>Facile</dd></div></dl>
+              <p>
+                Baignade dans la source, thé sous les palmiers et marche dans
+                les falaises.
+              </p>
+              <dl class="facts">
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="12" r="9" />
+                      <path d="M12 7v5l3 2" /></svg
+                    >Durée
+                  </dt>
+                  <dd>1 jour</dd>
+                </div>
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M5 20v-6M12 20V8M19 20V4" /></svg
+                    >Niveau
+                  </dt>
+                  <dd>Facile</dd>
+                </div>
+              </dl>
               <a href="#" class="more">Voir l'expérience ›</a>
             </div>
           </article>
         </div>
       </section>
-      <!-- ===== /CONTENU PRINCIPAL ===== -->
+      <!-- /CONTENU PRINCIPAL -->
 
-      <!-- ===== CITATION : grande phrase centrée ===== -->
+      <!-- CITATION -->
       <section class="quote">
         <span class="quote-mark" aria-hidden="true">“</span>
-        <blockquote><p>Ici, le voyage commence par un thé partagé.</p></blockquote>
+        <blockquote>
+          <p>Ici, le voyage commence par un thé partagé.</p>
+        </blockquote>
         <small>NOUAKCHOTT · MAURITANIA</small>
       </section>
-      <!-- ===== /CITATION ===== -->
+      <!-- /CITATION -->
       <!-- Crédits des photos -->
-      <p class="credits">Photos : Wikimedia Commons et NASA (voir la page de chaque fichier pour l'auteur et la licence).</p>
+      <p class="credits">
+        Photos : Wikimedia Commons et NASA (voir la page de chaque fichier pour
+        l'auteur et la licence).
+      </p>
     </main>
 
-    <!-- ===== FOOTER : marque + liens + contact + droits d'auteur ===== -->
+    <!-- FOOTER -->
     <footer class="footer">
-      <!-- Colonne 1 : logo, slogan et petite phrase -->
       <div class="footer-brand">
         <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
         <p>Des personnes. Des lieux. Un lien plus profond.</p>
         <small>Une découverte de la Mauritanie ancrée localement.</small>
       </div>
-      <!-- Colonne 2 : liens vers les pages -->
       <nav class="footer-col" aria-label="Explorer">
         <h4>EXPLORER</h4>
         <a href="index.html">Accueil</a>
@@ -211,23 +460,26 @@
         <a href="booking.html">Réservation</a>
         <a href="partners.html">Partenaires</a>
       </nav>
-      <!-- Colonne 3 : contact -->
       <div class="footer-col">
         <h4>NOUS CONTACTER</h4>
         <a href="about.html">Notre histoire</a>
-        <a href="mailto:hello@discovermauritania.example">hello@discovermauritania.example</a>
+        <a href="mailto:hello@discovermauritania.example"
+          >hello@discovermauritania.example</a
+        >
         <span>Nouakchott · Mauritania</span>
       </div>
-      <!-- Ligne du bas : droits, mention du projet, signature -->
       <div class="footer-bottom">
         <small>© 2026 Discover Mauritania · Tous droits réservés</small>
-        <small>Concept de projet étudiant. Les offres affichées sont illustratives.</small>
+        <small
+          >Concept de projet étudiant. Les offres affichées sont
+          illustratives.</small
+        >
         <small>Made with care in Mauritania</small>
       </div>
     </footer>
-    <!-- ===== /FOOTER ===== -->
+    <!-- /FOOTER -->
 
-    <!-- JavaScript commun à toutes les pages (bouton jour/nuit) -->
+    <!-- Fichier JavaScript commun à toutes les pages (le code du bouton jour/nuit sera écrit dedans) -->
     <script src="JavaScript/main.js"></script>
   </body>
 </html>

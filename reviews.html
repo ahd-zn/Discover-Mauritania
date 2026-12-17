@@ -18,23 +18,23 @@
     <link rel="stylesheet" href="CSS/reviews.css" />
   </head>
   <body>
-    <!-- ===== HEADER : logo + navigation principale + choix de la langue + bouton jour/nuit + bouton d'action ===== -->
+    <!-- HEADER -->
 
     <header class="header">
       <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
       <nav class="nav" aria-label="Navigation principale">
-        <!-- À FAIRE : remplacer chaque "#" par la vraie page (ex : destinations.html) -->
+        <!-- À FAIRE : remplacer chaque "#" par la vraie page -->
         <a href="index.html">Accueil</a>
         <a href="destinations.html">Destinations</a>
         <a href="experiences.html">Expériences</a>
         <a href="guides.html">Guides locaux</a>
         <a href="stays.html">Hébergements</a>
-        <a href="reviews.html" class="active" aria-current="page" >Avis</a>
+        <a href="reviews.html" class="active" aria-current="page">Avis</a>
         <a href="booking.html">Réservations</a>
         <a href="partners.html">Partenaires</a>
         <a href="about.html">Notre histoire</a>
       </nav>
-      <!-- Choix de la langue : "lang" indique aux lecteurs d'écran comment prononcer chaque lien -->
+      <!-- Choix de la langue -->
 
       <div class="lang">
         <a href="#" lang="en" hreflang="en">EN</a>
@@ -44,7 +44,7 @@
         <a href="#" lang="ar" hreflang="ar">AR</a>
       </div>
 
-      <!-- Bouton jour/nuit : un seul bouton, deux icônes (la lune en mode clair, le soleil en mode sombre) -->
+      <!-- Bouton jour/nuit -->
 
       <button
         type="button"
@@ -54,13 +54,13 @@
         aria-pressed="false"
         title="Mode sombre"
       >
-        <!-- Icône lune : visible en mode clair -->
+        <!-- Icône lune -->
 
         <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
         </svg>
 
-        <!-- Icône soleil : visible en mode sombre -->
+        <!-- Icône soleil -->
 
         <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
           <circle cx="12" cy="12" r="4" />
@@ -72,21 +72,21 @@
 
       <a href="#" class="btn btn-gold">Préparer le voyage ↗</a>
     </header>
-    <!-- ===== /HEADER ===== -->
+    <!-- /HEADER -->
 
     <main>
-      <!-- ===== HERO : titre de la page ===== -->
+      <!-- HERO -->
 
       <section class="reviews-hero">
         <span class="eyebrow">LE VOYAGE, RACONTÉ PAR EUX</span>
         <h1>Des histoires qui restent</h1>
         <p>Les mots de voyageurs qui ont découvert quelque chose de rare.</p>
       </section>
-      <!-- ===== /HERO ===== -->
+      <!-- /HERO -->
 
-      <!-- ===== RÉSUMÉ DES NOTES : note globale + barres de notes + citation ===== -->
+      <!-- RÉSUMÉ DES NOTES -->
       <section class="rating-summary" aria-labelledby="summary-title">
-        <!-- Titre masqué (à cacher en CSS avec la classe .sr-only) : utile pour les lecteurs d'écran et le référencement -->
+        <!-- Titre masqué (classe .sr-only) -->
         <h2 id="summary-title" class="sr-only">Résumé des notes</h2>
 
         <div class="rating-global">
@@ -96,7 +96,7 @@
           </div>
           <small>Moyenne basée sur des avis d'exemple</small>
         </div>
-        <!-- Largeur de la barre = note / 5 x 100 (ex : 4.9 / 5 = 98%) -->
+        <!-- Largeur de la barre = note / 5 x 100 -->
 
         <ul class="rating-bars">
           <li>
@@ -123,16 +123,16 @@
           >
         </blockquote>
       </section>
-      <!-- ===== /RÉSUMÉ DES NOTES ===== -->
+      <!-- /RÉSUMÉ DES NOTES -->
 
-      <!-- ===== AVIS : titre + filtres + cartes ===== -->
+      <!-- AVIS -->
       <section class="reviews-section">
-        <!-- ===== FILTRES : titre de la section + boutons de catégories ===== -->
+        <!-- FILTRES -->
 
         <div class="reviews-bar">
           <h2>Satisfaction des voyageurs</h2>
 
-          <!-- À FAIRE : relier ces boutons de filtre avec JavaScript (afficher/masquer les cartes par catégorie) -->
+          <!-- À FAIRE : relier les filtres avec JavaScript -->
 
           <div class="filters">
             <button type="button" class="chip active">Tous les avis</button>
@@ -141,9 +141,9 @@
             <button type="button" class="chip">Séjours</button>
           </div>
         </div>
-        <!-- ===== /FILTRES ===== -->
+        <!-- /FILTRES -->
 
-        <!-- ===== CARTES D'AVIS : une carte = un avis ===== -->
+        <!-- CARTES D'AVIS -->
 
         <div class="reviews-grid">
           <!-- Avis 1 : Chinguetti -->
@@ -219,7 +219,7 @@
           </article>
         </div>
 
-        <!-- ===== /CARTES D'AVIS ===== -->
+        <!-- /CARTES D'AVIS -->
 
         <p class="disclaimer">
           Avis exemples pour la maquette. Noms, notes et commentaires sont
@@ -227,10 +227,10 @@
         </p>
         <a href="#" class="btn btn-gold">Partager votre expérience ↗</a>
       </section>
-      <!-- ===== /AVIS ===== -->
+      <!-- /AVIS -->
     </main>
 
-    <!-- ===== FOOTER : marque + liens + contact + droits d'auteur ===== -->
+    <!-- FOOTER -->
 
     <footer class="footer">
       <div class="footer-brand">
@@ -246,7 +246,7 @@
         <a href="experiences.html">Expériences</a>
         <a href="guides.html">Guides locaux</a>
         <a href="stays.html">Hébergements</a>
-        <a href="reviews.html" >Avis</a>
+        <a href="reviews.html">Avis</a>
         <a href="booking.html">Réservations</a>
         <a href="partners.html">Partenaires</a>
         <a href="about.html">Notre histoire</a>
@@ -264,7 +264,7 @@
         <small>Contenu de projet étudiant.</small>
       </div>
     </footer>
-    <!-- ===== /FOOTER ===== -->
+    <!-- /FOOTER -->
 
     <!-- Fichier JavaScript commun à toutes les pages (le code du bouton jour/nuit sera écrit dedans) -->
     <script src="JavaScript/main.js"></script>

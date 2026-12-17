@@ -9,17 +9,17 @@
     />
     <title>Réservation | Discover Mauritania</title>
 
-    <!-- Icônes du site : logo en SVG, favicon 32x32 et icône Apple 180x180 -->
+    <!-- Icônes du site -->
     <link rel="icon" href="img/logo.svg" type="image/svg+xml" sizes="any" />
     <link rel="icon" href="img/favicon.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="img/apple-icon.png" sizes="180x180" />
 
-    <!-- Feuilles de style : d'abord le CSS commun à tout le site, ensuite le CSS propre à cette page -->
+    <!-- Feuilles de style -->
     <link rel="stylesheet" href="CSS/style.css" />
     <link rel="stylesheet" href="CSS/booking.css" />
   </head>
   <body>
-    <!-- ===== HEADER : logo + navigation principale + choix de la langue + bouton jour/nuit + bouton d'action ===== -->
+    <!-- HEADER -->
 
     <header class="header">
       <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
@@ -38,7 +38,7 @@
         <a href="about.html">Notre histoire</a>
       </nav>
 
-      <!-- Choix de la langue : "lang" indique aux lecteurs d'écran comment prononcer chaque lien -->
+      <!-- Choix de la langue -->
       <div class="lang">
         <a href="#" lang="en" hreflang="en">EN</a>
         <a href="#" lang="fr" hreflang="fr" class="active" aria-current="true"
@@ -47,8 +47,7 @@
         <a href="#" lang="ar" hreflang="ar">AR</a>
       </div>
 
-      <!-- Bouton jour/nuit : un seul bouton, deux icônes (lune en mode clair, soleil en mode sombre).
-         Pour le JavaScript : id="theme-toggle" + class="theme-toggle". Le mode sombre s'active avec <html data-theme="dark"> -->
+      <!-- Bouton jour/nuit -->
       <button
         type="button"
         class="theme-toggle"
@@ -57,11 +56,11 @@
         aria-pressed="false"
         title="Mode sombre"
       >
-        <!-- Icône lune : visible en mode clair -->
+        <!-- Icône lune -->
         <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
         </svg>
-        <!-- Icône soleil : visible en mode sombre -->
+        <!-- Icône soleil -->
         <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
           <circle cx="12" cy="12" r="4" />
           <path
@@ -70,14 +69,14 @@
         </svg>
       </button>
 
-      <!-- Le bouton d'action mène directement au formulaire de cette page (#demande) -->
+      <!-- Le bouton d'action -->
       <a href="#demande" class="btn btn-gold">Préparer le voyage ↗</a>
     </header>
-    <!-- ===== /HEADER ===== -->
+    <!-- /HEADER -->
 
     <main>
-      <!-- ===== HERO : image du désert + titre + bouton + repère GPS ===== -->
-      <!-- L'image de fond est définie dans booking.css (img/reservation-hero.jpg) -->
+      <!-- HERO -->
+      <!-- Image de fond (définie dans booking.css) -->
       <section class="booking-hero">
         <div class="hero-content">
           <span class="eyebrow eyebrow-light">
@@ -97,7 +96,7 @@
           >
         </div>
 
-        <!-- Petit encart en bas à droite : coordonnées de Nouakchott -->
+        <!-- Encart GPS -->
         <aside class="hero-coords" aria-label="Repère géographique">
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path
@@ -111,15 +110,15 @@
           </div>
         </aside>
       </section>
-      <!-- ===== /HERO ===== -->
+      <!-- /HERO -->
 
-      <!-- ===== DEMANDE DE VOYAGE : titre + étapes + formulaire + encart latéral ===== -->
+      <!-- DEMANDE DE VOYAGE -->
       <section
         class="booking-section"
         id="demande"
         aria-labelledby="demande-titre"
       >
-        <!-- Deux colonnes : formulaire (à gauche) + encart d'information (à droite) -->
+        <!-- Deux colonnes -->
         <div class="booking-layout">
           <div class="booking-main">
             <!-- Titre de la section -->
@@ -129,17 +128,16 @@
               <p>Quelques précisions nous aident à comprendre votre projet.</p>
             </div>
 
-            <!-- ===== ÉTAPES : les 3 étapes du parcours ===== -->
+            <!-- ÉTAPES -->
             <ol class="steps">
               <li><b>01</b> Dites-nous ce qui vous inspire</li>
               <li><b>02</b> Nous préparons un itinéraire sur mesure</li>
               <li><b>03</b> Confirmez les détails avec notre équipe</li>
             </ol>
-            <!-- ===== /ÉTAPES ===== -->
+            <!-- /ÉTAPES -->
 
-            <!-- ===== FORMULAIRE : champs de la demande ===== -->
-            <!-- Chaque <label for="..."> est relié à son champ par l'id (clic sur le texte = champ actif).
-               À FAIRE : relier ce formulaire avec JavaScript (id="booking-form") ou avec un service d'envoi -->
+            <!-- FORMULAIRE -->
+            <!-- À FAIRE : relier ce formulaire avec JavaScript (id="booking-form") -->
             <form
               class="booking-form"
               id="booking-form"
@@ -178,7 +176,7 @@
                 </select>
               </div>
 
-              <!-- Ligne 3 : date + nombre de voyageurs (deux colonnes) -->
+              <!-- Ligne 3 : date + nombre de voyageurs -->
               <div class="field-row">
                 <div class="field">
                   <label for="date-depart">Date de départ souhaitée</label>
@@ -199,7 +197,7 @@
                 </div>
               </div>
 
-              <!-- Ligne 4 : nom + e-mail (autocomplete = le navigateur propose les données déjà enregistrées) -->
+              <!-- Ligne 4 : nom + e-mail -->
               <div class="field-row">
                 <div class="field">
                   <label for="nom">Nom complet</label>
@@ -223,7 +221,7 @@
                 </div>
               </div>
 
-              <!-- Ligne 5 : téléphone (facultatif) + pays de résidence -->
+              <!-- Ligne 5 : téléphone + pays -->
               <div class="field-row">
                 <div class="field">
                   <label for="telephone"
@@ -260,12 +258,12 @@
                 ></textarea>
               </div>
 
-              <!-- Bouton d'envoi : pleine largeur -->
+              <!-- Bouton d'envoi -->
               <button type="submit" class="btn btn-gold btn-block">
                 Préparer ma demande ↗
               </button>
 
-              <!-- Note sous le bouton : le formulaire est une démonstration -->
+              <!-- Note sous le bouton -->
               <p class="form-note">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3Z" />
@@ -276,10 +274,10 @@
                 connecté avant toute demande réelle.
               </p>
             </form>
-            <!-- ===== /FORMULAIRE ===== -->
+            <!-- /FORMULAIRE -->
           </div>
 
-          <!-- ===== ENCART LATÉRAL : photo + arguments ===== -->
+          <!-- ENCART LATÉRAL -->
           <aside class="booking-aside">
             <figure class="aside-photo">
               <img
@@ -325,12 +323,12 @@
               >
             </div>
           </aside>
-          <!-- ===== /ENCART LATÉRAL ===== -->
+          <!-- /ENCART LATÉRAL -->
         </div>
       </section>
-      <!-- ===== /DEMANDE DE VOYAGE ===== -->
+      <!-- /DEMANDE DE VOYAGE -->
 
-      <!-- ===== APPEL FINAL : bandeau sombre + rappel des 3 étapes ===== -->
+      <!-- APPEL FINAL -->
       <section class="booking-cta" aria-labelledby="cta-titre">
         <div class="cta-inner">
           <div>
@@ -345,10 +343,10 @@
           </ol>
         </div>
       </section>
-      <!-- ===== /APPEL FINAL ===== -->
+      <!-- /APPEL FINAL -->
     </main>
 
-    <!-- ===== FOOTER : marque + liens + contact + droits d'auteur ===== -->
+    <!-- FOOTER -->
     <footer class="footer">
       <div class="footer-brand">
         <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
@@ -385,7 +383,7 @@
         <small>Fait avec soin en Mauritanie</small>
       </div>
     </footer>
-    <!-- ===== /FOOTER ===== -->
+    <!-- /FOOTER -->
 
     <!-- Fichier JavaScript commun à toutes les pages (le code du bouton jour/nuit sera écrit dedans) -->
     <script src="JavaScript/main.js"></script>

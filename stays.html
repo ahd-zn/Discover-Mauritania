@@ -1,27 +1,25 @@
 <!doctype html>
-<!-- Page en français par défaut : lang="fr" (la version arabe utilisera dir="rtl") -->
 <html lang="fr">
   <head>
-    <!-- Encodage et affichage correct sur mobile -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- Description courte pour Google -->
-    <meta name="description" content="Hébergements en Mauritanie : maisons d'hôtes, camps, hôtels." />
+    <meta
+      name="description"
+      content="Hébergements en Mauritanie : maisons d'hôtes, camps, hôtels."
+    />
     <title>Hébergements | Discover Mauritania</title>
     <!-- Icônes du site -->
     <link rel="icon" href="img/logo.svg" type="image/svg+xml" sizes="any" />
     <link rel="icon" href="img/favicon.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="img/apple-icon.png" sizes="180x180" />
-    <!-- CSS global d'abord, puis le CSS de cette page -->
+    <!-- Feuilles de style -->
     <link rel="stylesheet" href="CSS/style.css" />
     <link rel="stylesheet" href="CSS/stays.css" />
   </head>
   <body>
-    <!-- ===== HEADER : logo + menu + langues + bouton jour/nuit + bouton d'action ===== -->
+    <!-- HEADER -->
     <header class="header">
-      <!-- Logo : retour à l'accueil -->
       <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
-      <!-- Menu principal : la page actuelle a la classe "active" -->
       <nav class="nav" aria-label="Navigation principale">
         <a href="index.html">Accueil</a>
         <a href="destinations.html">Destinations</a>
@@ -33,44 +31,102 @@
         <a href="partners.html">Partenaires</a>
         <a href="about.html">Notre histoire</a>
       </nav>
-      <!-- Choix de la langue : FR est actif par défaut -->
+      <!-- Choix de la langue -->
       <div class="lang">
         <a href="#" lang="en" hreflang="en">EN</a>
-        <a href="#" lang="fr" hreflang="fr" class="active" aria-current="true">FR</a>
+        <a href="#" lang="fr" hreflang="fr" class="active" aria-current="true"
+          >FR</a
+        >
         <a href="#" lang="ar" hreflang="ar">AR</a>
       </div>
-      <!-- Bouton jour/nuit : lune en mode clair, soleil en mode sombre -->
-      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Activer le mode sombre" aria-pressed="false" title="Mode sombre">
-        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /></svg>
-        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" /></svg>
+      <!-- Bouton jour/nuit -->
+      <button
+        type="button"
+        class="theme-toggle"
+        id="theme-toggle"
+        aria-label="Activer le mode sombre"
+        aria-pressed="false"
+        title="Mode sombre"
+      >
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" />
+          <path
+            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"
+          />
+        </svg>
       </button>
-      <!-- Bouton d'action doré -->
+      <!-- Le bouton d'action -->
       <a href="booking.html" class="btn btn-gold">Préparer le voyage ↗</a>
     </header>
-    <!-- ===== /HEADER ===== -->
+    <!-- /HEADER -->
 
     <main>
-      <!-- ===== HERO : grande image + texte blanc par-dessus ===== -->
+      <!-- HERO -->
       <section class="hero">
-        <!-- Image de fond (remplaçable) -->
+        <!-- Image de fond -->
         <div class="media hero-bg">
-            <!-- IMAGE : pour mettre votre photo, supprimez le <svg> et écrivez : <img src="img/ma-photo.jpg" alt="Camp au crépuscule" /> -->
-            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="s26" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#172d3a"/><stop offset="1" stop-color="#1f6f70"/></linearGradient></defs><rect width="400" height="260" fill="url(#s26)"/><circle cx="40" cy="30" r="1.6" fill="#f7f4ee"/><circle cx="90" cy="60" r="1.6" fill="#f7f4ee"/><circle cx="150" cy="25" r="1.6" fill="#f7f4ee"/><circle cx="220" cy="45" r="1.6" fill="#f7f4ee"/><circle cx="280" cy="20" r="1.6" fill="#f7f4ee"/><circle cx="340" cy="55" r="1.6" fill="#f7f4ee"/><circle cx="370" cy="25" r="1.6" fill="#f7f4ee"/><circle cx="60" cy="100" r="1.6" fill="#f7f4ee"/><circle cx="310" cy="100" r="1.6" fill="#f7f4ee"/><path d="M0 190 Q120 150 250 185 T400 170 V260 H0Z" fill="#29434c"/><path d="M0 230 Q150 195 300 225 T400 215 V260 H0Z" fill="#172d3a"/><path d="M140 205 L200 125 L260 205Z" fill="#d9b36f"/><path d="M200 125 L182 205 H218Z" fill="#172d3a"/></svg>
-          </div>
+          <!-- Image : remplacer le <svg> par <img src="img/ma-photo.jpg" alt="Camp au crépuscule" /> -->
+          <svg
+            viewBox="0 0 400 260"
+            preserveAspectRatio="xMidYMid slice"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <defs>
+              <linearGradient id="s26" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#172d3a" />
+                <stop offset="1" stop-color="#1f6f70" />
+              </linearGradient>
+            </defs>
+            <rect width="400" height="260" fill="url(#s26)" />
+            <circle cx="40" cy="30" r="1.6" fill="#f7f4ee" />
+            <circle cx="90" cy="60" r="1.6" fill="#f7f4ee" />
+            <circle cx="150" cy="25" r="1.6" fill="#f7f4ee" />
+            <circle cx="220" cy="45" r="1.6" fill="#f7f4ee" />
+            <circle cx="280" cy="20" r="1.6" fill="#f7f4ee" />
+            <circle cx="340" cy="55" r="1.6" fill="#f7f4ee" />
+            <circle cx="370" cy="25" r="1.6" fill="#f7f4ee" />
+            <circle cx="60" cy="100" r="1.6" fill="#f7f4ee" />
+            <circle cx="310" cy="100" r="1.6" fill="#f7f4ee" />
+            <path
+              d="M0 190 Q120 150 250 185 T400 170 V260 H0Z"
+              fill="#29434c"
+            />
+            <path
+              d="M0 230 Q150 195 300 225 T400 215 V260 H0Z"
+              fill="#172d3a"
+            />
+            <path d="M140 205 L200 125 L260 205Z" fill="#d9b36f" />
+            <path d="M200 125 L182 205 H218Z" fill="#172d3a" />
+          </svg>
+        </div>
         <div class="hero-content">
           <span class="eyebrow">DORMIR AUTREMENT</span>
           <h1>Une halte, une histoire</h1>
-          <p>Maisons d'hôtes, camps et petits hôtels choisis pour la chaleur de leur accueil.</p>
-          <!-- Ligne fine avec petits textes en bas du hero -->
-          <div class="hero-line"><span>ADRAR · ATLANTIC COAST · NOUAKCHOTT</span></div>
+          <p>
+            Maisons d'hôtes, camps et petits hôtels choisis pour la chaleur de
+            leur accueil.
+          </p>
+          <!-- Repères en bas du texte -->
+          <div class="hero-line">
+            <span>ADRAR · ATLANTIC COAST · NOUAKCHOTT</span>
+          </div>
         </div>
       </section>
-      <!-- ===== /HERO ===== -->
-      <!-- ===== CONTENU PRINCIPAL ===== -->
+      <!-- /HERO -->
+      <!-- CONTENU PRINCIPAL -->
       <section class="section">
-        <!-- Barre : titre à gauche + filtres à droite (À FAIRE : relier avec JavaScript) -->
+        <!-- Barre de filtres (À FAIRE : relier avec JavaScript) -->
         <div class="bar">
-          <h2><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>Les lieux d'accueil</h2>
+          <h2>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <path d="m15.5 8.5-2 5-5 2 2-5z" /></svg
+            >Les lieux d'accueil
+          </h2>
           <div class="filters">
             <button type="button" class="chip active">Tous</button>
             <button type="button" class="chip">Maison d'hôtes</button>
@@ -82,125 +138,353 @@
         <!-- Grille des cartes -->
         <div class="grid">
           <!-- Carte : Auberge de la vieille ville -->
-          <article class="card ">
+          <article class="card">
             <div class="card-img">
-              <div class="media " role="img" aria-label="Auberge de la vieille ville">
-            <!-- IMAGE : photo en ligne (Wikimedia Commons). Pour utiliser votre fichier, remplacez le src par : img/ma-photo.jpg -->
-            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chinguetti%20Mosque%202007.jpg?width=900" alt="Vieille mosquée de Chinguetti vue de l'extérieur" loading="lazy" />
-          </div>
+              <div
+                class="media"
+                role="img"
+                aria-label="Auberge de la vieille ville"
+              >
+                <!-- Image : photo en ligne (remplacer le src par img/ma-photo.jpg) -->
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/Chinguetti%20Mosque%202007.jpg?width=900"
+                  alt="Vieille mosquée de Chinguetti vue de l'extérieur"
+                  loading="lazy"
+                />
+              </div>
               <span class="label">Chinguetti</span>
             </div>
             <div class="card-body">
               <h3>Auberge de la vieille ville</h3>
-              <p>Maison d'hôtes en pierre, terrasse et petit-déjeuner chez l'habitant.</p>
-              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg>Type</dt><dd>Maison d'hôtes</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg>À partir de</dt><dd>45 € / nuit</dd></div></dl>
+              <p>
+                Maison d'hôtes en pierre, terrasse et petit-déjeuner chez
+                l'habitant.
+              </p>
+              <dl class="facts">
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M4 11 12 4l8 7v9H4z" />
+                      <path d="M10 20v-6h4v6" /></svg
+                    >Type
+                  </dt>
+                  <dd>Maison d'hôtes</dd>
+                </div>
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M3 12V4h8l10 10-8 8z" />
+                      <circle cx="7.5" cy="8.5" r="1.2" /></svg
+                    >À partir de
+                  </dt>
+                  <dd>45 € / nuit</dd>
+                </div>
+              </dl>
               <a href="#" class="more">Voir l'adresse ›</a>
             </div>
           </article>
           <!-- Carte : Camp de l'Adrar -->
-          <article class="card ">
+          <article class="card">
             <div class="card-img">
-              <div class="media ">
-            <!-- IMAGE : pour mettre votre photo, supprimez le <svg> et écrivez : <img src="img/ma-photo.jpg" alt="Camp de l'Adrar" /> -->
-            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="s21" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#172d3a"/><stop offset="1" stop-color="#1f6f70"/></linearGradient></defs><rect width="400" height="260" fill="url(#s21)"/><circle cx="40" cy="30" r="1.6" fill="#f7f4ee"/><circle cx="90" cy="60" r="1.6" fill="#f7f4ee"/><circle cx="150" cy="25" r="1.6" fill="#f7f4ee"/><circle cx="220" cy="45" r="1.6" fill="#f7f4ee"/><circle cx="280" cy="20" r="1.6" fill="#f7f4ee"/><circle cx="340" cy="55" r="1.6" fill="#f7f4ee"/><circle cx="370" cy="25" r="1.6" fill="#f7f4ee"/><circle cx="60" cy="100" r="1.6" fill="#f7f4ee"/><circle cx="310" cy="100" r="1.6" fill="#f7f4ee"/><path d="M0 190 Q120 150 250 185 T400 170 V260 H0Z" fill="#29434c"/><path d="M0 230 Q150 195 300 225 T400 215 V260 H0Z" fill="#172d3a"/><path d="M140 205 L200 125 L260 205Z" fill="#d9b36f"/><path d="M200 125 L182 205 H218Z" fill="#172d3a"/></svg>
-          </div>
+              <div class="media">
+                <!-- Image : remplacer le <svg> par <img src="img/ma-photo.jpg" alt="Camp de l'Adrar" /> -->
+                <svg
+                  viewBox="0 0 400 260"
+                  preserveAspectRatio="xMidYMid slice"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <defs>
+                    <linearGradient id="s21" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#172d3a" />
+                      <stop offset="1" stop-color="#1f6f70" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="400" height="260" fill="url(#s21)" />
+                  <circle cx="40" cy="30" r="1.6" fill="#f7f4ee" />
+                  <circle cx="90" cy="60" r="1.6" fill="#f7f4ee" />
+                  <circle cx="150" cy="25" r="1.6" fill="#f7f4ee" />
+                  <circle cx="220" cy="45" r="1.6" fill="#f7f4ee" />
+                  <circle cx="280" cy="20" r="1.6" fill="#f7f4ee" />
+                  <circle cx="340" cy="55" r="1.6" fill="#f7f4ee" />
+                  <circle cx="370" cy="25" r="1.6" fill="#f7f4ee" />
+                  <circle cx="60" cy="100" r="1.6" fill="#f7f4ee" />
+                  <circle cx="310" cy="100" r="1.6" fill="#f7f4ee" />
+                  <path
+                    d="M0 190 Q120 150 250 185 T400 170 V260 H0Z"
+                    fill="#29434c"
+                  />
+                  <path
+                    d="M0 230 Q150 195 300 225 T400 215 V260 H0Z"
+                    fill="#172d3a"
+                  />
+                  <path d="M140 205 L200 125 L260 205Z" fill="#d9b36f" />
+                  <path d="M200 125 L182 205 H218Z" fill="#172d3a" />
+                </svg>
+              </div>
               <span class="label">Adrar</span>
             </div>
             <div class="card-body">
               <h3>Camp de l'Adrar</h3>
-              <p>Tentes traditionnelles, dîner au feu de camp et ciel étoilé.</p>
-              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg>Type</dt><dd>Camp</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg>À partir de</dt><dd>70 € / nuit</dd></div></dl>
+              <p>
+                Tentes traditionnelles, dîner au feu de camp et ciel étoilé.
+              </p>
+              <dl class="facts">
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M4 11 12 4l8 7v9H4z" />
+                      <path d="M10 20v-6h4v6" /></svg
+                    >Type
+                  </dt>
+                  <dd>Camp</dd>
+                </div>
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M3 12V4h8l10 10-8 8z" />
+                      <circle cx="7.5" cy="8.5" r="1.2" /></svg
+                    >À partir de
+                  </dt>
+                  <dd>70 € / nuit</dd>
+                </div>
+              </dl>
               <a href="#" class="more">Voir l'adresse ›</a>
             </div>
           </article>
           <!-- Carte : Hôtel Atlantique -->
-          <article class="card ">
+          <article class="card">
             <div class="card-img">
-              <div class="media " role="img" aria-label="Hôtel Atlantique">
-            <!-- IMAGE : pour mettre votre photo, supprimez le <svg> et écrivez : <img src="img/ma-photo.jpg" alt="Hôtel Atlantique" /> -->
-            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="s22" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f4ee"/><stop offset="1" stop-color="#d9b36f"/></linearGradient></defs><rect width="400" height="260" fill="url(#s22)"/><rect y="120" width="400" height="90" fill="#1f6f70"/><path d="M0 150 Q50 140 100 150 T200 150 T300 150 T400 150" stroke="#f7f4ee" stroke-width="1.5" fill="none" opacity=".6"/><path d="M0 205 Q150 190 400 215 V260 H0Z" fill="#d9b36f"/><path d="M130 160 H210 L195 178 H145Z" fill="#172d3a"/><path d="M170 158 V108 L205 156Z" fill="#fffdf8"/><circle cx="320" cy="70" r="22" fill="#bd8c3c" opacity=".8"/></svg>
-          </div>
+              <div class="media" role="img" aria-label="Hôtel Atlantique">
+                <!-- Image : remplacer le <svg> par <img src="img/ma-photo.jpg" alt="Hôtel Atlantique" /> -->
+                <svg
+                  viewBox="0 0 400 260"
+                  preserveAspectRatio="xMidYMid slice"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <defs>
+                    <linearGradient id="s22" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#f7f4ee" />
+                      <stop offset="1" stop-color="#d9b36f" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="400" height="260" fill="url(#s22)" />
+                  <rect y="120" width="400" height="90" fill="#1f6f70" />
+                  <path
+                    d="M0 150 Q50 140 100 150 T200 150 T300 150 T400 150"
+                    stroke="#f7f4ee"
+                    stroke-width="1.5"
+                    fill="none"
+                    opacity=".6"
+                  />
+                  <path d="M0 205 Q150 190 400 215 V260 H0Z" fill="#d9b36f" />
+                  <path d="M130 160 H210 L195 178 H145Z" fill="#172d3a" />
+                  <path d="M170 158 V108 L205 156Z" fill="#fffdf8" />
+                  <circle cx="320" cy="70" r="22" fill="#bd8c3c" opacity=".8" />
+                </svg>
+              </div>
               <span class="label">Nouakchott</span>
             </div>
             <div class="card-body">
               <h3>Hôtel Atlantique</h3>
-              <p>Chambres calmes près de l'océan, idéal pour arriver ou repartir.</p>
-              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg>Type</dt><dd>Hôtel</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg>À partir de</dt><dd>95 € / nuit</dd></div></dl>
+              <p>
+                Chambres calmes près de l'océan, idéal pour arriver ou repartir.
+              </p>
+              <dl class="facts">
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M4 11 12 4l8 7v9H4z" />
+                      <path d="M10 20v-6h4v6" /></svg
+                    >Type
+                  </dt>
+                  <dd>Hôtel</dd>
+                </div>
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M3 12V4h8l10 10-8 8z" />
+                      <circle cx="7.5" cy="8.5" r="1.2" /></svg
+                    >À partir de
+                  </dt>
+                  <dd>95 € / nuit</dd>
+                </div>
+              </dl>
               <a href="#" class="more">Voir l'adresse ›</a>
             </div>
           </article>
           <!-- Carte : Gîte de l'oasis -->
-          <article class="card ">
+          <article class="card">
             <div class="card-img">
-              <div class="media " role="img" aria-label="Gîte de l'oasis">
-            <!-- IMAGE : photo en ligne (Wikimedia Commons). Pour utiliser votre fichier, remplacez le src par : img/ma-photo.jpg -->
-            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Another%20Oasis%20%2814979906650%29.jpg?width=900" alt="Palmeraie d'une oasis de l'Adrar" loading="lazy" />
-          </div>
+              <div class="media" role="img" aria-label="Gîte de l'oasis">
+                <!-- Image : photo en ligne (remplacer le src par img/ma-photo.jpg) -->
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/Another%20Oasis%20%2814979906650%29.jpg?width=900"
+                  alt="Palmeraie d'une oasis de l'Adrar"
+                  loading="lazy"
+                />
+              </div>
               <span class="label">Terjit</span>
             </div>
             <div class="card-body">
               <h3>Gîte de l'oasis</h3>
-              <p>Cuisine locale, jardin de palmiers et source chaude à deux pas.</p>
-              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg>Type</dt><dd>Gîte</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg>À partir de</dt><dd>55 € / nuit</dd></div></dl>
+              <p>
+                Cuisine locale, jardin de palmiers et source chaude à deux pas.
+              </p>
+              <dl class="facts">
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M4 11 12 4l8 7v9H4z" />
+                      <path d="M10 20v-6h4v6" /></svg
+                    >Type
+                  </dt>
+                  <dd>Gîte</dd>
+                </div>
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M3 12V4h8l10 10-8 8z" />
+                      <circle cx="7.5" cy="8.5" r="1.2" /></svg
+                    >À partir de
+                  </dt>
+                  <dd>55 € / nuit</dd>
+                </div>
+              </dl>
               <a href="#" class="more">Voir l'adresse ›</a>
             </div>
           </article>
           <!-- Carte : Maison de pêcheurs -->
-          <article class="card ">
+          <article class="card">
             <div class="card-img">
-              <div class="media ">
-            <!-- IMAGE : pour mettre votre photo, supprimez le <svg> et écrivez : <img src="img/ma-photo.jpg" alt="Maison de pêcheurs" /> -->
-            <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="s24" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f4ee"/><stop offset="1" stop-color="#d9b36f"/></linearGradient></defs><rect width="400" height="260" fill="url(#s24)"/><rect y="120" width="400" height="90" fill="#1f6f70"/><path d="M0 150 Q50 140 100 150 T200 150 T300 150 T400 150" stroke="#f7f4ee" stroke-width="1.5" fill="none" opacity=".6"/><path d="M0 205 Q150 190 400 215 V260 H0Z" fill="#d9b36f"/><path d="M130 160 H210 L195 178 H145Z" fill="#172d3a"/><path d="M170 158 V108 L205 156Z" fill="#fffdf8"/><circle cx="320" cy="70" r="22" fill="#bd8c3c" opacity=".8"/></svg>
-          </div>
+              <div class="media">
+                <!-- Image : remplacer le <svg> par <img src="img/ma-photo.jpg" alt="Maison de pêcheurs" /> -->
+                <svg
+                  viewBox="0 0 400 260"
+                  preserveAspectRatio="xMidYMid slice"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <defs>
+                    <linearGradient id="s24" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#f7f4ee" />
+                      <stop offset="1" stop-color="#d9b36f" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="400" height="260" fill="url(#s24)" />
+                  <rect y="120" width="400" height="90" fill="#1f6f70" />
+                  <path
+                    d="M0 150 Q50 140 100 150 T200 150 T300 150 T400 150"
+                    stroke="#f7f4ee"
+                    stroke-width="1.5"
+                    fill="none"
+                    opacity=".6"
+                  />
+                  <path d="M0 205 Q150 190 400 215 V260 H0Z" fill="#d9b36f" />
+                  <path d="M130 160 H210 L195 178 H145Z" fill="#172d3a" />
+                  <path d="M170 158 V108 L205 156Z" fill="#fffdf8" />
+                  <circle cx="320" cy="70" r="22" fill="#bd8c3c" opacity=".8" />
+                </svg>
+              </div>
               <span class="label">Nouamghar</span>
             </div>
             <div class="card-body">
               <h3>Maison de pêcheurs</h3>
-              <p>Chez l'habitant, repas de poisson frais et plage à perte de vue.</p>
-              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg>Type</dt><dd>Chez l'habitant</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg>À partir de</dt><dd>40 € / nuit</dd></div></dl>
+              <p>
+                Chez l'habitant, repas de poisson frais et plage à perte de vue.
+              </p>
+              <dl class="facts">
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M4 11 12 4l8 7v9H4z" />
+                      <path d="M10 20v-6h4v6" /></svg
+                    >Type
+                  </dt>
+                  <dd>Chez l'habitant</dd>
+                </div>
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M3 12V4h8l10 10-8 8z" />
+                      <circle cx="7.5" cy="8.5" r="1.2" /></svg
+                    >À partir de
+                  </dt>
+                  <dd>40 € / nuit</dd>
+                </div>
+              </dl>
               <a href="#" class="more">Voir l'adresse ›</a>
             </div>
           </article>
           <!-- Carte : Maison de pierre -->
-          <article class="card ">
+          <article class="card">
             <div class="card-img">
-              <div class="media " role="img" aria-label="Maison de pierre">
-            <!-- IMAGE : photo en ligne (Wikimedia Commons). Pour utiliser votre fichier, remplacez le src par : img/ma-photo.jpg -->
-            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dhar%20Tichitt%20and%20Town.jpg?width=900" alt="Maisons de pierre au pied du Dhar Tichitt" loading="lazy" />
-          </div>
+              <div class="media" role="img" aria-label="Maison de pierre">
+                <!-- Image : photo en ligne (remplacer le src par img/ma-photo.jpg) -->
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/Dhar%20Tichitt%20and%20Town.jpg?width=900"
+                  alt="Maisons de pierre au pied du Dhar Tichitt"
+                  loading="lazy"
+                />
+              </div>
               <span class="label">Ouadane</span>
             </div>
             <div class="card-body">
               <h3>Maison de pierre</h3>
-              <p>Patio, terrasse et vue sur les ruines de la cité caravanière.</p>
-              <dl class="facts"><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg>Type</dt><dd>Maison d'hôtes</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg>À partir de</dt><dd>50 € / nuit</dd></div></dl>
+              <p>
+                Patio, terrasse et vue sur les ruines de la cité caravanière.
+              </p>
+              <dl class="facts">
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M4 11 12 4l8 7v9H4z" />
+                      <path d="M10 20v-6h4v6" /></svg
+                    >Type
+                  </dt>
+                  <dd>Maison d'hôtes</dd>
+                </div>
+                <div>
+                  <dt>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M3 12V4h8l10 10-8 8z" />
+                      <circle cx="7.5" cy="8.5" r="1.2" /></svg
+                    >À partir de
+                  </dt>
+                  <dd>50 € / nuit</dd>
+                </div>
+              </dl>
               <a href="#" class="more">Voir l'adresse ›</a>
             </div>
           </article>
         </div>
       </section>
-      <!-- ===== /CONTENU PRINCIPAL ===== -->
+      <!-- /CONTENU PRINCIPAL -->
 
-      <!-- ===== CITATION : grande phrase centrée ===== -->
+      <!-- CITATION -->
       <section class="quote">
         <span class="quote-mark" aria-hidden="true">“</span>
-        <blockquote><p>Au bout de la piste, il y a toujours une porte ouverte.</p></blockquote>
+        <blockquote>
+          <p>Au bout de la piste, il y a toujours une porte ouverte.</p>
+        </blockquote>
         <small>THE ATLANTIC COAST · MAURITANIA</small>
       </section>
-      <!-- ===== /CITATION ===== -->
+      <!-- /CITATION -->
       <!-- Crédits des photos -->
-      <p class="credits">Photos : Wikimedia Commons et NASA (voir la page de chaque fichier pour l'auteur et la licence).</p>
+      <p class="credits">
+        Photos : Wikimedia Commons et NASA (voir la page de chaque fichier pour
+        l'auteur et la licence).
+      </p>
     </main>
 
-    <!-- ===== FOOTER : marque + liens + contact + droits d'auteur ===== -->
+    <!-- FOOTER -->
     <footer class="footer">
-      <!-- Colonne 1 : logo, slogan et petite phrase -->
       <div class="footer-brand">
         <a href="index.html" class="logo">Discover<span>Mauritania</span></a>
         <p>Des personnes. Des lieux. Un lien plus profond.</p>
         <small>Une découverte de la Mauritanie ancrée localement.</small>
       </div>
-      <!-- Colonne 2 : liens vers les pages -->
       <nav class="footer-col" aria-label="Explorer">
         <h4>EXPLORER</h4>
         <a href="index.html">Accueil</a>
@@ -211,23 +495,26 @@
         <a href="booking.html">Réservation</a>
         <a href="partners.html">Partenaires</a>
       </nav>
-      <!-- Colonne 3 : contact -->
       <div class="footer-col">
         <h4>NOUS CONTACTER</h4>
         <a href="about.html">Notre histoire</a>
-        <a href="mailto:hello@discovermauritania.example">hello@discovermauritania.example</a>
+        <a href="mailto:hello@discovermauritania.example"
+          >hello@discovermauritania.example</a
+        >
         <span>Nouakchott · Mauritania</span>
       </div>
-      <!-- Ligne du bas : droits, mention du projet, signature -->
       <div class="footer-bottom">
         <small>© 2026 Discover Mauritania · Tous droits réservés</small>
-        <small>Concept de projet étudiant. Les offres affichées sont illustratives.</small>
+        <small
+          >Concept de projet étudiant. Les offres affichées sont
+          illustratives.</small
+        >
         <small>Made with care in Mauritania</small>
       </div>
     </footer>
-    <!-- ===== /FOOTER ===== -->
+    <!-- /FOOTER -->
 
-    <!-- JavaScript commun à toutes les pages (bouton jour/nuit) -->
+    <!-- Fichier JavaScript commun à toutes les pages (le code du bouton jour/nuit sera écrit dedans) -->
     <script src="JavaScript/main.js"></script>
   </body>
 </html>
