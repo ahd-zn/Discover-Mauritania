@@ -215,6 +215,241 @@ body[dir="rtl"] h3 {
   color: var(--gold);
   font-weight: 700;
 }
+/* Le header est une ligne flex : tous les éléments sont centrés verticalement */
+.header {
+  --header-space: clamp(16px, 1.8vw, 32px);
+
+  display: flex;
+  align-items: center;
+  gap: var(--header-space);
+  min-height: 78px;
+  padding: 0 max(28px, calc((100% - 1380px) / 2));
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+
+.logo {
+  flex-shrink: 0;
+  font: 600 22px/0.94 var(--serif);
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+  color: var(--ink);
+  text-decoration: none;
+}
+.logo span {
+  display: block;
+  color: var(--gold);
+}
+
+.nav {
+  display: flex;
+  flex-shrink: 0;
+  margin-inline: auto;
+  gap: var(--header-space);
+}
+
+.lang {
+  display: flex;
+  flex-shrink: 0;
+  gap: var(--header-space);
+}
+
+.nav a,
+.lang a {
+  position: relative;
+  padding: 6px 0;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.nav a.active,
+.lang a.active {
+  color: var(--gold);
+}
+.nav a.active::after,
+.lang a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--gold);
+}
+/* En-tête : au survol ou au clavier (Tab), le lien devient doré et un trait apparaît */
+.nav a,
+.lang a {
+  transition: color 0.2s ease;
+}
+
+.nav a:hover,
+.lang a:hover,
+.nav a:focus-visible,
+.lang a:focus-visible {
+  color: var(--gold);
+}
+
+.nav a:not(.active)::after,
+.lang a:not(.active)::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transition: transform 0.2s ease;
+}
+
+.nav a:not(.active):hover::after,
+.lang a:not(.active):hover::after,
+.nav a:not(.active):focus-visible::after,
+.lang a:not(.active):focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* Boutons */
+.btn {
+  display: inline-block;
+  flex-shrink: 0;
+  white-space: nowrap;
+  padding: 10px 18px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 6px;
+}
+.btn-gold {
+  background: var(--gold);
+  color: #fff;
+}
+
+.header .btn {
+  padding: 11px 14px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* Bouton jour/nuit */
+.theme-toggle {
+  --toggle-size: 28px;
+  --toggle-icon: 16px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: var(--toggle-size);
+  height: var(--toggle-size);
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--sand);
+  color: var(--gold);
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+.theme-toggle:hover {
+  background: var(--line);
+}
+/* Icônes */
+.theme-toggle svg {
+  width: var(--toggle-icon);
+  height: var(--toggle-icon);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+/* Mode clair */
+.theme-toggle .icon-sun {
+  display: none;
+}
+/* /HEADER */
+
+/* COMPOSANTS COMMUNS */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: var(--gold);
+}
+/* Variante pour fond sombre */
+.eyebrow-light {
+  color: var(--gold-light);
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+.field label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--field-bg, #fff);
+  color: var(--ink);
+  font-size: 14px;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.field textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+/* Champ actif */
+.field input:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(189, 140, 60, 0.22);
+}
+
+/* Bouton d'envoi */
+.btn-block {
+  display: block;
+  width: 100%;
+  padding: 14px 18px;
+  border: 0;
+  text-align: center;
+  cursor: pointer;
+}
+/* Les boutons dorés */
+.btn-gold {
+  transition: background-color 0.2s ease;
+}
+.btn-gold:hover,
+.btn-gold:focus-visible {
+  background: #a8792f;
+}
+
+/* Note sous le bouton d'envoi */
+.form-note {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--ink-2);
+}
 
 /* Boutons dorés */
 .top-cta,
